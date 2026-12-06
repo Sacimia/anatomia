@@ -21,5 +21,6 @@ export default defineConfig({
             : "assets/[name]-[hash][extname]",
       },
     },
+    base: '/anatomia/',
   },
 });
