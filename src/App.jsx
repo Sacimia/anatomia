@@ -1,0 +1,165 @@
+// Estrutura geral: cabeçalho, rotas e rodapé.
+
+import { lazy, Suspense, useEffect, useState } from "react";
+import { NavLink, Route, Routes, useLocation } from "react-router-dom";
+import Marca from "./components/Marca";
+
+// Cada página é carregada só quando aberta (o three.js não pesa na primeira visita)
+const Inicio = lazy(() => import("./pages/Inicio"));
+const Atlas3D = lazy(() => import("./pages/Atlas3D"));
+const Estruturas = lazy(() => import("./pages/Estruturas"));
+const Ficha = lazy(() => import("./pages/Ficha"));
+const Sistemas = lazy(() => import("./pages/Sistemas"));
+const SistemaDetalhe = lazy(() => import("./pages/SistemaDetalhe"));
+const Quiz = lazy(() => import("./pages/Quiz"));
+const Revisao = lazy(() => import("./pages/Revisao"));
+const Creditos = lazy(() => import("./pages/Creditos"));
+const Questoes = lazy(() => import("./questoes/QuestoesApp"));
+const Coracao = lazy(() => import("./pages/Coracao"));
+const Prova = lazy(() => import("./pages/Prova"));
+const Nefron = lazy(() => import("./pages/Nefron"));
+const Respiracao = lazy(() => import("./pages/Respiracao"));
+
+const MENU = [
+  ["/atlas", "Atlas 3D"],
+  ["/estruturas", "Estruturas"],
+  ["/sistemas", "Sistemas"],
+  ["/coracao", "Coração"],
+  ["/nefron", "Néfron"],
+  ["/respiracao", "Respiração"],
+  ["/questoes", "Questões"],
+  ["/quiz", "Quiz 3D"],
+  ["/prova", "Prova"],
+  ["/revisao", "Revisão"],
+  ["/creditos", "Créditos"],
+];
+
+/** Tema claro/escuro: segue o sistema até o usuário escolher. */
+function useTema() {
+  const [tema, setTema] = useState(() => {
+    try {
+      return localStorage.getItem("atlas-tema");
+    } catch {
+      return null;
+    }
+  });
+
+  useEffect(() => {
+    if (tema) document.documentElement.dataset.theme = tema;
+    else delete document.documentElement.dataset.theme;
+  }, [tema]);
+
+  const escuro =
+    tema === "dark" ||
+    (!tema && window.matchMedia("(prefers-color-scheme: dark)").matches);
+
+  const alternar = () => {
+    const novo = escuro ? "light" : "dark";
+    setTema(novo);
+    try {
+      localStorage.setItem("atlas-tema", novo);
+    } catch {
+      // sem armazenamento: vale só nesta visita
+    }
+  };
+
+  return { escuro, alternar };
+}
+
+export default function App() {
+  const { escuro, alternar } = useTema();
+  const { pathname, search } = useLocation();
+  const telaCheia = pathname.startsWith("/atlas");
+  // celular: o menu vira um painel aberto pelo botão ☰
+  // (fica aberto só na página em que foi aberto: trocar de página fecha)
+  const [menuAbertoEm, setMenuAbertoEm] = useState(null);
+  const menuAberto = menuAbertoEm === pathname;
+  const setMenuAberto = (aberto) =>
+    setMenuAbertoEm(
+      typeof aberto === "function"
+        ? aberto(menuAberto)
+          ? pathname
+          : null
+        : aberto
+          ? pathname
+          : null,
+    );
+
+  // volta ao topo ao trocar de página
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return (
+    <div className={telaCheia ? "sem-rodape" : ""}>
+      <header className="topo">
+        <div className="topo-in">
+          <NavLink to="/" className="marca" end>
+            <Marca />
+            <span>
+              <b>Atlas Anatômico</b>
+              <small>anatomia humana em 3D</small>
+            </span>
+          </NavLink>
+
+          <nav
+            id="menu-principal"
+            className={"menu" + (menuAberto ? " aberto" : "")}
+            aria-label="Principal"
+          >
+            {MENU.map(([rota, nome]) => (
+              <NavLink key={rota} to={rota} onClick={() => setMenuAberto(false)}>
+                {nome}
+              </NavLink>
+            ))}
+          </nav>
+
+          <button
+            className="botao-menu"
+            onClick={() => setMenuAberto((v) => !v)}
+            aria-expanded={menuAberto}
+            aria-controls="menu-principal"
+            aria-label={menuAberto ? "Fechar menu" : "Abrir menu"}
+          >
+            {menuAberto ? "✕" : "☰"}
+          </button>
+
+          <button
+            className="botao-tema"
+            onClick={alternar}
+            aria-label={escuro ? "Usar tema claro" : "Usar tema escuro"}
+            title={escuro ? "Tema claro" : "Tema escuro"}
+          >
+            {escuro ? "☀" : "☾"}
+          </button>
+        </div>
+      </header>
+
+      <Suspense fallback={<div className="vazio">Carregando…</div>}>
+        <Routes>
+          <Route path="/" element={<Inicio />} />
+          <Route path="/atlas" element={<Atlas3D key={search} />} />
+          <Route path="/estruturas" element={<Estruturas />} />
+          <Route path="/estrutura/:id" element={<Ficha />} />
+          <Route path="/sistemas" element={<Sistemas />} />
+          <Route path="/sistema/:id" element={<SistemaDetalhe />} />
+          <Route path="/questoes" element={<Questoes />} />
+          <Route path="/coracao" element={<Coracao />} />
+          <Route path="/quiz" element={<Quiz />} />
+          <Route path="/prova" element={<Prova />} />
+          <Route path="/nefron" element={<Nefron />} />
+          <Route path="/respiracao" element={<Respiracao />} />
+          <Route path="/revisao" element={<Revisao />} />
+          <Route path="/creditos" element={<Creditos />} />
+          <Route path="*" element={<div className="vazio">Página não encontrada.</div>} />
+        </Routes>
+      </Suspense>
+
+      <footer className="rodape">
+        Modelos 3D: BodyParts3D © 2008 Life Science Integrated Database Center, licença CC
+        BY-SA 2.1 JP. Material de estudo; não substitui livros-texto nem a orientação
+        docente.
+      </footer>
+    </div>
+  );
+}

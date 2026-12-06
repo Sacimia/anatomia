@@ -1,0 +1,137 @@
+{
+  "monte-do-pubis": {
+    "coxim-adiposo-do-monte": {
+      "": [0, 0.818, 0.177]
+    }
+  },
+  "labios-maiores": {
+    "comissura-anterior-dos-labios": {
+      "": [0, 0.797, 0.165]
+    },
+    "comissura-posterior-dos-labios": {
+      "": [0, 0.741, 0.108]
+    }
+  },
+  "labios-menores": {
+    "prepucio-do-clitoris": {
+      "": [0, 0.792, 0.15]
+    },
+    "frenulo-dos-labios-menores": {
+      "": [0, 0.747, 0.118]
+    }
+  },
+  "vestibulo-da-vagina": {
+    "ostio-externo-uretra-vestibulo": {
+      "": [0, 0.767, 0.133]
+    },
+    "ostio-da-vagina-vestibulo": {
+      "": [0, 0.75, 0.117]
+    },
+    "fossa-do-vestibulo": {
+      "": [0, 0.745, 0.113]
+    }
+  },
+  "himen": {
+    "carunculas-himenais": {
+      "": [0, 0.7505, 0.1118]
+    }
+  },
+  "clitoris": {
+    "glande-do-clitoris": {
+      "": [0, 0.787, 0.146]
+    },
+    "corpo-do-clitoris": {
+      "": [0, 0.799, 0.134]
+    },
+    "ramo-do-clitoris": {
+      "D": [-0.022, 0.781, 0.097],
+      "E": [0.022, 0.781, 0.097]
+    }
+  },
+  "bulbos-do-vestibulo": {
+    "extremidade-posterior-do-bulbo": {
+      "D": [-0.011, 0.751, 0.103],
+      "E": [0.011, 0.751, 0.103]
+    }
+  },
+  "glandulas-vestibulares-maiores": {
+    "abertura-do-ducto-vestibular": {
+      "D": [-0.0045, 0.75, 0.114],
+      "E": [0.0045, 0.75, 0.114]
+    }
+  },
+  "ligamento-largo-do-utero": {
+    "mesossalpinge": {
+      "D": [-0.05, 0.884, 0.086],
+      "E": [0.05, 0.884, 0.086]
+    },
+    "mesovario": {
+      "D": [-0.052, 0.872, 0.072],
+      "E": [0.052, 0.872, 0.072]
+    },
+    "mesometrio": {
+      "D": [-0.032, 0.852, 0.078],
+      "E": [0.032, 0.852, 0.078]
+    }
+  },
+  "ligamento-redondo-do-utero": {
+    "anel-inguinal-profundo-f": {
+      "D": [-0.063, 0.873, 0.143],
+      "E": [0.063, 0.873, 0.143]
+    },
+    "anel-inguinal-superficial-f": {
+      "D": [-0.028, 0.818, 0.163],
+      "E": [0.028, 0.818, 0.163]
+    }
+  },
+  "mama": {
+    "papila-mamaria-ponto": {
+      "D": [-0.104, 1.15, 0.2492],
+      "E": [0.104, 1.15, 0.2492]
+    },
+    "areola-ponto": {
+      "D": [-0.118, 1.142, 0.2425],
+      "E": [0.118, 1.142, 0.2425]
+    },
+    "processo-axilar": {
+      "D": [-0.15, 1.212, 0.204],
+      "E": [0.15, 1.212, 0.204]
+    },
+    "sulco-inframamario": {
+      "D": [-0.097, 1.104, 0.2187],
+      "E": [0.097, 1.104, 0.2187]
+    }
+  },
+  "glandula-mamaria": {
+    "lobos-glandulares": {
+      "D": [-0.1227, 1.1591, 0.2187],
+      "E": [0.1227, 1.1591, 0.2187]
+    },
+    "processo-axilar-glandula": {
+      "D": [-0.148, 1.211, 0.204],
+      "E": [0.148, 1.211, 0.204]
+    }
+  },
+  "ductos-lactiferos": {
+    "seios-lactiferos": {
+      "D": [-0.102, 1.1601, 0.2386],
+      "E": [0.102, 1.1601, 0.2386]
+    }
+  },
+  "vagina": {
+    "fornice-vagina": {
+      "": [0.0, 0.8433, 0.0399]
+    },
+    "ostio-da-vagina": {
+      "": [0.0, 0.7495, 0.1125]
+    }
+  },
+  "uretra-feminina": {
+    "ostio-interno-uretra-f": {
+      "": [0.0, 0.7939, 0.0918]
+    },
+    "ostio-externo-uretra-f": {
+      "": [0.0, 0.767, 0.1315]
+    }
+  }
+}

@@ -1,0 +1,7450 @@
+[
+ {
+  "fma": "BP24",
+  "nome_en": "left costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "BP24.stl"
+ },
+ {
+  "fma": "BP28",
+  "nome_en": "right costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "BP28.stl"
+ },
+ {
+  "fma": "BP44",
+  "nome_en": "humeral head of left extensor carpi ulnaris",
+  "chave": "extensor-ulnar-do-carpo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "BP44.stl"
+ },
+ {
+  "fma": "BP45",
+  "nome_en": "humeral head of right extensor carpi ulnaris",
+  "chave": "extensor-ulnar-do-carpo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "BP45.stl"
+ },
+ {
+  "fma": "BP46",
+  "nome_en": "ulnar head of left extensor carpi ulnaris",
+  "chave": "extensor-ulnar-do-carpo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "BP46.stl"
+ },
+ {
+  "fma": "BP47",
+  "nome_en": "ulnar head of right extensor carpi ulnaris",
+  "chave": "extensor-ulnar-do-carpo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "BP47.stl"
+ },
+ {
+  "fma": "BP49",
+  "nome_en": "left superior parietal lobule precuneus",
+  "chave": "lobo-parietal",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "BP49.stl"
+ },
+ {
+  "fma": "BP50",
+  "nome_en": "right superior parietal lobule precuneus",
+  "chave": "lobo-parietal",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "BP50.stl"
+ },
+ {
+  "fma": "BP51",
+  "nome_en": "orbital gyri straight gyrus",
+  "chave": "lobo-frontal",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "BP51.stl"
+ },
+ {
+  "fma": "FMA10014",
+  "nome_en": "Ninth thoracic vertebra",
+  "chave": "vertebra-t9",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA10014.stl"
+ },
+ {
+  "fma": "FMA10037",
+  "nome_en": "Tenth thoracic vertebra",
+  "chave": "vertebra-t10",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA10037.stl"
+ },
+ {
+  "fma": "FMA10059",
+  "nome_en": "Eleventh thoracic vertebra",
+  "chave": "vertebra-t11",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA10059.stl"
+ },
+ {
+  "fma": "FMA10081",
+  "nome_en": "Twelfth thoracic vertebra",
+  "chave": "vertebra-t12",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA10081.stl"
+ },
+ {
+  "fma": "FMA10419",
+  "nome_en": "Pancreatic duct",
+  "chave": "pancreas",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA10419.stl"
+ },
+ {
+  "fma": "FMA10458",
+  "nome_en": "Intervertebral disk of first thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA10458.stl"
+ },
+ {
+  "fma": "FMA10951",
+  "nome_en": "Inferior vena cava",
+  "chave": "veia-cava-inferior",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA10951.stl"
+ },
+ {
+  "fma": "FMA11336",
+  "nome_en": "Linea alba",
+  "chave": "linha-alba",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA11336.stl"
+ },
+ {
+  "fma": "FMA12513",
+  "nome_en": "Eyeball",
+  "chave": "bulbo-do-olho",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA12513.stl"
+ },
+ {
+  "fma": "FMA12519",
+  "nome_en": "Atlas",
+  "chave": "atlas-c1",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA12519.stl"
+ },
+ {
+  "fma": "FMA12520",
+  "nome_en": "Axis",
+  "chave": "axis-c2",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA12520.stl"
+ },
+ {
+  "fma": "FMA12521",
+  "nome_en": "Third cervical vertebra",
+  "chave": "vertebra-c3",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA12521.stl"
+ },
+ {
+  "fma": "FMA12522",
+  "nome_en": "Fourth cervical vertebra",
+  "chave": "vertebra-c4",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA12522.stl"
+ },
+ {
+  "fma": "FMA12523",
+  "nome_en": "Fifth cervical vertebra",
+  "chave": "vertebra-c5",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA12523.stl"
+ },
+ {
+  "fma": "FMA12524",
+  "nome_en": "Sixth cervical vertebra",
+  "chave": "vertebra-c6",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA12524.stl"
+ },
+ {
+  "fma": "FMA12525",
+  "nome_en": "Seventh cervical vertebra",
+  "chave": "vertebra-c7",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA12525.stl"
+ },
+ {
+  "fma": "FMA13072",
+  "nome_en": "First lumbar vertebra",
+  "chave": "vertebra-l1",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13072.stl"
+ },
+ {
+  "fma": "FMA13073",
+  "nome_en": "Second lumbar vertebra",
+  "chave": "vertebra-l2",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13073.stl"
+ },
+ {
+  "fma": "FMA13074",
+  "nome_en": "Third lumbar vertebra",
+  "chave": "vertebra-l3",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13074.stl"
+ },
+ {
+  "fma": "FMA13075",
+  "nome_en": "Fourth lumbar vertebra",
+  "chave": "vertebra-l4",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13075.stl"
+ },
+ {
+  "fma": "FMA13076",
+  "nome_en": "Fifth lumbar vertebra",
+  "chave": "vertebra-l5",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13076.stl"
+ },
+ {
+  "fma": "FMA13295",
+  "nome_en": "Diaphragm",
+  "chave": "diafragma",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA13295.stl"
+ },
+ {
+  "fma": "FMA13322",
+  "nome_en": "Right clavicle",
+  "chave": "clavicula",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13322.stl"
+ },
+ {
+  "fma": "FMA13323",
+  "nome_en": "Left clavicle",
+  "chave": "clavicula",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13323.stl"
+ },
+ {
+  "fma": "FMA13336",
+  "nome_en": "Right external oblique",
+  "chave": "obliquo-externo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13336.stl"
+ },
+ {
+  "fma": "FMA13337",
+  "nome_en": "Left external oblique",
+  "chave": "obliquo-externo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13337.stl"
+ },
+ {
+  "fma": "FMA13346",
+  "nome_en": "Right sternohyoid",
+  "chave": "esterno-hioideo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13346.stl"
+ },
+ {
+  "fma": "FMA13347",
+  "nome_en": "Left sternohyoid",
+  "chave": "esterno-hioideo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13347.stl"
+ },
+ {
+  "fma": "FMA13348",
+  "nome_en": "Right omohyoid",
+  "chave": "omo-hioideo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13348.stl"
+ },
+ {
+  "fma": "FMA13349",
+  "nome_en": "Left omohyoid",
+  "chave": "omo-hioideo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13349.stl"
+ },
+ {
+  "fma": "FMA13350",
+  "nome_en": "Right sternothyroid",
+  "chave": "esternotireoideo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13350.stl"
+ },
+ {
+  "fma": "FMA13351",
+  "nome_en": "Left sternothyroid",
+  "chave": "esternotireoideo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13351.stl"
+ },
+ {
+  "fma": "FMA13352",
+  "nome_en": "Right thyrohyoid",
+  "chave": "tireo-hioideo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13352.stl"
+ },
+ {
+  "fma": "FMA13353",
+  "nome_en": "Left thyrohyoid",
+  "chave": "tireo-hioideo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13353.stl"
+ },
+ {
+  "fma": "FMA13358",
+  "nome_en": "Right latissimus dorsi",
+  "chave": "latissimo-do-dorso",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13358.stl"
+ },
+ {
+  "fma": "FMA13359",
+  "nome_en": "Left latissimus dorsi",
+  "chave": "latissimo-do-dorso",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13359.stl"
+ },
+ {
+  "fma": "FMA13375",
+  "nome_en": "Right pectoralis minor",
+  "chave": "peitoral-menor",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13375.stl"
+ },
+ {
+  "fma": "FMA13376",
+  "nome_en": "Left pectoralis minor",
+  "chave": "peitoral-menor",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13376.stl"
+ },
+ {
+  "fma": "FMA13377",
+  "nome_en": "Right rectus abdominis",
+  "chave": "reto-do-abdome",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13377.stl"
+ },
+ {
+  "fma": "FMA13378",
+  "nome_en": "Left rectus abdominis",
+  "chave": "reto-do-abdome",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13378.stl"
+ },
+ {
+  "fma": "FMA13381",
+  "nome_en": "Right rhomboid major",
+  "chave": "romboide-maior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13381.stl"
+ },
+ {
+  "fma": "FMA13382",
+  "nome_en": "Left rhomboid major",
+  "chave": "romboide-maior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13382.stl"
+ },
+ {
+  "fma": "FMA13383",
+  "nome_en": "Right rhomboid minor",
+  "chave": "romboide-menor",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13383.stl"
+ },
+ {
+  "fma": "FMA13384",
+  "nome_en": "Left rhomboid minor",
+  "chave": "romboide-menor",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13384.stl"
+ },
+ {
+  "fma": "FMA13388",
+  "nome_en": "Right scalenus posterior",
+  "chave": "escaleno-posterior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13388.stl"
+ },
+ {
+  "fma": "FMA13389",
+  "nome_en": "Left scalenus posterior",
+  "chave": "escaleno-posterior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13389.stl"
+ },
+ {
+  "fma": "FMA13390",
+  "nome_en": "Right scalenus medius",
+  "chave": "escaleno-medio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13390.stl"
+ },
+ {
+  "fma": "FMA13391",
+  "nome_en": "Left scalenus medius",
+  "chave": "escaleno-medio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13391.stl"
+ },
+ {
+  "fma": "FMA13392",
+  "nome_en": "Right scalenus anterior",
+  "chave": "escaleno-anterior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13392.stl"
+ },
+ {
+  "fma": "FMA13393",
+  "nome_en": "Left scalenus anterior",
+  "chave": "escaleno-anterior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13393.stl"
+ },
+ {
+  "fma": "FMA13395",
+  "nome_en": "Right scapula",
+  "chave": "escapula",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13395.stl"
+ },
+ {
+  "fma": "FMA13396",
+  "nome_en": "Left scapula",
+  "chave": "escapula",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13396.stl"
+ },
+ {
+  "fma": "FMA13398",
+  "nome_en": "Right serratus anterior",
+  "chave": "serratil-anterior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13398.stl"
+ },
+ {
+  "fma": "FMA13399",
+  "nome_en": "Left serratus anterior",
+  "chave": "serratil-anterior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13399.stl"
+ },
+ {
+  "fma": "FMA13403",
+  "nome_en": "Right serratus posterior superior",
+  "chave": "serratil-posterior-superior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13403.stl"
+ },
+ {
+  "fma": "FMA13404",
+  "nome_en": "Left serratus posterior superior",
+  "chave": "serratil-posterior-superior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13404.stl"
+ },
+ {
+  "fma": "FMA13405",
+  "nome_en": "Right serratus posterior inferior",
+  "chave": "serratil-posterior-inferior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13405.stl"
+ },
+ {
+  "fma": "FMA13406",
+  "nome_en": "Left serratus posterior inferior",
+  "chave": "serratil-posterior-inferior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13406.stl"
+ },
+ {
+  "fma": "FMA13408",
+  "nome_en": "Right sternocleidomastoid",
+  "chave": "esternocleidomastoideo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13408.stl"
+ },
+ {
+  "fma": "FMA13409",
+  "nome_en": "Left sternocleidomastoid",
+  "chave": "esternocleidomastoideo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13409.stl"
+ },
+ {
+  "fma": "FMA13411",
+  "nome_en": "Left subclavius",
+  "chave": "subclavio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13411.stl"
+ },
+ {
+  "fma": "FMA13412",
+  "nome_en": "Right subclavius",
+  "chave": "subclavio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13412.stl"
+ },
+ {
+  "fma": "FMA13414",
+  "nome_en": "Right subscapularis",
+  "chave": "subescapular",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13414.stl"
+ },
+ {
+  "fma": "FMA13415",
+  "nome_en": "Left subscapularis",
+  "chave": "subescapular",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13415.stl"
+ },
+ {
+  "fma": "FMA13495",
+  "nome_en": "Intervertebral disk of second thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13495.stl"
+ },
+ {
+  "fma": "FMA13500",
+  "nome_en": "Intervertebral disk of third thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13500.stl"
+ },
+ {
+  "fma": "FMA13501",
+  "nome_en": "Intervertebral disk of fourth thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13501.stl"
+ },
+ {
+  "fma": "FMA13502",
+  "nome_en": "Intervertebral disk of fifth thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13502.stl"
+ },
+ {
+  "fma": "FMA13503",
+  "nome_en": "Intervertebral disk of sixth thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13503.stl"
+ },
+ {
+  "fma": "FMA13504",
+  "nome_en": "Intervertebral disk of seventh thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13504.stl"
+ },
+ {
+  "fma": "FMA13505",
+  "nome_en": "Intervertebral disk of eighth thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13505.stl"
+ },
+ {
+  "fma": "FMA13506",
+  "nome_en": "Intervertebral disk of ninth thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13506.stl"
+ },
+ {
+  "fma": "FMA13507",
+  "nome_en": "Intervertebral disk of tenth thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13507.stl"
+ },
+ {
+  "fma": "FMA13508",
+  "nome_en": "Intervertebral disk of eleventh thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13508.stl"
+ },
+ {
+  "fma": "FMA13509",
+  "nome_en": "Intervertebral disk of twelfth thoracic vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13509.stl"
+ },
+ {
+  "fma": "FMA13889",
+  "nome_en": "Pituitary gland",
+  "chave": "hipofise",
+  "lado": "",
+  "sistema": "endocrino",
+  "arquivo": "FMA13889.stl"
+ },
+ {
+  "fma": "FMA13892",
+  "nome_en": "Right internal oblique",
+  "chave": "obliquo-interno",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA13892.stl"
+ },
+ {
+  "fma": "FMA13893",
+  "nome_en": "Left internal oblique",
+  "chave": "obliquo-interno",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA13893.stl"
+ },
+ {
+  "fma": "FMA13896",
+  "nome_en": "Intervertebral disk of third cervical vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13896.stl"
+ },
+ {
+  "fma": "FMA13897",
+  "nome_en": "Intervertebral disk of fourth cervical vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13897.stl"
+ },
+ {
+  "fma": "FMA13898",
+  "nome_en": "Intervertebral disk of fifth cervical vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13898.stl"
+ },
+ {
+  "fma": "FMA13899",
+  "nome_en": "Intervertebral disk of sixth cervical vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13899.stl"
+ },
+ {
+  "fma": "FMA13900",
+  "nome_en": "Intervertebral disk of seventh cervical vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA13900.stl"
+ },
+ {
+  "fma": "FMA14331",
+  "nome_en": "Splenic vein",
+  "chave": "sistema-porta",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14331.stl"
+ },
+ {
+  "fma": "FMA14332",
+  "nome_en": "Superior mesenteric vein",
+  "chave": "sistema-porta",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14332.stl"
+ },
+ {
+  "fma": "FMA14335",
+  "nome_en": "Right renal vein",
+  "chave": "veia-renal",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14335.stl"
+ },
+ {
+  "fma": "FMA14336",
+  "nome_en": "Left renal vein",
+  "chave": "veia-renal",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14336.stl"
+ },
+ {
+  "fma": "FMA14542",
+  "nome_en": "Appendix",
+  "chave": "apendice-vermiforme",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA14542.stl"
+ },
+ {
+  "fma": "FMA14543",
+  "nome_en": "Colon",
+  "chave": "colo",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA14543.stl"
+ },
+ {
+  "fma": "FMA14544",
+  "nome_en": "Rectum",
+  "chave": "reto",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA14544.stl"
+ },
+ {
+  "fma": "FMA14749",
+  "nome_en": "Superior mesenteric artery",
+  "chave": "mesenterica-superior",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14749.stl"
+ },
+ {
+  "fma": "FMA14750",
+  "nome_en": "Inferior mesenteric artery",
+  "chave": "mesenterica-inferior",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14750.stl"
+ },
+ {
+  "fma": "FMA14752",
+  "nome_en": "Right renal artery",
+  "chave": "arteria-renal",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14752.stl"
+ },
+ {
+  "fma": "FMA14753",
+  "nome_en": "Left renal artery",
+  "chave": "arteria-renal",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14753.stl"
+ },
+ {
+  "fma": "FMA14765",
+  "nome_en": "Right common iliac artery",
+  "chave": "arterias-iliacas",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14765.stl"
+ },
+ {
+  "fma": "FMA14766",
+  "nome_en": "Left common iliac artery",
+  "chave": "arterias-iliacas",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14766.stl"
+ },
+ {
+  "fma": "FMA14768",
+  "nome_en": "Left gastric artery",
+  "chave": "tronco-celiaco",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14768.stl"
+ },
+ {
+  "fma": "FMA14771",
+  "nome_en": "Common hepatic artery",
+  "chave": "tronco-celiaco",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14771.stl"
+ },
+ {
+  "fma": "FMA14773",
+  "nome_en": "Splenic artery",
+  "chave": "tronco-celiaco",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA14773.stl"
+ },
+ {
+  "fma": "FMA15571",
+  "nome_en": "Right ureter",
+  "chave": "ureter",
+  "lado": "D",
+  "sistema": "urinario",
+  "arquivo": "FMA15571.stl"
+ },
+ {
+  "fma": "FMA15572",
+  "nome_en": "Left ureter",
+  "chave": "ureter",
+  "lado": "E",
+  "sistema": "urinario",
+  "arquivo": "FMA15572.stl"
+ },
+ {
+  "fma": "FMA15629",
+  "nome_en": "Right adrenal gland",
+  "chave": "glandula-suprarrenal",
+  "lado": "D",
+  "sistema": "endocrino",
+  "arquivo": "FMA15629.stl"
+ },
+ {
+  "fma": "FMA15630",
+  "nome_en": "Left adrenal gland",
+  "chave": "glandula-suprarrenal",
+  "lado": "E",
+  "sistema": "endocrino",
+  "arquivo": "FMA15630.stl"
+ },
+ {
+  "fma": "FMA15900",
+  "nome_en": "Urinary bladder",
+  "chave": "bexiga-urinaria",
+  "lado": "",
+  "sistema": "urinario",
+  "arquivo": "FMA15900.stl"
+ },
+ {
+  "fma": "FMA16033",
+  "nome_en": "Intervertebral disk of first lumbar vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA16033.stl"
+ },
+ {
+  "fma": "FMA16034",
+  "nome_en": "Intervertebral disk of second lumbar vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA16034.stl"
+ },
+ {
+  "fma": "FMA16035",
+  "nome_en": "Intervertebral disk of third lumbar vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA16035.stl"
+ },
+ {
+  "fma": "FMA16036",
+  "nome_en": "Intervertebral disk of fourth lumbar vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA16036.stl"
+ },
+ {
+  "fma": "FMA16037",
+  "nome_en": "Intervertebral disk of fifth lumbar vertebra",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA16037.stl"
+ },
+ {
+  "fma": "FMA16202",
+  "nome_en": "Sacrum",
+  "chave": "sacro",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA16202.stl"
+ },
+ {
+  "fma": "FMA16586",
+  "nome_en": "Right hip bone",
+  "chave": "osso-do-quadril",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA16586.stl"
+ },
+ {
+  "fma": "FMA16587",
+  "nome_en": "Left hip bone",
+  "chave": "osso-do-quadril",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA16587.stl"
+ },
+ {
+  "fma": "FMA18247",
+  "nome_en": "Glans penis",
+  "chave": "glande-do-penis",
+  "lado": "",
+  "sistema": "genital",
+  "arquivo": "FMA18247.stl"
+ },
+ {
+  "fma": "FMA18256",
+  "nome_en": "Right epididymis",
+  "chave": "epididimo",
+  "lado": "D",
+  "sistema": "genital",
+  "arquivo": "FMA18256.stl"
+ },
+ {
+  "fma": "FMA18257",
+  "nome_en": "Left epididymis",
+  "chave": "epididimo",
+  "lado": "E",
+  "sistema": "genital",
+  "arquivo": "FMA18257.stl"
+ },
+ {
+  "fma": "FMA18806",
+  "nome_en": "Right external iliac artery",
+  "chave": "arterias-iliacas",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA18806.stl"
+ },
+ {
+  "fma": "FMA18807",
+  "nome_en": "Left external iliac artery",
+  "chave": "arterias-iliacas",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA18807.stl"
+ },
+ {
+  "fma": "FMA18809",
+  "nome_en": "Right internal iliac artery",
+  "chave": "arterias-iliacas",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA18809.stl"
+ },
+ {
+  "fma": "FMA18810",
+  "nome_en": "Left internal iliac artery",
+  "chave": "arterias-iliacas",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA18810.stl"
+ },
+ {
+  "fma": "FMA18885",
+  "nome_en": "Right external iliac vein",
+  "chave": "veias-iliacas",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA18885.stl"
+ },
+ {
+  "fma": "FMA18886",
+  "nome_en": "Left external iliac vein",
+  "chave": "veias-iliacas",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA18886.stl"
+ },
+ {
+  "fma": "FMA18887",
+  "nome_en": "Right internal iliac vein",
+  "chave": "veias-iliacas",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA18887.stl"
+ },
+ {
+  "fma": "FMA18888",
+  "nome_en": "Left internal iliac vein",
+  "chave": "veias-iliacas",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA18888.stl"
+ },
+ {
+  "fma": "FMA19235",
+  "nome_en": "Right deferent duct",
+  "chave": "ducto-deferente",
+  "lado": "D",
+  "sistema": "genital",
+  "arquivo": "FMA19235.stl"
+ },
+ {
+  "fma": "FMA19236",
+  "nome_en": "Left deferent duct",
+  "chave": "ducto-deferente",
+  "lado": "E",
+  "sistema": "genital",
+  "arquivo": "FMA19236.stl"
+ },
+ {
+  "fma": "FMA19387",
+  "nome_en": "Right seminal vesicle",
+  "chave": "glandula-seminal",
+  "lado": "D",
+  "sistema": "genital",
+  "arquivo": "FMA19387.stl"
+ },
+ {
+  "fma": "FMA19388",
+  "nome_en": "Left seminal vesicle",
+  "chave": "glandula-seminal",
+  "lado": "E",
+  "sistema": "genital",
+  "arquivo": "FMA19388.stl"
+ },
+ {
+  "fma": "FMA19617",
+  "nome_en": "Corpus spongiosum of penis",
+  "chave": "corpo-esponjoso",
+  "lado": "",
+  "sistema": "genital",
+  "arquivo": "FMA19617.stl"
+ },
+ {
+  "fma": "FMA19618",
+  "nome_en": "Corpus cavernosum of penis",
+  "chave": "corpos-cavernosos",
+  "lado": "",
+  "sistema": "genital",
+  "arquivo": "FMA19618.stl"
+ },
+ {
+  "fma": "FMA19667",
+  "nome_en": "Urethra",
+  "chave": "uretra",
+  "lado": "",
+  "sistema": "urinario",
+  "arquivo": "FMA19667.stl"
+ },
+ {
+  "fma": "FMA21387",
+  "nome_en": "Right common iliac vein",
+  "chave": "veias-iliacas",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA21387.stl"
+ },
+ {
+  "fma": "FMA21388",
+  "nome_en": "Left common iliac vein",
+  "chave": "veias-iliacas",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA21388.stl"
+ },
+ {
+  "fma": "FMA21930",
+  "nome_en": "External anal sphincter",
+  "chave": "esfincter-externo-do-anus",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA21930.stl"
+ },
+ {
+  "fma": "FMA21964",
+  "nome_en": "Right inguinal ligament",
+  "chave": "ligamento-inguinal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA21964.stl"
+ },
+ {
+  "fma": "FMA21965",
+  "nome_en": "Left inguinal ligament",
+  "chave": "ligamento-inguinal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA21965.stl"
+ },
+ {
+  "fma": "FMA22322",
+  "nome_en": "Right iliacus",
+  "chave": "iliaco",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22322.stl"
+ },
+ {
+  "fma": "FMA22323",
+  "nome_en": "Left iliacus",
+  "chave": "iliaco",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22323.stl"
+ },
+ {
+  "fma": "FMA22324",
+  "nome_en": "Right obturator internus",
+  "chave": "obturador-interno",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22324.stl"
+ },
+ {
+  "fma": "FMA22325",
+  "nome_en": "Left obturator internus",
+  "chave": "obturador-interno",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22325.stl"
+ },
+ {
+  "fma": "FMA22326",
+  "nome_en": "Right obturator externus",
+  "chave": "obturador-externo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22326.stl"
+ },
+ {
+  "fma": "FMA22327",
+  "nome_en": "Left obturator externus",
+  "chave": "obturador-externo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22327.stl"
+ },
+ {
+  "fma": "FMA22328",
+  "nome_en": "Right gluteus maximus",
+  "chave": "gluteo-maximo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22328.stl"
+ },
+ {
+  "fma": "FMA22329",
+  "nome_en": "Left gluteus maximus",
+  "chave": "gluteo-maximo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22329.stl"
+ },
+ {
+  "fma": "FMA22330",
+  "nome_en": "Right gluteus medius",
+  "chave": "gluteo-medio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22330.stl"
+ },
+ {
+  "fma": "FMA22331",
+  "nome_en": "Left gluteus medius",
+  "chave": "gluteo-medio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22331.stl"
+ },
+ {
+  "fma": "FMA22332",
+  "nome_en": "Right gluteus minimus",
+  "chave": "gluteo-minimo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22332.stl"
+ },
+ {
+  "fma": "FMA22333",
+  "nome_en": "Left gluteus minimus",
+  "chave": "gluteo-minimo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22333.stl"
+ },
+ {
+  "fma": "FMA22334",
+  "nome_en": "Right gemellus superior",
+  "chave": "gemeo-superior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22334.stl"
+ },
+ {
+  "fma": "FMA22335",
+  "nome_en": "Left gemellus superior",
+  "chave": "gemeo-superior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22335.stl"
+ },
+ {
+  "fma": "FMA22336",
+  "nome_en": "Right gemellus inferior",
+  "chave": "gemeo-inferior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22336.stl"
+ },
+ {
+  "fma": "FMA22337",
+  "nome_en": "Left gemellus inferior",
+  "chave": "gemeo-inferior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22337.stl"
+ },
+ {
+  "fma": "FMA22338",
+  "nome_en": "Right quadratus femoris",
+  "chave": "quadrado-femoral",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22338.stl"
+ },
+ {
+  "fma": "FMA22339",
+  "nome_en": "Left quadratus femoris",
+  "chave": "quadrado-femoral",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22339.stl"
+ },
+ {
+  "fma": "FMA22340",
+  "nome_en": "Right piriformis",
+  "chave": "piriforme",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22340.stl"
+ },
+ {
+  "fma": "FMA22341",
+  "nome_en": "Left piriformis",
+  "chave": "piriforme",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22341.stl"
+ },
+ {
+  "fma": "FMA22342",
+  "nome_en": "Right psoas major",
+  "chave": "psoas-maior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22342.stl"
+ },
+ {
+  "fma": "FMA22343",
+  "nome_en": "Left psoas major",
+  "chave": "psoas-maior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22343.stl"
+ },
+ {
+  "fma": "FMA22344",
+  "nome_en": "Right transversus abdominis",
+  "chave": "transverso-do-abdome",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22344.stl"
+ },
+ {
+  "fma": "FMA22345",
+  "nome_en": "Left transversus abdominis",
+  "chave": "transverso-do-abdome",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22345.stl"
+ },
+ {
+  "fma": "FMA22346",
+  "nome_en": "Right pyramidalis",
+  "chave": "piramidal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22346.stl"
+ },
+ {
+  "fma": "FMA22347",
+  "nome_en": "Left pyramidalis",
+  "chave": "piramidal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22347.stl"
+ },
+ {
+  "fma": "FMA22348",
+  "nome_en": "Right quadratus lumborum",
+  "chave": "quadrado-do-lombo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22348.stl"
+ },
+ {
+  "fma": "FMA22349",
+  "nome_en": "Left quadratus lumborum",
+  "chave": "quadrado-do-lombo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22349.stl"
+ },
+ {
+  "fma": "FMA22354",
+  "nome_en": "Right sartorius",
+  "chave": "sartorio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22354.stl"
+ },
+ {
+  "fma": "FMA22355",
+  "nome_en": "Left sartorius",
+  "chave": "sartorio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22355.stl"
+ },
+ {
+  "fma": "FMA22358",
+  "nome_en": "Right semitendinosus",
+  "chave": "semitendineo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22358.stl"
+ },
+ {
+  "fma": "FMA22359",
+  "nome_en": "Left semitendinosus",
+  "chave": "semitendineo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22359.stl"
+ },
+ {
+  "fma": "FMA22425",
+  "nome_en": "Right tensor fasciae latae",
+  "chave": "tensor-da-fascia-lata",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22425.stl"
+ },
+ {
+  "fma": "FMA22426",
+  "nome_en": "Left tensor fasciae latae",
+  "chave": "tensor-da-fascia-lata",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22426.stl"
+ },
+ {
+  "fma": "FMA22448",
+  "nome_en": "Right semimembranosus",
+  "chave": "semimembranaceo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22448.stl"
+ },
+ {
+  "fma": "FMA22449",
+  "nome_en": "Left semimembranosus",
+  "chave": "semimembranaceo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22449.stl"
+ },
+ {
+  "fma": "FMA22450",
+  "nome_en": "Right pectineus",
+  "chave": "pectineo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22450.stl"
+ },
+ {
+  "fma": "FMA22451",
+  "nome_en": "Left pectineus",
+  "chave": "pectineo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22451.stl"
+ },
+ {
+  "fma": "FMA22452",
+  "nome_en": "Right adductor brevis",
+  "chave": "adutor-curto",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22452.stl"
+ },
+ {
+  "fma": "FMA22454",
+  "nome_en": "Left adductor brevis",
+  "chave": "adutor-curto",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22454.stl"
+ },
+ {
+  "fma": "FMA22456",
+  "nome_en": "Right adductor longus",
+  "chave": "adutor-longo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22456.stl"
+ },
+ {
+  "fma": "FMA22457",
+  "nome_en": "Left adductor longus",
+  "chave": "adutor-longo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22457.stl"
+ },
+ {
+  "fma": "FMA22459",
+  "nome_en": "Right adductor magnus",
+  "chave": "adutor-magno",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22459.stl"
+ },
+ {
+  "fma": "FMA22460",
+  "nome_en": "Left adductor magnus",
+  "chave": "adutor-magno",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22460.stl"
+ },
+ {
+  "fma": "FMA22544",
+  "nome_en": "Right tibialis anterior",
+  "chave": "tibial-anterior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22544.stl"
+ },
+ {
+  "fma": "FMA22545",
+  "nome_en": "Left tibialis anterior",
+  "chave": "tibial-anterior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22545.stl"
+ },
+ {
+  "fma": "FMA22546",
+  "nome_en": "Right extensor hallucis longus",
+  "chave": "extensor-longo-do-halux",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22546.stl"
+ },
+ {
+  "fma": "FMA22547",
+  "nome_en": "Left extensor hallucis longus",
+  "chave": "extensor-longo-do-halux",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22547.stl"
+ },
+ {
+  "fma": "FMA22548",
+  "nome_en": "Right extensor digitorum longus",
+  "chave": "extensor-longo-dos-dedos",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22548.stl"
+ },
+ {
+  "fma": "FMA22549",
+  "nome_en": "Left extensor digitorum longus",
+  "chave": "extensor-longo-dos-dedos",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22549.stl"
+ },
+ {
+  "fma": "FMA22550",
+  "nome_en": "Right fibularis tertius",
+  "chave": "fibular-terceiro",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22550.stl"
+ },
+ {
+  "fma": "FMA22551",
+  "nome_en": "Left fibularis tertius",
+  "chave": "fibular-terceiro",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22551.stl"
+ },
+ {
+  "fma": "FMA22552",
+  "nome_en": "Right fibularis longus",
+  "chave": "fibular-longo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22552.stl"
+ },
+ {
+  "fma": "FMA22553",
+  "nome_en": "Left fibularis longus",
+  "chave": "fibular-longo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22553.stl"
+ },
+ {
+  "fma": "FMA22554",
+  "nome_en": "Right fibularis brevis",
+  "chave": "fibular-curto",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22554.stl"
+ },
+ {
+  "fma": "FMA22555",
+  "nome_en": "Left fibularis brevis",
+  "chave": "fibular-curto",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22555.stl"
+ },
+ {
+  "fma": "FMA22558",
+  "nome_en": "Right soleus",
+  "chave": "soleo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22558.stl"
+ },
+ {
+  "fma": "FMA22559",
+  "nome_en": "Left soleus",
+  "chave": "soleo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22559.stl"
+ },
+ {
+  "fma": "FMA22560",
+  "nome_en": "Right plantaris",
+  "chave": "plantar-musculo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22560.stl"
+ },
+ {
+  "fma": "FMA22561",
+  "nome_en": "Left plantaris",
+  "chave": "plantar-musculo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22561.stl"
+ },
+ {
+  "fma": "FMA22591",
+  "nome_en": "Right popliteus",
+  "chave": "popliteo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22591.stl"
+ },
+ {
+  "fma": "FMA22592",
+  "nome_en": "Left popliteus",
+  "chave": "popliteo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22592.stl"
+ },
+ {
+  "fma": "FMA22726",
+  "nome_en": "Right splenius cervicis",
+  "chave": "esplenio-do-pescoco",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22726.stl"
+ },
+ {
+  "fma": "FMA22727",
+  "nome_en": "Left splenius cervicis",
+  "chave": "esplenio-do-pescoco",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22727.stl"
+ },
+ {
+  "fma": "FMA22728",
+  "nome_en": "Right splenius capitis",
+  "chave": "esplenio-da-cabeca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22728.stl"
+ },
+ {
+  "fma": "FMA22729",
+  "nome_en": "Left splenius capitis",
+  "chave": "esplenio-da-cabeca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22729.stl"
+ },
+ {
+  "fma": "FMA22740",
+  "nome_en": "Right iliocostalis lumborum",
+  "chave": "iliocostal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22740.stl"
+ },
+ {
+  "fma": "FMA22741",
+  "nome_en": "Left iliocostalis lumborum",
+  "chave": "iliocostal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22741.stl"
+ },
+ {
+  "fma": "FMA22742",
+  "nome_en": "Right iliocostalis thoracis",
+  "chave": "iliocostal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22742.stl"
+ },
+ {
+  "fma": "FMA22743",
+  "nome_en": "Left iliocostalis thoracis",
+  "chave": "iliocostal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22743.stl"
+ },
+ {
+  "fma": "FMA22744",
+  "nome_en": "Right iliocostalis cervicis",
+  "chave": "iliocostal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22744.stl"
+ },
+ {
+  "fma": "FMA22745",
+  "nome_en": "Left iliocostalis cervicis",
+  "chave": "iliocostal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22745.stl"
+ },
+ {
+  "fma": "FMA22751",
+  "nome_en": "Right longissimus thoracis",
+  "chave": "longuissimo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22751.stl"
+ },
+ {
+  "fma": "FMA22753",
+  "nome_en": "Left longissimus thoracis",
+  "chave": "longuissimo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22753.stl"
+ },
+ {
+  "fma": "FMA22754",
+  "nome_en": "Right longissimus capitis",
+  "chave": "longuissimo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22754.stl"
+ },
+ {
+  "fma": "FMA22756",
+  "nome_en": "Left longissimus capitis",
+  "chave": "longuissimo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22756.stl"
+ },
+ {
+  "fma": "FMA22757",
+  "nome_en": "Right longissimus cervicis",
+  "chave": "longuissimo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22757.stl"
+ },
+ {
+  "fma": "FMA22758",
+  "nome_en": "Left longissimus cervicis",
+  "chave": "longuissimo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22758.stl"
+ },
+ {
+  "fma": "FMA22779",
+  "nome_en": "Right spinalis thoracis",
+  "chave": "espinal-musculo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22779.stl"
+ },
+ {
+  "fma": "FMA22780",
+  "nome_en": "Left spinalis thoracis",
+  "chave": "espinal-musculo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22780.stl"
+ },
+ {
+  "fma": "FMA22781",
+  "nome_en": "Right spinalis cervicis",
+  "chave": "espinal-musculo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22781.stl"
+ },
+ {
+  "fma": "FMA22782",
+  "nome_en": "Left spinalis cervicis",
+  "chave": "espinal-musculo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22782.stl"
+ },
+ {
+  "fma": "FMA22872",
+  "nome_en": "Right semispinalis thoracis",
+  "chave": "semiespinal-do-torax",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22872.stl"
+ },
+ {
+  "fma": "FMA22873",
+  "nome_en": "Left semispinalis thoracis",
+  "chave": "semiespinal-do-torax",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22873.stl"
+ },
+ {
+  "fma": "FMA22874",
+  "nome_en": "Right semispinalis cervicis",
+  "chave": "semiespinal-do-pescoco",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22874.stl"
+ },
+ {
+  "fma": "FMA22875",
+  "nome_en": "Left semispinalis cervicis",
+  "chave": "semiespinal-do-pescoco",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22875.stl"
+ },
+ {
+  "fma": "FMA22876",
+  "nome_en": "Right semispinalis capitis",
+  "chave": "semiespinal-da-cabeca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22876.stl"
+ },
+ {
+  "fma": "FMA22877",
+  "nome_en": "Left semispinalis capitis",
+  "chave": "semiespinal-da-cabeca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22877.stl"
+ },
+ {
+  "fma": "FMA22878",
+  "nome_en": "Right multifidus",
+  "chave": "multifido",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA22878.stl"
+ },
+ {
+  "fma": "FMA22879",
+  "nome_en": "Left multifidus",
+  "chave": "multifido",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA22879.stl"
+ },
+ {
+  "fma": "FMA23083",
+  "nome_en": "Thoracic rotator",
+  "chave": "rotadores",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA23083.stl"
+ },
+ {
+  "fma": "FMA23089",
+  "nome_en": "Right lumbar rotator",
+  "chave": "rotadores",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA23089.stl"
+ },
+ {
+  "fma": "FMA23090",
+  "nome_en": "Left lumbar rotator",
+  "chave": "rotadores",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA23090.stl"
+ },
+ {
+  "fma": "FMA230986",
+  "nome_en": "Middle phalanx of right little toe",
+  "chave": "falange-media-do-pe-5",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA230986.stl"
+ },
+ {
+  "fma": "FMA230988",
+  "nome_en": "Middle phalanx of left little toe",
+  "chave": "falange-media-do-pe-5",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA230988.stl"
+ },
+ {
+  "fma": "FMA23130",
+  "nome_en": "Right humerus",
+  "chave": "umero",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23130.stl"
+ },
+ {
+  "fma": "FMA23131",
+  "nome_en": "Left humerus",
+  "chave": "umero",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23131.stl"
+ },
+ {
+  "fma": "FMA23464",
+  "nome_en": "Right radius",
+  "chave": "radio",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23464.stl"
+ },
+ {
+  "fma": "FMA23465",
+  "nome_en": "Left radius",
+  "chave": "radio",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23465.stl"
+ },
+ {
+  "fma": "FMA23467",
+  "nome_en": "Right ulna",
+  "chave": "ulna",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23467.stl"
+ },
+ {
+  "fma": "FMA23468",
+  "nome_en": "Left ulna",
+  "chave": "ulna",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23468.stl"
+ },
+ {
+  "fma": "FMA23707",
+  "nome_en": "Interosseous membrane of right forearm",
+  "chave": "membranas-interosseas",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23707.stl"
+ },
+ {
+  "fma": "FMA23708",
+  "nome_en": "Interosseous membrane of left forearm",
+  "chave": "membranas-interosseas",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23708.stl"
+ },
+ {
+  "fma": "FMA23725",
+  "nome_en": "Right trapezoid",
+  "chave": "trapezoide",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23725.stl"
+ },
+ {
+  "fma": "FMA23938",
+  "nome_en": "Middle phalanx of left index finger",
+  "chave": "falange-media-da-mao-2",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23938.stl"
+ },
+ {
+  "fma": "FMA23940",
+  "nome_en": "Middle phalanx of left middle finger",
+  "chave": "falange-media-da-mao-3",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23940.stl"
+ },
+ {
+  "fma": "FMA23942",
+  "nome_en": "Middle phalanx of left ring finger",
+  "chave": "falange-media-da-mao-4",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23942.stl"
+ },
+ {
+  "fma": "FMA23944",
+  "nome_en": "Middle phalanx of left little finger",
+  "chave": "falange-media-da-mao-5",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23944.stl"
+ },
+ {
+  "fma": "FMA23951",
+  "nome_en": "Distal phalanx of left thumb",
+  "chave": "falange-distal-da-mao-1",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23951.stl"
+ },
+ {
+  "fma": "FMA23953",
+  "nome_en": "Distal phalanx of left index finger",
+  "chave": "falange-distal-da-mao-2",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23953.stl"
+ },
+ {
+  "fma": "FMA23955",
+  "nome_en": "Distal phalanx of left middle finger",
+  "chave": "falange-distal-da-mao-3",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23955.stl"
+ },
+ {
+  "fma": "FMA23957",
+  "nome_en": "Distal phalanx of left ring finger",
+  "chave": "falange-distal-da-mao-4",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23957.stl"
+ },
+ {
+  "fma": "FMA23959",
+  "nome_en": "Distal phalanx of left little finger",
+  "chave": "falange-distal-da-mao-5",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA23959.stl"
+ },
+ {
+  "fma": "FMA24435",
+  "nome_en": "Right scaphoid",
+  "chave": "escafoide",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24435.stl"
+ },
+ {
+  "fma": "FMA24436",
+  "nome_en": "Left scaphoid",
+  "chave": "escafoide",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24436.stl"
+ },
+ {
+  "fma": "FMA24437",
+  "nome_en": "Right lunate",
+  "chave": "semilunar",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24437.stl"
+ },
+ {
+  "fma": "FMA24438",
+  "nome_en": "Left lunate",
+  "chave": "semilunar",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24438.stl"
+ },
+ {
+  "fma": "FMA24439",
+  "nome_en": "Right triquetral",
+  "chave": "piramidal-osso",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24439.stl"
+ },
+ {
+  "fma": "FMA24440",
+  "nome_en": "Left triquetral",
+  "chave": "piramidal-osso",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24440.stl"
+ },
+ {
+  "fma": "FMA24441",
+  "nome_en": "Right pisiform",
+  "chave": "pisiforme",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24441.stl"
+ },
+ {
+  "fma": "FMA24442",
+  "nome_en": "Left pisiform",
+  "chave": "pisiforme",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24442.stl"
+ },
+ {
+  "fma": "FMA24443",
+  "nome_en": "Right trapezium",
+  "chave": "trapezio-osso",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24443.stl"
+ },
+ {
+  "fma": "FMA24444",
+  "nome_en": "Left trapezium",
+  "chave": "trapezio-osso",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24444.stl"
+ },
+ {
+  "fma": "FMA24445",
+  "nome_en": "Left trapezoid",
+  "chave": "trapezoide",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24445.stl"
+ },
+ {
+  "fma": "FMA24446",
+  "nome_en": "Right capitate",
+  "chave": "capitato",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24446.stl"
+ },
+ {
+  "fma": "FMA24447",
+  "nome_en": "Left capitate",
+  "chave": "capitato",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24447.stl"
+ },
+ {
+  "fma": "FMA24448",
+  "nome_en": "Right hamate",
+  "chave": "hamato",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24448.stl"
+ },
+ {
+  "fma": "FMA24449",
+  "nome_en": "Left hamate",
+  "chave": "hamato",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24449.stl"
+ },
+ {
+  "fma": "FMA24450",
+  "nome_en": "Proximal phalanx of right thumb",
+  "chave": "falange-proximal-da-mao-1",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24450.stl"
+ },
+ {
+  "fma": "FMA24451",
+  "nome_en": "Proximal phalanx of right index finger",
+  "chave": "falange-proximal-da-mao-2",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24451.stl"
+ },
+ {
+  "fma": "FMA24452",
+  "nome_en": "Proximal phalanx of right middle finger",
+  "chave": "falange-proximal-da-mao-3",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24452.stl"
+ },
+ {
+  "fma": "FMA24453",
+  "nome_en": "Proximal phalanx of right ring finger",
+  "chave": "falange-proximal-da-mao-4",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24453.stl"
+ },
+ {
+  "fma": "FMA24454",
+  "nome_en": "Proximal phalanx of right little finger",
+  "chave": "falange-proximal-da-mao-5",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24454.stl"
+ },
+ {
+  "fma": "FMA24455",
+  "nome_en": "Middle phalanx of right index finger",
+  "chave": "falange-media-da-mao-2",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24455.stl"
+ },
+ {
+  "fma": "FMA24456",
+  "nome_en": "Middle phalanx of right middle finger",
+  "chave": "falange-media-da-mao-3",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24456.stl"
+ },
+ {
+  "fma": "FMA24457",
+  "nome_en": "Middle phalanx of right ring finger",
+  "chave": "falange-media-da-mao-4",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24457.stl"
+ },
+ {
+  "fma": "FMA24458",
+  "nome_en": "Middle phalanx of right little finger",
+  "chave": "falange-media-da-mao-5",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24458.stl"
+ },
+ {
+  "fma": "FMA24459",
+  "nome_en": "Distal phalanx of right thumb",
+  "chave": "falange-distal-da-mao-1",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24459.stl"
+ },
+ {
+  "fma": "FMA24460",
+  "nome_en": "Distal phalanx of right index finger",
+  "chave": "falange-distal-da-mao-2",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24460.stl"
+ },
+ {
+  "fma": "FMA24461",
+  "nome_en": "Distal phalanx of right middle finger",
+  "chave": "falange-distal-da-mao-3",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24461.stl"
+ },
+ {
+  "fma": "FMA24462",
+  "nome_en": "Distal phalanx of right ring finger",
+  "chave": "falange-distal-da-mao-4",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24462.stl"
+ },
+ {
+  "fma": "FMA24463",
+  "nome_en": "Distal phalanx of right little finger",
+  "chave": "falange-distal-da-mao-5",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24463.stl"
+ },
+ {
+  "fma": "FMA24464",
+  "nome_en": "Right first metacarpal bone",
+  "chave": "metacarpal-1",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24464.stl"
+ },
+ {
+  "fma": "FMA24465",
+  "nome_en": "Left first metacarpal bone",
+  "chave": "metacarpal-1",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24465.stl"
+ },
+ {
+  "fma": "FMA24466",
+  "nome_en": "Right second metacarpal bone",
+  "chave": "metacarpal-2",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24466.stl"
+ },
+ {
+  "fma": "FMA24467",
+  "nome_en": "Left second metacarpal bone",
+  "chave": "metacarpal-2",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24467.stl"
+ },
+ {
+  "fma": "FMA24468",
+  "nome_en": "Right third metacarpal bone",
+  "chave": "metacarpal-3",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24468.stl"
+ },
+ {
+  "fma": "FMA24469",
+  "nome_en": "Left third metacarpal bone",
+  "chave": "metacarpal-3",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24469.stl"
+ },
+ {
+  "fma": "FMA24470",
+  "nome_en": "Right fourth metacarpal bone",
+  "chave": "metacarpal-4",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24470.stl"
+ },
+ {
+  "fma": "FMA24471",
+  "nome_en": "Left fourth metacarpal bone",
+  "chave": "metacarpal-4",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24471.stl"
+ },
+ {
+  "fma": "FMA24472",
+  "nome_en": "Right fifth metacarpal bone",
+  "chave": "metacarpal-5",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24472.stl"
+ },
+ {
+  "fma": "FMA24473",
+  "nome_en": "Left fifth metacarpal bone",
+  "chave": "metacarpal-5",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24473.stl"
+ },
+ {
+  "fma": "FMA24474",
+  "nome_en": "Right femur",
+  "chave": "femur",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24474.stl"
+ },
+ {
+  "fma": "FMA24475",
+  "nome_en": "Left femur",
+  "chave": "femur",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24475.stl"
+ },
+ {
+  "fma": "FMA24477",
+  "nome_en": "Right tibia",
+  "chave": "tibia",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24477.stl"
+ },
+ {
+  "fma": "FMA24478",
+  "nome_en": "Left tibia",
+  "chave": "tibia",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24478.stl"
+ },
+ {
+  "fma": "FMA24480",
+  "nome_en": "Right fibula",
+  "chave": "fibula",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24480.stl"
+ },
+ {
+  "fma": "FMA24481",
+  "nome_en": "Left fibula",
+  "chave": "fibula",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24481.stl"
+ },
+ {
+  "fma": "FMA24482",
+  "nome_en": "Right talus",
+  "chave": "talus",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24482.stl"
+ },
+ {
+  "fma": "FMA24483",
+  "nome_en": "Left talus",
+  "chave": "talus",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24483.stl"
+ },
+ {
+  "fma": "FMA24486",
+  "nome_en": "Right patella",
+  "chave": "patela",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24486.stl"
+ },
+ {
+  "fma": "FMA24487",
+  "nome_en": "Left patella",
+  "chave": "patela",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24487.stl"
+ },
+ {
+  "fma": "FMA24497",
+  "nome_en": "Right calcaneus",
+  "chave": "calcaneo",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24497.stl"
+ },
+ {
+  "fma": "FMA24498",
+  "nome_en": "Left calcaneus",
+  "chave": "calcaneo",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24498.stl"
+ },
+ {
+  "fma": "FMA24500",
+  "nome_en": "Navicular bone of right foot",
+  "chave": "navicular",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24500.stl"
+ },
+ {
+  "fma": "FMA24501",
+  "nome_en": "Navicular bone of left foot",
+  "chave": "navicular",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24501.stl"
+ },
+ {
+  "fma": "FMA24507",
+  "nome_en": "Right first metatarsal bone",
+  "chave": "metatarsal-1",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24507.stl"
+ },
+ {
+  "fma": "FMA24508",
+  "nome_en": "Left first metatarsal bone",
+  "chave": "metatarsal-1",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24508.stl"
+ },
+ {
+  "fma": "FMA24509",
+  "nome_en": "Right second metatarsal bone",
+  "chave": "metatarsal-2",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24509.stl"
+ },
+ {
+  "fma": "FMA24510",
+  "nome_en": "Left second metatarsal bone",
+  "chave": "metatarsal-2",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24510.stl"
+ },
+ {
+  "fma": "FMA24511",
+  "nome_en": "Right third metatarsal bone",
+  "chave": "metatarsal-3",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24511.stl"
+ },
+ {
+  "fma": "FMA24512",
+  "nome_en": "Left third metatarsal bone",
+  "chave": "metatarsal-3",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24512.stl"
+ },
+ {
+  "fma": "FMA24513",
+  "nome_en": "Right fourth metatarsal bone",
+  "chave": "metatarsal-4",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24513.stl"
+ },
+ {
+  "fma": "FMA24514",
+  "nome_en": "Left fourth metatarsal bone",
+  "chave": "metatarsal-4",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24514.stl"
+ },
+ {
+  "fma": "FMA24515",
+  "nome_en": "Right fifth metatarsal bone",
+  "chave": "metatarsal-5",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24515.stl"
+ },
+ {
+  "fma": "FMA24516",
+  "nome_en": "Left fifth metatarsal bone",
+  "chave": "metatarsal-5",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24516.stl"
+ },
+ {
+  "fma": "FMA24521",
+  "nome_en": "Right medial cuneiform bone",
+  "chave": "cuneiforme-medial",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24521.stl"
+ },
+ {
+  "fma": "FMA24522",
+  "nome_en": "Left medial cuneiform bone",
+  "chave": "cuneiforme-medial",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24522.stl"
+ },
+ {
+  "fma": "FMA24523",
+  "nome_en": "Right intermediate cuneiform bone",
+  "chave": "cuneiforme-intermedio",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24523.stl"
+ },
+ {
+  "fma": "FMA24524",
+  "nome_en": "Left intermediate cuneiform bone",
+  "chave": "cuneiforme-intermedio",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24524.stl"
+ },
+ {
+  "fma": "FMA24525",
+  "nome_en": "Right lateral cuneiform bone",
+  "chave": "cuneiforme-lateral",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24525.stl"
+ },
+ {
+  "fma": "FMA24526",
+  "nome_en": "Left lateral cuneiform bone",
+  "chave": "cuneiforme-lateral",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24526.stl"
+ },
+ {
+  "fma": "FMA24528",
+  "nome_en": "Right cuboid bone",
+  "chave": "cuboide",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24528.stl"
+ },
+ {
+  "fma": "FMA24529",
+  "nome_en": "Left cuboid bone",
+  "chave": "cuboide",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA24529.stl"
+ },
+ {
+  "fma": "FMA25058",
+  "nome_en": "Intervertebral disk of axis",
+  "chave": "discos-intervertebrais",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA25058.stl"
+ },
+ {
+  "fma": "FMA258714",
+  "nome_en": "Right thalamus",
+  "chave": "talamo",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA258714.stl"
+ },
+ {
+  "fma": "FMA258716",
+  "nome_en": "Left thalamus",
+  "chave": "talamo",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA258716.stl"
+ },
+ {
+  "fma": "FMA258847",
+  "nome_en": "Right calcaneal tendon",
+  "chave": "tendao-do-calcaneo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA258847.stl"
+ },
+ {
+  "fma": "FMA258850",
+  "nome_en": "Right intermediate tendon",
+  "chave": "digastrico",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA258850.stl"
+ },
+ {
+  "fma": "FMA264840",
+  "nome_en": "Left intermediate tendon",
+  "chave": "digastrico",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA264840.stl"
+ },
+ {
+  "fma": "FMA264844",
+  "nome_en": "Left calcaneal tendon",
+  "chave": "tendao-do-calcaneo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA264844.stl"
+ },
+ {
+  "fma": "FMA274027",
+  "nome_en": "Choroid plexus of right cerebral hemisphere",
+  "chave": "plexo-corioide",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA274027.stl"
+ },
+ {
+  "fma": "FMA274029",
+  "nome_en": "Choroid plexus of left cerebral hemisphere",
+  "chave": "plexo-corioide",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA274029.stl"
+ },
+ {
+  "fma": "FMA32530",
+  "nome_en": "Right rectus capitis posterior major",
+  "chave": "reto-posterior-maior-da-cabeca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA32530.stl"
+ },
+ {
+  "fma": "FMA32531",
+  "nome_en": "Left rectus capitis posterior major",
+  "chave": "reto-posterior-maior-da-cabeca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA32531.stl"
+ },
+ {
+  "fma": "FMA32532",
+  "nome_en": "Right rectus capitis posterior minor",
+  "chave": "reto-posterior-menor-da-cabeca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA32532.stl"
+ },
+ {
+  "fma": "FMA32533",
+  "nome_en": "Left rectus capitis posterior minor",
+  "chave": "reto-posterior-menor-da-cabeca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA32533.stl"
+ },
+ {
+  "fma": "FMA32534",
+  "nome_en": "Right obliquus capitis superior",
+  "chave": "obliquo-superior-da-cabeca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA32534.stl"
+ },
+ {
+  "fma": "FMA32535",
+  "nome_en": "Left obliquus capitis superior",
+  "chave": "obliquo-superior-da-cabeca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA32535.stl"
+ },
+ {
+  "fma": "FMA32536",
+  "nome_en": "Right obliquus capitis inferior",
+  "chave": "obliquo-inferior-da-cabeca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA32536.stl"
+ },
+ {
+  "fma": "FMA32537",
+  "nome_en": "Left obliquus capitis inferior",
+  "chave": "obliquo-inferior-da-cabeca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA32537.stl"
+ },
+ {
+  "fma": "FMA32540",
+  "nome_en": "Right levator scapulae",
+  "chave": "levantador-da-escapula",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA32540.stl"
+ },
+ {
+  "fma": "FMA32541",
+  "nome_en": "Left levator scapulae",
+  "chave": "levantador-da-escapula",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA32541.stl"
+ },
+ {
+  "fma": "FMA32544",
+  "nome_en": "Right supraspinatus",
+  "chave": "supraespinal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA32544.stl"
+ },
+ {
+  "fma": "FMA32545",
+  "nome_en": "Left supraspinatus",
+  "chave": "supraespinal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA32545.stl"
+ },
+ {
+  "fma": "FMA32547",
+  "nome_en": "Right infraspinatus",
+  "chave": "infraespinal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA32547.stl"
+ },
+ {
+  "fma": "FMA32548",
+  "nome_en": "Left infraspinatus",
+  "chave": "infraespinal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA32548.stl"
+ },
+ {
+  "fma": "FMA32551",
+  "nome_en": "Right teres major",
+  "chave": "redondo-maior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA32551.stl"
+ },
+ {
+  "fma": "FMA32552",
+  "nome_en": "Left teres major",
+  "chave": "redondo-maior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA32552.stl"
+ },
+ {
+  "fma": "FMA32553",
+  "nome_en": "Right teres minor",
+  "chave": "redondo-menor",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA32553.stl"
+ },
+ {
+  "fma": "FMA32554",
+  "nome_en": "Left teres minor",
+  "chave": "redondo-menor",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA32554.stl"
+ },
+ {
+  "fma": "FMA32634",
+  "nome_en": "Proximal phalanx of right second toe",
+  "chave": "falange-proximal-do-pe-2",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32634.stl"
+ },
+ {
+  "fma": "FMA32635",
+  "nome_en": "Proximal phalanx of left second toe",
+  "chave": "falange-proximal-do-pe-2",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32635.stl"
+ },
+ {
+  "fma": "FMA32636",
+  "nome_en": "Proximal phalanx of right third toe",
+  "chave": "falange-proximal-do-pe-3",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32636.stl"
+ },
+ {
+  "fma": "FMA32637",
+  "nome_en": "Proximal phalanx of left third toe",
+  "chave": "falange-proximal-do-pe-3",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32637.stl"
+ },
+ {
+  "fma": "FMA32638",
+  "nome_en": "Proximal phalanx of right fourth toe",
+  "chave": "falange-proximal-do-pe-4",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32638.stl"
+ },
+ {
+  "fma": "FMA32639",
+  "nome_en": "Proximal phalanx of left fourth toe",
+  "chave": "falange-proximal-do-pe-4",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32639.stl"
+ },
+ {
+  "fma": "FMA32640",
+  "nome_en": "Proximal phalanx of right little toe",
+  "chave": "falange-proximal-do-pe-5",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32640.stl"
+ },
+ {
+  "fma": "FMA32641",
+  "nome_en": "Proximal phalanx of left little toe",
+  "chave": "falange-proximal-do-pe-5",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32641.stl"
+ },
+ {
+  "fma": "FMA32642",
+  "nome_en": "Middle phalanx of right second toe",
+  "chave": "falange-media-do-pe-2",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32642.stl"
+ },
+ {
+  "fma": "FMA32643",
+  "nome_en": "Middle phalanx of left second toe",
+  "chave": "falange-media-do-pe-2",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32643.stl"
+ },
+ {
+  "fma": "FMA32644",
+  "nome_en": "Middle phalanx of right third toe",
+  "chave": "falange-media-do-pe-3",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32644.stl"
+ },
+ {
+  "fma": "FMA32645",
+  "nome_en": "Middle phalanx of left third toe",
+  "chave": "falange-media-do-pe-3",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32645.stl"
+ },
+ {
+  "fma": "FMA32646",
+  "nome_en": "Middle phalanx of right fourth toe",
+  "chave": "falange-media-do-pe-4",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32646.stl"
+ },
+ {
+  "fma": "FMA32647",
+  "nome_en": "Middle phalanx of left fourth toe",
+  "chave": "falange-media-do-pe-4",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32647.stl"
+ },
+ {
+  "fma": "FMA32650",
+  "nome_en": "Distal phalanx of right big toe",
+  "chave": "falange-distal-do-pe-1",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32650.stl"
+ },
+ {
+  "fma": "FMA32651",
+  "nome_en": "Distal phalanx of left big toe",
+  "chave": "falange-distal-do-pe-1",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32651.stl"
+ },
+ {
+  "fma": "FMA32652",
+  "nome_en": "Distal phalanx of right second toe",
+  "chave": "falange-distal-do-pe-2",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32652.stl"
+ },
+ {
+  "fma": "FMA32653",
+  "nome_en": "Distal phalanx of left second toe",
+  "chave": "falange-distal-do-pe-2",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32653.stl"
+ },
+ {
+  "fma": "FMA32654",
+  "nome_en": "Distal phalanx of right third toe",
+  "chave": "falange-distal-do-pe-3",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32654.stl"
+ },
+ {
+  "fma": "FMA32655",
+  "nome_en": "Distal phalanx of left third toe",
+  "chave": "falange-distal-do-pe-3",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32655.stl"
+ },
+ {
+  "fma": "FMA32656",
+  "nome_en": "Distal phalanx of right fourth toe",
+  "chave": "falange-distal-do-pe-4",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32656.stl"
+ },
+ {
+  "fma": "FMA32657",
+  "nome_en": "Distal phalanx of left fourth toe",
+  "chave": "falange-distal-do-pe-4",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32657.stl"
+ },
+ {
+  "fma": "FMA32658",
+  "nome_en": "Distal phalanx of right little toe",
+  "chave": "falange-distal-do-pe-5",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32658.stl"
+ },
+ {
+  "fma": "FMA32659",
+  "nome_en": "Distal phalanx of left little toe",
+  "chave": "falange-distal-do-pe-5",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA32659.stl"
+ },
+ {
+  "fma": "FMA33581",
+  "nome_en": "Ascending part of right trapezius",
+  "chave": "trapezio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA33581.stl"
+ },
+ {
+  "fma": "FMA33583",
+  "nome_en": "Ascending part of left trapezius",
+  "chave": "trapezio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA33583.stl"
+ },
+ {
+  "fma": "FMA33584",
+  "nome_en": "Transverse part of right trapezius",
+  "chave": "trapezio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA33584.stl"
+ },
+ {
+  "fma": "FMA33585",
+  "nome_en": "Transverse part of left trapezius",
+  "chave": "trapezio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA33585.stl"
+ },
+ {
+  "fma": "FMA33586",
+  "nome_en": "Descending part of right trapezius",
+  "chave": "trapezio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA33586.stl"
+ },
+ {
+  "fma": "FMA33587",
+  "nome_en": "Descending part of left trapezius",
+  "chave": "trapezio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA33587.stl"
+ },
+ {
+  "fma": "FMA34680",
+  "nome_en": "Clavicular part of right deltoid",
+  "chave": "deltoide",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA34680.stl"
+ },
+ {
+  "fma": "FMA34681",
+  "nome_en": "Clavicular part of left deltoid",
+  "chave": "deltoide",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA34681.stl"
+ },
+ {
+  "fma": "FMA34682",
+  "nome_en": "Acromial part of right deltoid",
+  "chave": "deltoide",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA34682.stl"
+ },
+ {
+  "fma": "FMA34683",
+  "nome_en": "Acromial part of left deltoid",
+  "chave": "deltoide",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA34683.stl"
+ },
+ {
+  "fma": "FMA34684",
+  "nome_en": "Spinal part of right deltoid",
+  "chave": "deltoide",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA34684.stl"
+ },
+ {
+  "fma": "FMA34685",
+  "nome_en": "Spinal part of left deltoid",
+  "chave": "deltoide",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA34685.stl"
+ },
+ {
+  "fma": "FMA34690",
+  "nome_en": "Clavicular part of right pectoralis major",
+  "chave": "peitoral-maior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA34690.stl"
+ },
+ {
+  "fma": "FMA34691",
+  "nome_en": "Clavicular part of left pectoralis major",
+  "chave": "peitoral-maior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA34691.stl"
+ },
+ {
+  "fma": "FMA35192",
+  "nome_en": "Interosseous membrane of right leg",
+  "chave": "membranas-interosseas",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA35192.stl"
+ },
+ {
+  "fma": "FMA35193",
+  "nome_en": "Interosseous membrane of left leg",
+  "chave": "membranas-interosseas",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA35193.stl"
+ },
+ {
+  "fma": "FMA3736",
+  "nome_en": "Ascending aorta",
+  "chave": "aorta",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3736.stl"
+ },
+ {
+  "fma": "FMA37386",
+  "nome_en": "Right abductor pollicis brevis",
+  "chave": "abdutor-curto-do-polegar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37386.stl"
+ },
+ {
+  "fma": "FMA37387",
+  "nome_en": "Left abductor pollicis brevis",
+  "chave": "abdutor-curto-do-polegar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37387.stl"
+ },
+ {
+  "fma": "FMA37390",
+  "nome_en": "Right opponens pollicis",
+  "chave": "oponente-do-polegar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37390.stl"
+ },
+ {
+  "fma": "FMA37391",
+  "nome_en": "Left opponens pollicis",
+  "chave": "oponente-do-polegar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37391.stl"
+ },
+ {
+  "fma": "FMA37396",
+  "nome_en": "Abductor digiti minimi of right hand",
+  "chave": "abdutor-do-dedo-minimo-da-mao",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37396.stl"
+ },
+ {
+  "fma": "FMA37397",
+  "nome_en": "Abductor digiti minimi of left hand",
+  "chave": "abdutor-do-dedo-minimo-da-mao",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37397.stl"
+ },
+ {
+  "fma": "FMA37398",
+  "nome_en": "Flexor digiti minimi brevis of right hand",
+  "chave": "flexor-curto-do-dedo-minimo-da-mao",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37398.stl"
+ },
+ {
+  "fma": "FMA37399",
+  "nome_en": "Flexor digiti minimi brevis of left hand",
+  "chave": "flexor-curto-do-dedo-minimo-da-mao",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37399.stl"
+ },
+ {
+  "fma": "FMA37400",
+  "nome_en": "Opponens digiti minimi of right hand",
+  "chave": "oponente-do-dedo-minimo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37400.stl"
+ },
+ {
+  "fma": "FMA37401",
+  "nome_en": "Opponens digiti minimi of left hand",
+  "chave": "oponente-do-dedo-minimo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37401.stl"
+ },
+ {
+  "fma": "FMA37459",
+  "nome_en": "Right abductor hallucis",
+  "chave": "abdutor-do-halux",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37459.stl"
+ },
+ {
+  "fma": "FMA37460",
+  "nome_en": "Left abductor hallucis",
+  "chave": "abdutor-do-halux",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37460.stl"
+ },
+ {
+  "fma": "FMA37461",
+  "nome_en": "Right flexor digitorum brevis",
+  "chave": "flexor-curto-dos-dedos",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37461.stl"
+ },
+ {
+  "fma": "FMA37462",
+  "nome_en": "Left flexor digitorum brevis",
+  "chave": "flexor-curto-dos-dedos",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37462.stl"
+ },
+ {
+  "fma": "FMA37463",
+  "nome_en": "Abductor digiti minimi of right foot",
+  "chave": "abdutor-do-dedo-minimo-do-pe",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37463.stl"
+ },
+ {
+  "fma": "FMA37464",
+  "nome_en": "Abductor digiti minimi of left foot",
+  "chave": "abdutor-do-dedo-minimo-do-pe",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37464.stl"
+ },
+ {
+  "fma": "FMA37465",
+  "nome_en": "Right flexor accessorius",
+  "chave": "quadrado-plantar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37465.stl"
+ },
+ {
+  "fma": "FMA37466",
+  "nome_en": "Left flexor accessorius",
+  "chave": "quadrado-plantar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37466.stl"
+ },
+ {
+  "fma": "FMA37471",
+  "nome_en": "Flexor digiti minimi brevis of right foot",
+  "chave": "flexor-curto-do-dedo-minimo-do-pe",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37471.stl"
+ },
+ {
+  "fma": "FMA37472",
+  "nome_en": "Flexor digiti minimi brevis of left foot",
+  "chave": "flexor-curto-do-dedo-minimo-do-pe",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37472.stl"
+ },
+ {
+  "fma": "FMA37483",
+  "nome_en": "Fourth lumbrical of right foot",
+  "chave": "lumbricais-do-pe",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37483.stl"
+ },
+ {
+  "fma": "FMA37484",
+  "nome_en": "Fourth lumbrical of left foot",
+  "chave": "lumbricais-do-pe",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37484.stl"
+ },
+ {
+  "fma": "FMA37485",
+  "nome_en": "Third lumbrical of right foot",
+  "chave": "lumbricais-do-pe",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37485.stl"
+ },
+ {
+  "fma": "FMA37486",
+  "nome_en": "Third lumbrical of left foot",
+  "chave": "lumbricais-do-pe",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37486.stl"
+ },
+ {
+  "fma": "FMA37665",
+  "nome_en": "Right coracobrachialis",
+  "chave": "coracobraquial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37665.stl"
+ },
+ {
+  "fma": "FMA37666",
+  "nome_en": "Left coracobrachialis",
+  "chave": "coracobraquial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37666.stl"
+ },
+ {
+  "fma": "FMA37668",
+  "nome_en": "Right brachialis",
+  "chave": "braquial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37668.stl"
+ },
+ {
+  "fma": "FMA37669",
+  "nome_en": "Left brachialis",
+  "chave": "braquial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37669.stl"
+ },
+ {
+  "fma": "FMA3768",
+  "nome_en": "Arch of aorta",
+  "chave": "aorta",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3768.stl"
+ },
+ {
+  "fma": "FMA37684",
+  "nome_en": "Short head of right biceps brachii",
+  "chave": "biceps-braquial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37684.stl"
+ },
+ {
+  "fma": "FMA37685",
+  "nome_en": "Short head of left biceps brachii",
+  "chave": "biceps-braquial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37685.stl"
+ },
+ {
+  "fma": "FMA37686",
+  "nome_en": "Long head of right biceps brachii",
+  "chave": "biceps-braquial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37686.stl"
+ },
+ {
+  "fma": "FMA37687",
+  "nome_en": "Long head of left biceps brachii",
+  "chave": "biceps-braquial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37687.stl"
+ },
+ {
+  "fma": "FMA37695",
+  "nome_en": "Medial head of right triceps brachii",
+  "chave": "triceps-braquial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37695.stl"
+ },
+ {
+  "fma": "FMA37696",
+  "nome_en": "Medial head of left triceps brachii",
+  "chave": "triceps-braquial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37696.stl"
+ },
+ {
+  "fma": "FMA37697",
+  "nome_en": "Lateral head of right triceps brachii",
+  "chave": "triceps-braquial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37697.stl"
+ },
+ {
+  "fma": "FMA37698",
+  "nome_en": "Lateral head of left triceps brachii",
+  "chave": "triceps-braquial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37698.stl"
+ },
+ {
+  "fma": "FMA37699",
+  "nome_en": "Long head of right triceps brachii",
+  "chave": "triceps-braquial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37699.stl"
+ },
+ {
+  "fma": "FMA37700",
+  "nome_en": "Long head of left triceps brachii",
+  "chave": "triceps-braquial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37700.stl"
+ },
+ {
+  "fma": "FMA37705",
+  "nome_en": "Right anconeus",
+  "chave": "anconeo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37705.stl"
+ },
+ {
+  "fma": "FMA37706",
+  "nome_en": "Left anconeus",
+  "chave": "anconeo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37706.stl"
+ },
+ {
+  "fma": "FMA37717",
+  "nome_en": "First lumbrical of right foot",
+  "chave": "lumbricais-do-pe",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37717.stl"
+ },
+ {
+  "fma": "FMA37718",
+  "nome_en": "First lumbrical of left foot",
+  "chave": "lumbricais-do-pe",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37718.stl"
+ },
+ {
+  "fma": "FMA37719",
+  "nome_en": "Second lumbrical of right foot",
+  "chave": "lumbricais-do-pe",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37719.stl"
+ },
+ {
+  "fma": "FMA37720",
+  "nome_en": "Second lumbrical of left foot",
+  "chave": "lumbricais-do-pe",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37720.stl"
+ },
+ {
+  "fma": "FMA37741",
+  "nome_en": "Third plantar interosseous of right foot",
+  "chave": "interosseos-plantares",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37741.stl"
+ },
+ {
+  "fma": "FMA37742",
+  "nome_en": "Third plantar interosseous of left foot",
+  "chave": "interosseos-plantares",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37742.stl"
+ },
+ {
+  "fma": "FMA37743",
+  "nome_en": "Second plantar interosseous of right foot",
+  "chave": "interosseos-plantares",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37743.stl"
+ },
+ {
+  "fma": "FMA37744",
+  "nome_en": "Second plantar interosseous of left foot",
+  "chave": "interosseos-plantares",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37744.stl"
+ },
+ {
+  "fma": "FMA37745",
+  "nome_en": "First plantar interosseous of right foot",
+  "chave": "interosseos-plantares",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA37745.stl"
+ },
+ {
+  "fma": "FMA37746",
+  "nome_en": "First plantar interosseous of left foot",
+  "chave": "interosseos-plantares",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA37746.stl"
+ },
+ {
+  "fma": "FMA3784",
+  "nome_en": "Descending aorta",
+  "chave": "aorta",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3784.stl"
+ },
+ {
+  "fma": "FMA3802",
+  "nome_en": "Trunk of right coronary artery",
+  "chave": "arterias-coronarias",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3802.stl"
+ },
+ {
+  "fma": "FMA3818",
+  "nome_en": "Marginal branch of right coronary artery",
+  "chave": "arterias-coronarias",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3818.stl"
+ },
+ {
+  "fma": "FMA3840",
+  "nome_en": "Posterior interventricular branch of right coronary artery",
+  "chave": "arterias-coronarias",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3840.stl"
+ },
+ {
+  "fma": "FMA38454",
+  "nome_en": "Right pronator quadratus",
+  "chave": "pronador-quadrado",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38454.stl"
+ },
+ {
+  "fma": "FMA38455",
+  "nome_en": "Left pronator quadratus",
+  "chave": "pronador-quadrado",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38455.stl"
+ },
+ {
+  "fma": "FMA38460",
+  "nome_en": "Right flexor carpi radialis",
+  "chave": "flexor-radial-do-carpo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38460.stl"
+ },
+ {
+  "fma": "FMA38461",
+  "nome_en": "Left flexor carpi radialis",
+  "chave": "flexor-radial-do-carpo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38461.stl"
+ },
+ {
+  "fma": "FMA38463",
+  "nome_en": "Right palmaris longus",
+  "chave": "palmar-longo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38463.stl"
+ },
+ {
+  "fma": "FMA38464",
+  "nome_en": "Left palmaris longus",
+  "chave": "palmar-longo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38464.stl"
+ },
+ {
+  "fma": "FMA38479",
+  "nome_en": "Right flexor digitorum profundus",
+  "chave": "flexor-profundo-dos-dedos",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38479.stl"
+ },
+ {
+  "fma": "FMA38480",
+  "nome_en": "Left flexor digitorum profundus",
+  "chave": "flexor-profundo-dos-dedos",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38480.stl"
+ },
+ {
+  "fma": "FMA38482",
+  "nome_en": "Right flexor pollicis longus",
+  "chave": "flexor-longo-do-polegar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38482.stl"
+ },
+ {
+  "fma": "FMA38484",
+  "nome_en": "Left flexor pollicis longus",
+  "chave": "flexor-longo-do-polegar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38484.stl"
+ },
+ {
+  "fma": "FMA38486",
+  "nome_en": "Right brachioradialis",
+  "chave": "braquiorradial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38486.stl"
+ },
+ {
+  "fma": "FMA38487",
+  "nome_en": "Left brachioradialis",
+  "chave": "braquiorradial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38487.stl"
+ },
+ {
+  "fma": "FMA38495",
+  "nome_en": "Right extensor carpi radialis longus",
+  "chave": "extensor-radial-longo-do-carpo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38495.stl"
+ },
+ {
+  "fma": "FMA38496",
+  "nome_en": "Left extensor carpi radialis longus",
+  "chave": "extensor-radial-longo-do-carpo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38496.stl"
+ },
+ {
+  "fma": "FMA38498",
+  "nome_en": "Right extensor carpi radialis brevis",
+  "chave": "extensor-radial-curto-do-carpo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38498.stl"
+ },
+ {
+  "fma": "FMA38499",
+  "nome_en": "Left extensor carpi radialis brevis",
+  "chave": "extensor-radial-curto-do-carpo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38499.stl"
+ },
+ {
+  "fma": "FMA38501",
+  "nome_en": "Right extensor digitorum",
+  "chave": "extensor-dos-dedos",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38501.stl"
+ },
+ {
+  "fma": "FMA38502",
+  "nome_en": "Left extensor digitorum",
+  "chave": "extensor-dos-dedos",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38502.stl"
+ },
+ {
+  "fma": "FMA38504",
+  "nome_en": "Right extensor digiti minimi",
+  "chave": "extensor-do-dedo-minimo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38504.stl"
+ },
+ {
+  "fma": "FMA38505",
+  "nome_en": "Left extensor digiti minimi",
+  "chave": "extensor-do-dedo-minimo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38505.stl"
+ },
+ {
+  "fma": "FMA38513",
+  "nome_en": "Right supinator",
+  "chave": "supinador",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38513.stl"
+ },
+ {
+  "fma": "FMA38514",
+  "nome_en": "Left supinator",
+  "chave": "supinador",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38514.stl"
+ },
+ {
+  "fma": "FMA38516",
+  "nome_en": "Right abductor pollicis longus",
+  "chave": "abdutor-longo-do-polegar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38516.stl"
+ },
+ {
+  "fma": "FMA38517",
+  "nome_en": "Left abductor pollicis longus",
+  "chave": "abdutor-longo-do-polegar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38517.stl"
+ },
+ {
+  "fma": "FMA38519",
+  "nome_en": "Right extensor pollicis brevis",
+  "chave": "extensor-curto-do-polegar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38519.stl"
+ },
+ {
+  "fma": "FMA38520",
+  "nome_en": "Left extensor pollicis brevis",
+  "chave": "extensor-curto-do-polegar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38520.stl"
+ },
+ {
+  "fma": "FMA38522",
+  "nome_en": "Right extensor pollicis longus",
+  "chave": "extensor-longo-do-polegar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38522.stl"
+ },
+ {
+  "fma": "FMA38523",
+  "nome_en": "Left extensor pollicis longus",
+  "chave": "extensor-longo-do-polegar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38523.stl"
+ },
+ {
+  "fma": "FMA38525",
+  "nome_en": "Right extensor indicis",
+  "chave": "extensor-do-indicador",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38525.stl"
+ },
+ {
+  "fma": "FMA38526",
+  "nome_en": "Left extensor indicis",
+  "chave": "extensor-do-indicador",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38526.stl"
+ },
+ {
+  "fma": "FMA38560",
+  "nome_en": "Humeral head of right pronator teres",
+  "chave": "pronador-redondo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38560.stl"
+ },
+ {
+  "fma": "FMA38561",
+  "nome_en": "Humeral head of left pronator teres",
+  "chave": "pronador-redondo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38561.stl"
+ },
+ {
+  "fma": "FMA38562",
+  "nome_en": "Ulnar head of right pronator teres",
+  "chave": "pronador-redondo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38562.stl"
+ },
+ {
+  "fma": "FMA38563",
+  "nome_en": "Ulnar head of left pronator teres",
+  "chave": "pronador-redondo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38563.stl"
+ },
+ {
+  "fma": "FMA38617",
+  "nome_en": "Humeral head of right flexor carpi ulnaris",
+  "chave": "flexor-ulnar-do-carpo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38617.stl"
+ },
+ {
+  "fma": "FMA38618",
+  "nome_en": "Humeral head of left flexor carpi ulnaris",
+  "chave": "flexor-ulnar-do-carpo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38618.stl"
+ },
+ {
+  "fma": "FMA38619",
+  "nome_en": "Ulnar head of right flexor carpi ulnaris",
+  "chave": "flexor-ulnar-do-carpo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38619.stl"
+ },
+ {
+  "fma": "FMA38620",
+  "nome_en": "Ulnar head of left flexor carpi ulnaris",
+  "chave": "flexor-ulnar-do-carpo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38620.stl"
+ },
+ {
+  "fma": "FMA3862",
+  "nome_en": "Anterior interventricular branch of left coronary artery",
+  "chave": "arterias-coronarias",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3862.stl"
+ },
+ {
+  "fma": "FMA38638",
+  "nome_en": "Humeroulnar head of right flexor digitorum superficialis",
+  "chave": "flexor-superficial-dos-dedos",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38638.stl"
+ },
+ {
+  "fma": "FMA38639",
+  "nome_en": "Humeroulnar head of left flexor digitorum superficialis",
+  "chave": "flexor-superficial-dos-dedos",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38639.stl"
+ },
+ {
+  "fma": "FMA38640",
+  "nome_en": "Radial head of right flexor digitorum superficialis",
+  "chave": "flexor-superficial-dos-dedos",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38640.stl"
+ },
+ {
+  "fma": "FMA38641",
+  "nome_en": "Radial head of left flexor digitorum superficialis",
+  "chave": "flexor-superficial-dos-dedos",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38641.stl"
+ },
+ {
+  "fma": "FMA38928",
+  "nome_en": "Right rectus femoris",
+  "chave": "reto-femoral",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38928.stl"
+ },
+ {
+  "fma": "FMA38929",
+  "nome_en": "Left rectus femoris",
+  "chave": "reto-femoral",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38929.stl"
+ },
+ {
+  "fma": "FMA38930",
+  "nome_en": "Right vastus lateralis",
+  "chave": "vasto-lateral",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38930.stl"
+ },
+ {
+  "fma": "FMA38931",
+  "nome_en": "Left vastus lateralis",
+  "chave": "vasto-lateral",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38931.stl"
+ },
+ {
+  "fma": "FMA38932",
+  "nome_en": "Right vastus medialis",
+  "chave": "vasto-medial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38932.stl"
+ },
+ {
+  "fma": "FMA38933",
+  "nome_en": "Left vastus medialis",
+  "chave": "vasto-medial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38933.stl"
+ },
+ {
+  "fma": "FMA38934",
+  "nome_en": "Right vastus intermedius",
+  "chave": "vasto-intermedio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA38934.stl"
+ },
+ {
+  "fma": "FMA38935",
+  "nome_en": "Left vastus intermedius",
+  "chave": "vasto-intermedio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA38935.stl"
+ },
+ {
+  "fma": "FMA3895",
+  "nome_en": "Circumflex branch of left coronary artery",
+  "chave": "arterias-coronarias",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3895.stl"
+ },
+ {
+  "fma": "FMA3932",
+  "nome_en": "Brachiocephalic artery",
+  "chave": "tronco-braquiocefalico",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3932.stl"
+ },
+ {
+  "fma": "FMA3941",
+  "nome_en": "Right common carotid artery",
+  "chave": "carotida-comum",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3941.stl"
+ },
+ {
+  "fma": "FMA3953",
+  "nome_en": "Right subclavian artery",
+  "chave": "arteria-subclavia",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA3953.stl"
+ },
+ {
+  "fma": "FMA40120",
+  "nome_en": "Flexor retinaculum of right wrist",
+  "chave": "retinaculo-dos-flexores",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA40120.stl"
+ },
+ {
+  "fma": "FMA40121",
+  "nome_en": "Flexor retinaculum of left wrist",
+  "chave": "retinaculo-dos-flexores",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA40121.stl"
+ },
+ {
+  "fma": "FMA4058",
+  "nome_en": "Left common carotid artery",
+  "chave": "carotida-comum",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4058.stl"
+ },
+ {
+  "fma": "FMA42398",
+  "nome_en": "Set of lumbricals of right hand",
+  "chave": "lumbricais-da-mao",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA42398.stl"
+ },
+ {
+  "fma": "FMA42399",
+  "nome_en": "Set of lumbricals of left hand",
+  "chave": "lumbricais-da-mao",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA42399.stl"
+ },
+ {
+  "fma": "FMA42402",
+  "nome_en": "Set of palmar interossei of right hand",
+  "chave": "interosseos-palmares",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA42402.stl"
+ },
+ {
+  "fma": "FMA42403",
+  "nome_en": "Set of palmar interossei of left hand",
+  "chave": "interosseos-palmares",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA42403.stl"
+ },
+ {
+  "fma": "FMA42404",
+  "nome_en": "Set of dorsal interossei of right hand",
+  "chave": "interosseos-dorsais-da-mao",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA42404.stl"
+ },
+ {
+  "fma": "FMA42405",
+  "nome_en": "Set of dorsal interossei of left hand",
+  "chave": "interosseos-dorsais-da-mao",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA42405.stl"
+ },
+ {
+  "fma": "FMA43253",
+  "nome_en": "Proximal phalanx of right big toe",
+  "chave": "falange-proximal-do-pe-1",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA43253.stl"
+ },
+ {
+  "fma": "FMA43254",
+  "nome_en": "Proximal phalanx of left big toe",
+  "chave": "falange-proximal-do-pe-1",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA43254.stl"
+ },
+ {
+  "fma": "FMA43883",
+  "nome_en": "Right gracilis",
+  "chave": "gracil",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA43883.stl"
+ },
+ {
+  "fma": "FMA43884",
+  "nome_en": "Left gracilis",
+  "chave": "gracil",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA43884.stl"
+ },
+ {
+  "fma": "FMA43886",
+  "nome_en": "Right adductor minimus",
+  "chave": "adutor-magno",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA43886.stl"
+ },
+ {
+  "fma": "FMA43887",
+  "nome_en": "Left adductor minimus",
+  "chave": "adutor-magno",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA43887.stl"
+ },
+ {
+  "fma": "FMA44249",
+  "nome_en": "Right long plantar ligament",
+  "chave": "ligamento-plantar-longo",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA44249.stl"
+ },
+ {
+  "fma": "FMA44250",
+  "nome_en": "Left long plantar ligament",
+  "chave": "ligamento-plantar-longo",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA44250.stl"
+ },
+ {
+  "fma": "FMA45097",
+  "nome_en": "Sesamoid bone of right foot",
+  "chave": "sesamoides-do-pe",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA45097.stl"
+ },
+ {
+  "fma": "FMA45098",
+  "nome_en": "Sesamoid bone of left foot",
+  "chave": "sesamoides-do-pe",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA45098.stl"
+ },
+ {
+  "fma": "FMA45739",
+  "nome_en": "Right platysma",
+  "chave": "platisma",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45739.stl"
+ },
+ {
+  "fma": "FMA45740",
+  "nome_en": "Left platysma",
+  "chave": "platisma",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45740.stl"
+ },
+ {
+  "fma": "FMA45826",
+  "nome_en": "Right stylohyoid",
+  "chave": "estilo-hioideo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45826.stl"
+ },
+ {
+  "fma": "FMA45827",
+  "nome_en": "Left stylohyoid",
+  "chave": "estilo-hioideo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45827.stl"
+ },
+ {
+  "fma": "FMA45854",
+  "nome_en": "Right pubococcygeus",
+  "chave": "pubococcigeo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45854.stl"
+ },
+ {
+  "fma": "FMA45855",
+  "nome_en": "Left pubococcygeus",
+  "chave": "pubococcigeo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45855.stl"
+ },
+ {
+  "fma": "FMA45856",
+  "nome_en": "Right puborectalis",
+  "chave": "puborretal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45856.stl"
+ },
+ {
+  "fma": "FMA45857",
+  "nome_en": "Left puborectalis",
+  "chave": "puborretal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45857.stl"
+ },
+ {
+  "fma": "FMA45858",
+  "nome_en": "Right iliococcygeus",
+  "chave": "iliococcigeo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45858.stl"
+ },
+ {
+  "fma": "FMA45859",
+  "nome_en": "Left iliococcygeus",
+  "chave": "iliococcigeo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45859.stl"
+ },
+ {
+  "fma": "FMA45874",
+  "nome_en": "Abdominal part of right pectoralis major",
+  "chave": "peitoral-maior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45874.stl"
+ },
+ {
+  "fma": "FMA45875",
+  "nome_en": "Abdominal part of left pectoralis major",
+  "chave": "peitoral-maior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45875.stl"
+ },
+ {
+  "fma": "FMA45888",
+  "nome_en": "Long head of right biceps femoris",
+  "chave": "biceps-femoral",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45888.stl"
+ },
+ {
+  "fma": "FMA45889",
+  "nome_en": "Long head of left biceps femoris",
+  "chave": "biceps-femoral",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45889.stl"
+ },
+ {
+  "fma": "FMA45891",
+  "nome_en": "Short head of right biceps femoris",
+  "chave": "biceps-femoral",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45891.stl"
+ },
+ {
+  "fma": "FMA45892",
+  "nome_en": "Short head of left biceps femoris",
+  "chave": "biceps-femoral",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45892.stl"
+ },
+ {
+  "fma": "FMA45957",
+  "nome_en": "Medial head of right gastrocnemius",
+  "chave": "gastrocnemio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45957.stl"
+ },
+ {
+  "fma": "FMA45958",
+  "nome_en": "Medial head of left gastrocnemius",
+  "chave": "gastrocnemio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45958.stl"
+ },
+ {
+  "fma": "FMA45960",
+  "nome_en": "Lateral head of right gastrocnemius",
+  "chave": "gastrocnemio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45960.stl"
+ },
+ {
+  "fma": "FMA45961",
+  "nome_en": "Lateral head of left gastrocnemius",
+  "chave": "gastrocnemio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45961.stl"
+ },
+ {
+  "fma": "FMA45971",
+  "nome_en": "Medial head of right flexor hallucis brevis",
+  "chave": "flexor-curto-do-halux",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45971.stl"
+ },
+ {
+  "fma": "FMA45972",
+  "nome_en": "Medial head of left flexor hallucis brevis",
+  "chave": "flexor-curto-do-halux",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45972.stl"
+ },
+ {
+  "fma": "FMA45973",
+  "nome_en": "Lateral head of right flexor hallucis brevis",
+  "chave": "flexor-curto-do-halux",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA45973.stl"
+ },
+ {
+  "fma": "FMA45974",
+  "nome_en": "Lateral head of left flexor hallucis brevis",
+  "chave": "flexor-curto-do-halux",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA45974.stl"
+ },
+ {
+  "fma": "FMA46018",
+  "nome_en": "Oblique head of right adductor hallucis",
+  "chave": "adutor-do-halux",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46018.stl"
+ },
+ {
+  "fma": "FMA46019",
+  "nome_en": "Oblique head of left adductor hallucis",
+  "chave": "adutor-do-halux",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46019.stl"
+ },
+ {
+  "fma": "FMA46020",
+  "nome_en": "Transverse head of right adductor hallucis",
+  "chave": "adutor-do-halux",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46020.stl"
+ },
+ {
+  "fma": "FMA46021",
+  "nome_en": "Transverse head of left adductor hallucis",
+  "chave": "adutor-do-halux",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46021.stl"
+ },
+ {
+  "fma": "FMA46110",
+  "nome_en": "Deep head of right flexor pollicis brevis",
+  "chave": "flexor-curto-do-polegar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46110.stl"
+ },
+ {
+  "fma": "FMA46111",
+  "nome_en": "Deep head of left flexor pollicis brevis",
+  "chave": "flexor-curto-do-polegar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46111.stl"
+ },
+ {
+  "fma": "FMA46121",
+  "nome_en": "Oblique head of right adductor pollicis",
+  "chave": "adutor-do-polegar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46121.stl"
+ },
+ {
+  "fma": "FMA46122",
+  "nome_en": "Oblique head of left adductor pollicis",
+  "chave": "adutor-do-polegar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46122.stl"
+ },
+ {
+  "fma": "FMA46123",
+  "nome_en": "Transverse head of right adductor pollicis",
+  "chave": "adutor-do-polegar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46123.stl"
+ },
+ {
+  "fma": "FMA46124",
+  "nome_en": "Transverse head of left adductor pollicis",
+  "chave": "adutor-do-polegar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46124.stl"
+ },
+ {
+  "fma": "FMA46283",
+  "nome_en": "Superior oblique part of right longus colli",
+  "chave": "longo-do-pescoco",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46283.stl"
+ },
+ {
+  "fma": "FMA46284",
+  "nome_en": "Superior oblique part of left longus colli",
+  "chave": "longo-do-pescoco",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46284.stl"
+ },
+ {
+  "fma": "FMA46285",
+  "nome_en": "Vertical intermediate part of right longus colli",
+  "chave": "longo-do-pescoco",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46285.stl"
+ },
+ {
+  "fma": "FMA46286",
+  "nome_en": "Vertical intermediate part of left longus colli",
+  "chave": "longo-do-pescoco",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46286.stl"
+ },
+ {
+  "fma": "FMA46287",
+  "nome_en": "Inferior oblique part of right longus colli",
+  "chave": "longo-do-pescoco",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46287.stl"
+ },
+ {
+  "fma": "FMA46288",
+  "nome_en": "Inferior oblique part of left longus colli",
+  "chave": "longo-do-pescoco",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46288.stl"
+ },
+ {
+  "fma": "FMA46304",
+  "nome_en": "Anterior belly of right digastric",
+  "chave": "digastrico",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46304.stl"
+ },
+ {
+  "fma": "FMA46305",
+  "nome_en": "Anterior belly of left digastric",
+  "chave": "digastrico",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46305.stl"
+ },
+ {
+  "fma": "FMA46306",
+  "nome_en": "Posterior belly of right digastric",
+  "chave": "digastrico",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46306.stl"
+ },
+ {
+  "fma": "FMA46307",
+  "nome_en": "Posterior belly of left digastric",
+  "chave": "digastrico",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46307.stl"
+ },
+ {
+  "fma": "FMA46309",
+  "nome_en": "Right longus capitis",
+  "chave": "longo-da-cabeca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46309.stl"
+ },
+ {
+  "fma": "FMA46310",
+  "nome_en": "Left longus capitis",
+  "chave": "longo-da-cabeca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46310.stl"
+ },
+ {
+  "fma": "FMA46313",
+  "nome_en": "Right rectus capitis anterior",
+  "chave": "reto-anterior-da-cabeca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46313.stl"
+ },
+ {
+  "fma": "FMA46314",
+  "nome_en": "Left rectus capitis anterior",
+  "chave": "reto-anterior-da-cabeca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46314.stl"
+ },
+ {
+  "fma": "FMA46317",
+  "nome_en": "Right rectus capitis lateralis",
+  "chave": "reto-lateral-da-cabeca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46317.stl"
+ },
+ {
+  "fma": "FMA46318",
+  "nome_en": "Left rectus capitis lateralis",
+  "chave": "reto-lateral-da-cabeca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46318.stl"
+ },
+ {
+  "fma": "FMA46321",
+  "nome_en": "Right mylohyoid",
+  "chave": "milo-hioideo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46321.stl"
+ },
+ {
+  "fma": "FMA46322",
+  "nome_en": "Left mylohyoid",
+  "chave": "milo-hioideo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46322.stl"
+ },
+ {
+  "fma": "FMA46326",
+  "nome_en": "Right geniohyoid",
+  "chave": "genio-hioideo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46326.stl"
+ },
+ {
+  "fma": "FMA46327",
+  "nome_en": "Left geniohyoid",
+  "chave": "genio-hioideo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46327.stl"
+ },
+ {
+  "fma": "FMA46442",
+  "nome_en": "Tendinous arch of levator ani",
+  "chave": "arco-tendineo-do-levantador-do-anus",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA46442.stl"
+ },
+ {
+  "fma": "FMA46443",
+  "nome_en": "Right coccygeus",
+  "chave": "coccigeo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46443.stl"
+ },
+ {
+  "fma": "FMA46444",
+  "nome_en": "Left coccygeus",
+  "chave": "coccigeo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46444.stl"
+ },
+ {
+  "fma": "FMA46759",
+  "nome_en": "Right frontalis",
+  "chave": "occipitofrontal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46759.stl"
+ },
+ {
+  "fma": "FMA46760",
+  "nome_en": "Left frontalis",
+  "chave": "occipitofrontal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46760.stl"
+ },
+ {
+  "fma": "FMA46761",
+  "nome_en": "Right occipitalis",
+  "chave": "occipitofrontal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46761.stl"
+ },
+ {
+  "fma": "FMA46762",
+  "nome_en": "Left occipitalis",
+  "chave": "occipitofrontal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46762.stl"
+ },
+ {
+  "fma": "FMA46763",
+  "nome_en": "Right temporoparietalis",
+  "chave": "temporoparietal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46763.stl"
+ },
+ {
+  "fma": "FMA46764",
+  "nome_en": "Left temporoparietalis",
+  "chave": "temporoparietal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46764.stl"
+ },
+ {
+  "fma": "FMA46768",
+  "nome_en": "Aponeurosis of epicranius",
+  "chave": "occipitofrontal",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA46768.stl"
+ },
+ {
+  "fma": "FMA46782",
+  "nome_en": "Orbital part of right orbicularis oculi",
+  "chave": "orbicular-do-olho",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46782.stl"
+ },
+ {
+  "fma": "FMA46783",
+  "nome_en": "Orbital part of left orbicularis oculi",
+  "chave": "orbicular-do-olho",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46783.stl"
+ },
+ {
+  "fma": "FMA46785",
+  "nome_en": "Palpebral part of right orbicularis oculi",
+  "chave": "orbicular-do-olho",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46785.stl"
+ },
+ {
+  "fma": "FMA46786",
+  "nome_en": "Palpebral part of left orbicularis oculi",
+  "chave": "orbicular-do-olho",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46786.stl"
+ },
+ {
+  "fma": "FMA46796",
+  "nome_en": "Right corrugator supercilii",
+  "chave": "corrugador-do-supercilio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46796.stl"
+ },
+ {
+  "fma": "FMA46797",
+  "nome_en": "Left corrugator supercilii",
+  "chave": "corrugador-do-supercilio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46797.stl"
+ },
+ {
+  "fma": "FMA46803",
+  "nome_en": "Right levator labii superioris alaeque nasi",
+  "chave": "levantador-do-labio-superior-e-da-asa-do-nariz",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46803.stl"
+ },
+ {
+  "fma": "FMA46804",
+  "nome_en": "Left levator labii superioris alaeque nasi",
+  "chave": "levantador-do-labio-superior-e-da-asa-do-nariz",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46804.stl"
+ },
+ {
+  "fma": "FMA46806",
+  "nome_en": "Right levator labii superioris",
+  "chave": "levantador-do-labio-superior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46806.stl"
+ },
+ {
+  "fma": "FMA46807",
+  "nome_en": "Left levator labii superioris",
+  "chave": "levantador-do-labio-superior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46807.stl"
+ },
+ {
+  "fma": "FMA46812",
+  "nome_en": "Right zygomaticus major",
+  "chave": "zigomatico-maior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46812.stl"
+ },
+ {
+  "fma": "FMA46813",
+  "nome_en": "Left zygomaticus major",
+  "chave": "zigomatico-maior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46813.stl"
+ },
+ {
+  "fma": "FMA46814",
+  "nome_en": "Right zygomaticus minor",
+  "chave": "zigomatico-menor",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46814.stl"
+ },
+ {
+  "fma": "FMA46815",
+  "nome_en": "Left zygomaticus minor",
+  "chave": "zigomatico-menor",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46815.stl"
+ },
+ {
+  "fma": "FMA46817",
+  "nome_en": "Right depressor labii inferioris",
+  "chave": "abaixador-do-labio-inferior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46817.stl"
+ },
+ {
+  "fma": "FMA46818",
+  "nome_en": "Left depressor labii inferioris",
+  "chave": "abaixador-do-labio-inferior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46818.stl"
+ },
+ {
+  "fma": "FMA46823",
+  "nome_en": "Right levator anguli oris",
+  "chave": "levantador-do-angulo-da-boca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46823.stl"
+ },
+ {
+  "fma": "FMA46824",
+  "nome_en": "Left levator anguli oris",
+  "chave": "levantador-do-angulo-da-boca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46824.stl"
+ },
+ {
+  "fma": "FMA46826",
+  "nome_en": "Right mentalis",
+  "chave": "mentual",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46826.stl"
+ },
+ {
+  "fma": "FMA46827",
+  "nome_en": "Left mentalis",
+  "chave": "mentual",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46827.stl"
+ },
+ {
+  "fma": "FMA46829",
+  "nome_en": "Right depressor anguli oris",
+  "chave": "abaixador-do-angulo-da-boca",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46829.stl"
+ },
+ {
+  "fma": "FMA46830",
+  "nome_en": "Left depressor anguli oris",
+  "chave": "abaixador-do-angulo-da-boca",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46830.stl"
+ },
+ {
+  "fma": "FMA46835",
+  "nome_en": "Right buccinator",
+  "chave": "bucinador",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46835.stl"
+ },
+ {
+  "fma": "FMA46836",
+  "nome_en": "Left buccinator",
+  "chave": "bucinador",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46836.stl"
+ },
+ {
+  "fma": "FMA46839",
+  "nome_en": "Right risorius",
+  "chave": "risorio",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA46839.stl"
+ },
+ {
+  "fma": "FMA46840",
+  "nome_en": "Left risorius",
+  "chave": "risorio",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA46840.stl"
+ },
+ {
+  "fma": "FMA46841",
+  "nome_en": "Orbicularis oris",
+  "chave": "orbicular-da-boca",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA46841.stl"
+ },
+ {
+  "fma": "FMA4685",
+  "nome_en": "Stem of left coronary artery",
+  "chave": "arterias-coronarias",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4685.stl"
+ },
+ {
+  "fma": "FMA4694",
+  "nome_en": "Left subclavian artery",
+  "chave": "arteria-subclavia",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4694.stl"
+ },
+ {
+  "fma": "FMA4706",
+  "nome_en": "Coronary sinus",
+  "chave": "veias-cardiacas",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4706.stl"
+ },
+ {
+  "fma": "FMA4707",
+  "nome_en": "Great cardiac vein",
+  "chave": "veias-cardiacas",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4707.stl"
+ },
+ {
+  "fma": "FMA4713",
+  "nome_en": "Middle cardiac vein",
+  "chave": "veias-cardiacas",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4713.stl"
+ },
+ {
+  "fma": "FMA4720",
+  "nome_en": "Superior vena cava",
+  "chave": "veia-cava-superior",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4720.stl"
+ },
+ {
+  "fma": "FMA4751",
+  "nome_en": "Right brachiocephalic vein",
+  "chave": "veias-braquiocefalicas",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4751.stl"
+ },
+ {
+  "fma": "FMA4754",
+  "nome_en": "Right internal jugular vein",
+  "chave": "jugular-interna",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4754.stl"
+ },
+ {
+  "fma": "FMA4755",
+  "nome_en": "Right subclavian vein",
+  "chave": "veia-subclavia",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4755.stl"
+ },
+ {
+  "fma": "FMA4761",
+  "nome_en": "Left brachiocephalic vein",
+  "chave": "veias-braquiocefalicas",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4761.stl"
+ },
+ {
+  "fma": "FMA4762",
+  "nome_en": "Left internal jugular vein",
+  "chave": "jugular-interna",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4762.stl"
+ },
+ {
+  "fma": "FMA4763",
+  "nome_en": "Left subclavian vein",
+  "chave": "veia-subclavia",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA4763.stl"
+ },
+ {
+  "fma": "FMA49001",
+  "nome_en": "Superficial part of right masseter",
+  "chave": "masseter",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA49001.stl"
+ },
+ {
+  "fma": "FMA49002",
+  "nome_en": "Superficial part of left masseter",
+  "chave": "masseter",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA49002.stl"
+ },
+ {
+  "fma": "FMA49004",
+  "nome_en": "Deep part of right masseter",
+  "chave": "masseter",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA49004.stl"
+ },
+ {
+  "fma": "FMA49005",
+  "nome_en": "Deep part of left masseter",
+  "chave": "masseter",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA49005.stl"
+ },
+ {
+  "fma": "FMA49007",
+  "nome_en": "Right temporalis",
+  "chave": "temporal-musculo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA49007.stl"
+ },
+ {
+  "fma": "FMA49008",
+  "nome_en": "Left temporalis",
+  "chave": "temporal-musculo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA49008.stl"
+ },
+ {
+  "fma": "FMA49012",
+  "nome_en": "Right medial pterygoid",
+  "chave": "pterigoideo-medial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA49012.stl"
+ },
+ {
+  "fma": "FMA49013",
+  "nome_en": "Left medial pterygoid",
+  "chave": "pterigoideo-medial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA49013.stl"
+ },
+ {
+  "fma": "FMA49022",
+  "nome_en": "Lower head of right lateral pterygoid",
+  "chave": "pterigoideo-lateral",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA49022.stl"
+ },
+ {
+  "fma": "FMA49023",
+  "nome_en": "Lower head of left lateral pterygoid",
+  "chave": "pterigoideo-lateral",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA49023.stl"
+ },
+ {
+  "fma": "FMA49024",
+  "nome_en": "Upper head of right lateral pterygoid",
+  "chave": "pterigoideo-lateral",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA49024.stl"
+ },
+ {
+  "fma": "FMA49025",
+  "nome_en": "Upper head of left lateral pterygoid",
+  "chave": "pterigoideo-lateral",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA49025.stl"
+ },
+ {
+  "fma": "FMA50737",
+  "nome_en": "Celiac artery",
+  "chave": "tronco-celiaco",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA50737.stl"
+ },
+ {
+  "fma": "FMA50875",
+  "nome_en": "Right optic nerve",
+  "chave": "via-optica",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA50875.stl"
+ },
+ {
+  "fma": "FMA50878",
+  "nome_en": "Left optic nerve",
+  "chave": "via-optica",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA50878.stl"
+ },
+ {
+  "fma": "FMA51142",
+  "nome_en": "Right extensor digitorum brevis",
+  "chave": "extensor-curto-dos-dedos",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA51142.stl"
+ },
+ {
+  "fma": "FMA51143",
+  "nome_en": "Left extensor digitorum brevis",
+  "chave": "extensor-curto-dos-dedos",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA51143.stl"
+ },
+ {
+  "fma": "FMA51144",
+  "nome_en": "Right extensor hallucis brevis",
+  "chave": "extensor-curto-do-halux",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA51144.stl"
+ },
+ {
+  "fma": "FMA51145",
+  "nome_en": "Left extensor hallucis brevis",
+  "chave": "extensor-curto-do-halux",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA51145.stl"
+ },
+ {
+  "fma": "FMA52734",
+  "nome_en": "Frontal bone",
+  "chave": "osso-frontal",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52734.stl"
+ },
+ {
+  "fma": "FMA52735",
+  "nome_en": "Occipital bone",
+  "chave": "osso-occipital",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52735.stl"
+ },
+ {
+  "fma": "FMA52736",
+  "nome_en": "Sphenoid bone",
+  "chave": "osso-esfenoide",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52736.stl"
+ },
+ {
+  "fma": "FMA52738",
+  "nome_en": "Right temporal bone",
+  "chave": "osso-temporal",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52738.stl"
+ },
+ {
+  "fma": "FMA52739",
+  "nome_en": "Left temporal bone",
+  "chave": "osso-temporal",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52739.stl"
+ },
+ {
+  "fma": "FMA52740",
+  "nome_en": "Ethmoid",
+  "chave": "osso-etmoide",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52740.stl"
+ },
+ {
+  "fma": "FMA52748",
+  "nome_en": "Mandible",
+  "chave": "mandibula",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52748.stl"
+ },
+ {
+  "fma": "FMA52749",
+  "nome_en": "Hyoid bone",
+  "chave": "osso-hioide",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52749.stl"
+ },
+ {
+  "fma": "FMA52780",
+  "nome_en": "Ear",
+  "chave": "orelha-externa",
+  "lado": "",
+  "sistema": "tegumentar",
+  "arquivo": "FMA52780.stl"
+ },
+ {
+  "fma": "FMA52788",
+  "nome_en": "Right parietal bone",
+  "chave": "osso-parietal",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52788.stl"
+ },
+ {
+  "fma": "FMA52789",
+  "nome_en": "Left parietal bone",
+  "chave": "osso-parietal",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52789.stl"
+ },
+ {
+  "fma": "FMA52892",
+  "nome_en": "Right zygomatic bone",
+  "chave": "osso-zigomatico",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52892.stl"
+ },
+ {
+  "fma": "FMA52893",
+  "nome_en": "Left zygomatic bone",
+  "chave": "osso-zigomatico",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA52893.stl"
+ },
+ {
+  "fma": "FMA53645",
+  "nome_en": "Right lacrimal bone",
+  "chave": "osso-lacrimal",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA53645.stl"
+ },
+ {
+  "fma": "FMA53646",
+  "nome_en": "Left lacrimal bone",
+  "chave": "osso-lacrimal",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA53646.stl"
+ },
+ {
+  "fma": "FMA53647",
+  "nome_en": "Right nasal bone",
+  "chave": "osso-nasal",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA53647.stl"
+ },
+ {
+  "fma": "FMA53648",
+  "nome_en": "Left nasal bone",
+  "chave": "osso-nasal",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA53648.stl"
+ },
+ {
+  "fma": "FMA53649",
+  "nome_en": "Right maxilla",
+  "chave": "maxila",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA53649.stl"
+ },
+ {
+  "fma": "FMA53650",
+  "nome_en": "Left maxilla",
+  "chave": "maxila",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA53650.stl"
+ },
+ {
+  "fma": "FMA53655",
+  "nome_en": "Right palatine bone",
+  "chave": "osso-palatino",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA53655.stl"
+ },
+ {
+  "fma": "FMA53656",
+  "nome_en": "Left palatine bone",
+  "chave": "osso-palatino",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA53656.stl"
+ },
+ {
+  "fma": "FMA54737",
+  "nome_en": "Right inferior nasal concha",
+  "chave": "concha-nasal-inferior",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA54737.stl"
+ },
+ {
+  "fma": "FMA54738",
+  "nome_en": "Left inferior nasal concha",
+  "chave": "concha-nasal-inferior",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA54738.stl"
+ },
+ {
+  "fma": "FMA55099",
+  "nome_en": "Thyroid cartilage",
+  "chave": "laringe",
+  "lado": "",
+  "sistema": "respiratorio",
+  "arquivo": "FMA55099.stl"
+ },
+ {
+  "fma": "FMA55606",
+  "nome_en": "Right nasalis",
+  "chave": "nasal-musculo",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA55606.stl"
+ },
+ {
+  "fma": "FMA55607",
+  "nome_en": "Left nasalis",
+  "chave": "nasal-musculo",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA55607.stl"
+ },
+ {
+  "fma": "FMA55608",
+  "nome_en": "Right depressor septi nasi",
+  "chave": "abaixador-do-septo-nasal",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA55608.stl"
+ },
+ {
+  "fma": "FMA55609",
+  "nome_en": "Left depressor septi nasi",
+  "chave": "abaixador-do-septo-nasal",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA55609.stl"
+ },
+ {
+  "fma": "FMA55610",
+  "nome_en": "Right procerus",
+  "chave": "procero",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA55610.stl"
+ },
+ {
+  "fma": "FMA55611",
+  "nome_en": "Left procerus",
+  "chave": "procero",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA55611.stl"
+ },
+ {
+  "fma": "FMA55680",
+  "nome_en": "Right upper lateral incisor tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55680.stl"
+ },
+ {
+  "fma": "FMA55681",
+  "nome_en": "Right upper central incisor tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55681.stl"
+ },
+ {
+  "fma": "FMA55682",
+  "nome_en": "Left upper central incisor tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55682.stl"
+ },
+ {
+  "fma": "FMA55683",
+  "nome_en": "Left upper lateral incisor tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55683.stl"
+ },
+ {
+  "fma": "FMA55686",
+  "nome_en": "Right lower canine tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55686.stl"
+ },
+ {
+  "fma": "FMA55687",
+  "nome_en": "Left lower canine tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55687.stl"
+ },
+ {
+  "fma": "FMA55688",
+  "nome_en": "Right second upper premolar tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55688.stl"
+ },
+ {
+  "fma": "FMA55689",
+  "nome_en": "Right first upper premolar tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55689.stl"
+ },
+ {
+  "fma": "FMA55690",
+  "nome_en": "Left first upper premolar tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55690.stl"
+ },
+ {
+  "fma": "FMA55691",
+  "nome_en": "Left second upper premolar tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55691.stl"
+ },
+ {
+  "fma": "FMA55692",
+  "nome_en": "Left second lower premolar tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55692.stl"
+ },
+ {
+  "fma": "FMA55693",
+  "nome_en": "Left first lower premolar tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55693.stl"
+ },
+ {
+  "fma": "FMA55694",
+  "nome_en": "Right first lower premolar tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55694.stl"
+ },
+ {
+  "fma": "FMA55695",
+  "nome_en": "Right second lower premolar tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55695.stl"
+ },
+ {
+  "fma": "FMA55697",
+  "nome_en": "Right second upper molar tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55697.stl"
+ },
+ {
+  "fma": "FMA55698",
+  "nome_en": "Right first upper molar tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55698.stl"
+ },
+ {
+  "fma": "FMA55699",
+  "nome_en": "Left first upper molar tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55699.stl"
+ },
+ {
+  "fma": "FMA55700",
+  "nome_en": "Left second upper molar tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55700.stl"
+ },
+ {
+  "fma": "FMA55703",
+  "nome_en": "Left second lower molar tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55703.stl"
+ },
+ {
+  "fma": "FMA55704",
+  "nome_en": "Left first lower molar tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55704.stl"
+ },
+ {
+  "fma": "FMA55705",
+  "nome_en": "Right first lower molar tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55705.stl"
+ },
+ {
+  "fma": "FMA55706",
+  "nome_en": "Right second lower molar tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55706.stl"
+ },
+ {
+  "fma": "FMA55798",
+  "nome_en": "Right upper canine tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA55798.stl"
+ },
+ {
+  "fma": "FMA55799",
+  "nome_en": "Left upper canine tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA55799.stl"
+ },
+ {
+  "fma": "FMA57140",
+  "nome_en": "Right lower lateral incisor tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA57140.stl"
+ },
+ {
+  "fma": "FMA57141",
+  "nome_en": "Left lower lateral incisor tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA57141.stl"
+ },
+ {
+  "fma": "FMA57142",
+  "nome_en": "Right lower central incisor tooth",
+  "chave": "dentes",
+  "lado": "D",
+  "sistema": "digestorio",
+  "arquivo": "FMA57142.stl"
+ },
+ {
+  "fma": "FMA57143",
+  "nome_en": "Left lower central incisor tooth",
+  "chave": "dentes",
+  "lado": "E",
+  "sistema": "digestorio",
+  "arquivo": "FMA57143.stl"
+ },
+ {
+  "fma": "FMA58776",
+  "nome_en": "Right iliotibial tract",
+  "chave": "trato-iliotibial",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA58776.stl"
+ },
+ {
+  "fma": "FMA58777",
+  "nome_en": "Left iliotibial tract",
+  "chave": "trato-iliotibial",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA58777.stl"
+ },
+ {
+  "fma": "FMA61822",
+  "nome_en": "White matter structure of cerebral hemisphere",
+  "chave": "substancia-branca-cerebral",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA61822.stl"
+ },
+ {
+  "fma": "FMA61844",
+  "nome_en": "Septum pellucidum",
+  "chave": "septo-pelucido",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA61844.stl"
+ },
+ {
+  "fma": "FMA61961",
+  "nome_en": "Anterior commissure",
+  "chave": "comissuras-cerebrais",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA61961.stl"
+ },
+ {
+  "fma": "FMA61970",
+  "nome_en": "Commissure of fornix of forebrain",
+  "chave": "fornice",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA61970.stl"
+ },
+ {
+  "fma": "FMA61975",
+  "nome_en": "Lamina terminalis",
+  "chave": "comissuras-cerebrais",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA61975.stl"
+ },
+ {
+  "fma": "FMA61993",
+  "nome_en": "Midbrain",
+  "chave": "mesencefalo",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA61993.stl"
+ },
+ {
+  "fma": "FMA62004",
+  "nome_en": "Medulla oblongata",
+  "chave": "bulbo",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA62004.stl"
+ },
+ {
+  "fma": "FMA62008",
+  "nome_en": "Hypothalamus",
+  "chave": "hipotalamo",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA62008.stl"
+ },
+ {
+  "fma": "FMA62032",
+  "nome_en": "Habenula",
+  "chave": "epitalamo",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA62032.stl"
+ },
+ {
+  "fma": "FMA62033",
+  "nome_en": "Pineal body",
+  "chave": "glandula-pineal",
+  "lado": "",
+  "sistema": "endocrino",
+  "arquivo": "FMA62033.stl"
+ },
+ {
+  "fma": "FMA62045",
+  "nome_en": "Optic chiasm",
+  "chave": "via-optica",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA62045.stl"
+ },
+ {
+  "fma": "FMA62072",
+  "nome_en": "Posterior commissure",
+  "chave": "comissuras-cerebrais",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA62072.stl"
+ },
+ {
+  "fma": "FMA62327",
+  "nome_en": "Tuber cinereum",
+  "chave": "hipotalamo",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA62327.stl"
+ },
+ {
+  "fma": "FMA62382",
+  "nome_en": "Right optic tract",
+  "chave": "via-optica",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA62382.stl"
+ },
+ {
+  "fma": "FMA62394",
+  "nome_en": "Cerebral peduncle",
+  "chave": "mesencefalo",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA62394.stl"
+ },
+ {
+  "fma": "FMA65014",
+  "nome_en": "Right flexor hallucis longus",
+  "chave": "flexor-longo-do-halux",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA65014.stl"
+ },
+ {
+  "fma": "FMA65015",
+  "nome_en": "Left flexor hallucis longus",
+  "chave": "flexor-longo-do-halux",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA65015.stl"
+ },
+ {
+  "fma": "FMA65016",
+  "nome_en": "Right flexor digitorum longus",
+  "chave": "flexor-longo-dos-dedos",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA65016.stl"
+ },
+ {
+  "fma": "FMA65017",
+  "nome_en": "Left flexor digitorum longus",
+  "chave": "flexor-longo-dos-dedos",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA65017.stl"
+ },
+ {
+  "fma": "FMA65018",
+  "nome_en": "Right tibialis posterior",
+  "chave": "tibial-posterior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA65018.stl"
+ },
+ {
+  "fma": "FMA65019",
+  "nome_en": "Left tibialis posterior",
+  "chave": "tibial-posterior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA65019.stl"
+ },
+ {
+  "fma": "FMA65198",
+  "nome_en": "Superficial head of right flexor pollicis brevis",
+  "chave": "flexor-curto-do-polegar",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA65198.stl"
+ },
+ {
+  "fma": "FMA65199",
+  "nome_en": "Superficial head of left flexor pollicis brevis",
+  "chave": "flexor-curto-do-polegar",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA65199.stl"
+ },
+ {
+  "fma": "FMA65470",
+  "nome_en": "Proximal phalanx of left thumb",
+  "chave": "falange-proximal-da-mao-1",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA65470.stl"
+ },
+ {
+  "fma": "FMA66326",
+  "nome_en": "Pulmonary artery",
+  "chave": "tronco-pulmonar",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA66326.stl"
+ },
+ {
+  "fma": "FMA66643",
+  "nome_en": "Pulmonary vein",
+  "chave": "veias-pulmonares",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA66643.stl"
+ },
+ {
+  "fma": "FMA66791",
+  "nome_en": "Proximal phalanx of left little finger",
+  "chave": "falange-proximal-da-mao-5",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA66791.stl"
+ },
+ {
+  "fma": "FMA67936",
+  "nome_en": "Left optic tract",
+  "chave": "via-optica",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA67936.stl"
+ },
+ {
+  "fma": "FMA67943",
+  "nome_en": "Pons",
+  "chave": "ponte",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA67943.stl"
+ },
+ {
+  "fma": "FMA67944",
+  "nome_en": "Cerebellum",
+  "chave": "cerebelo",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA67944.stl"
+ },
+ {
+  "fma": "FMA71194",
+  "nome_en": "Right lobe of thymus",
+  "chave": "timo",
+  "lado": "D",
+  "sistema": "endocrino",
+  "arquivo": "FMA71194.stl"
+ },
+ {
+  "fma": "FMA71195",
+  "nome_en": "Left lobe of thymus",
+  "chave": "timo",
+  "lado": "E",
+  "sistema": "endocrino",
+  "arquivo": "FMA71195.stl"
+ },
+ {
+  "fma": "FMA71307",
+  "nome_en": "Set of interspinales lumborum",
+  "chave": "interespinais",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA71307.stl"
+ },
+ {
+  "fma": "FMA71308",
+  "nome_en": "Set of interspinales thoracis",
+  "chave": "interespinais",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA71308.stl"
+ },
+ {
+  "fma": "FMA71309",
+  "nome_en": "Set of interspinales cervicis",
+  "chave": "interespinais",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA71309.stl"
+ },
+ {
+  "fma": "FMA7131",
+  "nome_en": "Esophagus",
+  "chave": "esofago",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA7131.stl"
+ },
+ {
+  "fma": "FMA71442",
+  "nome_en": "Set of anterior cervical intertransversarii",
+  "chave": "intertransversarios",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA71442.stl"
+ },
+ {
+  "fma": "FMA71443",
+  "nome_en": "Set of posterior cervical intertransversarii",
+  "chave": "intertransversarios",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA71443.stl"
+ },
+ {
+  "fma": "FMA71444",
+  "nome_en": "Set of lateral lumbar intertransversarius muscles",
+  "chave": "intertransversarios",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA71444.stl"
+ },
+ {
+  "fma": "FMA7148",
+  "nome_en": "Stomach",
+  "chave": "estomago",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA7148.stl"
+ },
+ {
+  "fma": "FMA71567",
+  "nome_en": "Set of anterior cardiac veins",
+  "chave": "veias-cardiacas",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA71567.stl"
+ },
+ {
+  "fma": "FMA7163",
+  "nome_en": "Skin",
+  "chave": "pele",
+  "lado": "",
+  "sistema": "tegumentar",
+  "arquivo": "FMA7163.stl"
+ },
+ {
+  "fma": "FMA71669",
+  "nome_en": "Set of interventricular septal branches of right coronary artery",
+  "chave": "arterias-coronarias",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA71669.stl"
+ },
+ {
+  "fma": "FMA71670",
+  "nome_en": "Set of interventricular septal branches of left coronary artery",
+  "chave": "arterias-coronarias",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA71670.stl"
+ },
+ {
+  "fma": "FMA71704",
+  "nome_en": "Set of nasal cartilages",
+  "chave": "cartilagens-nasais",
+  "lado": "",
+  "sistema": "respiratorio",
+  "arquivo": "FMA71704.stl"
+ },
+ {
+  "fma": "FMA71908",
+  "nome_en": "Proximal phalanx of left middle finger",
+  "chave": "falange-proximal-da-mao-3",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA71908.stl"
+ },
+ {
+  "fma": "FMA71915",
+  "nome_en": "Proximal phalanx of left index finger",
+  "chave": "falange-proximal-da-mao-2",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA71915.stl"
+ },
+ {
+  "fma": "FMA71916",
+  "nome_en": "Proximal phalanx of left ring finger",
+  "chave": "falange-proximal-da-mao-4",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA71916.stl"
+ },
+ {
+  "fma": "FMA7196",
+  "nome_en": "Spleen",
+  "chave": "baco",
+  "lado": "",
+  "sistema": "endocrino",
+  "arquivo": "FMA7196.stl"
+ },
+ {
+  "fma": "FMA7197",
+  "nome_en": "Liver",
+  "chave": "figado",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA7197.stl"
+ },
+ {
+  "fma": "FMA7198",
+  "nome_en": "Pancreas",
+  "chave": "pancreas",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA7198.stl"
+ },
+ {
+  "fma": "FMA7202",
+  "nome_en": "Gallbladder",
+  "chave": "vesicula-biliar",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA7202.stl"
+ },
+ {
+  "fma": "FMA7204",
+  "nome_en": "Right kidney",
+  "chave": "rim",
+  "lado": "D",
+  "sistema": "urinario",
+  "arquivo": "FMA7204.stl"
+ },
+ {
+  "fma": "FMA7205",
+  "nome_en": "Left kidney",
+  "chave": "rim",
+  "lado": "E",
+  "sistema": "urinario",
+  "arquivo": "FMA7205.stl"
+ },
+ {
+  "fma": "FMA7206",
+  "nome_en": "Duodenum",
+  "chave": "duodeno",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA7206.stl"
+ },
+ {
+  "fma": "FMA7207",
+  "nome_en": "Jejunum",
+  "chave": "jejuno-e-ileo",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA7207.stl"
+ },
+ {
+  "fma": "FMA7208",
+  "nome_en": "Ileum",
+  "chave": "jejuno-e-ileo",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA7208.stl"
+ },
+ {
+  "fma": "FMA7211",
+  "nome_en": "Right testis",
+  "chave": "testiculo",
+  "lado": "D",
+  "sistema": "genital",
+  "arquivo": "FMA7211.stl"
+ },
+ {
+  "fma": "FMA7212",
+  "nome_en": "Left testis",
+  "chave": "testiculo",
+  "lado": "E",
+  "sistema": "genital",
+  "arquivo": "FMA7212.stl"
+ },
+ {
+  "fma": "FMA7234",
+  "nome_en": "Tricuspid valve",
+  "chave": "valvas-cardiacas",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA7234.stl"
+ },
+ {
+  "fma": "FMA7235",
+  "nome_en": "Mitral valve",
+  "chave": "valvas-cardiacas",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA7235.stl"
+ },
+ {
+  "fma": "FMA7246",
+  "nome_en": "Pulmonary valve",
+  "chave": "valvas-cardiacas",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA7246.stl"
+ },
+ {
+  "fma": "FMA7260",
+  "nome_en": "Anterior papillary muscle of right ventricle",
+  "chave": "musculos-papilares",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA7260.stl"
+ },
+ {
+  "fma": "FMA7261",
+  "nome_en": "Posterior papillary muscle of right ventricle",
+  "chave": "musculos-papilares",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA7261.stl"
+ },
+ {
+  "fma": "FMA7262",
+  "nome_en": "Septal papillary muscle of right ventricle",
+  "chave": "musculos-papilares",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA7262.stl"
+ },
+ {
+  "fma": "FMA72653",
+  "nome_en": "Right superior frontal gyrus",
+  "chave": "lobo-frontal",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72653.stl"
+ },
+ {
+  "fma": "FMA72654",
+  "nome_en": "Left superior frontal gyrus",
+  "chave": "lobo-frontal",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72654.stl"
+ },
+ {
+  "fma": "FMA72655",
+  "nome_en": "Right middle frontal gyrus",
+  "chave": "lobo-frontal",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72655.stl"
+ },
+ {
+  "fma": "FMA72656",
+  "nome_en": "Left middle frontal gyrus",
+  "chave": "lobo-frontal",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72656.stl"
+ },
+ {
+  "fma": "FMA7266",
+  "nome_en": "Posterior papillary muscle of left ventricle",
+  "chave": "musculos-papilares",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA7266.stl"
+ },
+ {
+  "fma": "FMA72661",
+  "nome_en": "Right precentral gyrus",
+  "chave": "giro-pre-central",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72661.stl"
+ },
+ {
+  "fma": "FMA72662",
+  "nome_en": "Left precentral gyrus",
+  "chave": "giro-pre-central",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72662.stl"
+ },
+ {
+  "fma": "FMA72665",
+  "nome_en": "Right postcentral gyrus",
+  "chave": "giro-pos-central",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72665.stl"
+ },
+ {
+  "fma": "FMA72666",
+  "nome_en": "Left postcentral gyrus",
+  "chave": "giro-pos-central",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72666.stl"
+ },
+ {
+  "fma": "FMA72667",
+  "nome_en": "Right supramarginal gyrus",
+  "chave": "lobo-parietal",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72667.stl"
+ },
+ {
+  "fma": "FMA72668",
+  "nome_en": "Left supramarginal gyrus",
+  "chave": "lobo-parietal",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72668.stl"
+ },
+ {
+  "fma": "FMA72669",
+  "nome_en": "Right angular gyrus",
+  "chave": "lobo-parietal",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72669.stl"
+ },
+ {
+  "fma": "FMA72670",
+  "nome_en": "Left angular gyrus",
+  "chave": "lobo-parietal",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72670.stl"
+ },
+ {
+  "fma": "FMA72685",
+  "nome_en": "Right middle temporal gyrus",
+  "chave": "lobo-temporal",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72685.stl"
+ },
+ {
+  "fma": "FMA72686",
+  "nome_en": "Left middle temporal gyrus",
+  "chave": "lobo-temporal",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72686.stl"
+ },
+ {
+  "fma": "FMA72687",
+  "nome_en": "Right inferior temporal gyrus",
+  "chave": "lobo-temporal",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72687.stl"
+ },
+ {
+  "fma": "FMA72688",
+  "nome_en": "Left inferior temporal gyrus",
+  "chave": "lobo-temporal",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72688.stl"
+ },
+ {
+  "fma": "FMA72689",
+  "nome_en": "Right fusiform gyrus",
+  "chave": "lobo-temporal",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72689.stl"
+ },
+ {
+  "fma": "FMA72690",
+  "nome_en": "Left fusiform gyrus",
+  "chave": "lobo-temporal",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72690.stl"
+ },
+ {
+  "fma": "FMA72701",
+  "nome_en": "Right accessory short gyrus",
+  "chave": "insula",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72701.stl"
+ },
+ {
+  "fma": "FMA72702",
+  "nome_en": "Left accessory short gyrus",
+  "chave": "insula",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72702.stl"
+ },
+ {
+  "fma": "FMA72705",
+  "nome_en": "Right parahippocampal gyrus",
+  "chave": "lobo-limbico",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72705.stl"
+ },
+ {
+  "fma": "FMA72706",
+  "nome_en": "Left parahippocampal gyrus",
+  "chave": "lobo-limbico",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72706.stl"
+ },
+ {
+  "fma": "FMA72713",
+  "nome_en": "Right hippocampus proper",
+  "chave": "hipocampo",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72713.stl"
+ },
+ {
+  "fma": "FMA72714",
+  "nome_en": "Left hippocampus proper",
+  "chave": "hipocampo",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72714.stl"
+ },
+ {
+  "fma": "FMA72717",
+  "nome_en": "Right cingulate gyrus",
+  "chave": "lobo-limbico",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72717.stl"
+ },
+ {
+  "fma": "FMA72718",
+  "nome_en": "Left cingulate gyrus",
+  "chave": "lobo-limbico",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72718.stl"
+ },
+ {
+  "fma": "FMA7274",
+  "nome_en": "Wall of heart",
+  "chave": "coracao",
+  "lado": "",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA7274.stl"
+ },
+ {
+  "fma": "FMA72800",
+  "nome_en": "Anterior part of right superior temporal gyrus",
+  "chave": "lobo-temporal",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72800.stl"
+ },
+ {
+  "fma": "FMA72801",
+  "nome_en": "Anterior part of left superior temporal gyrus",
+  "chave": "lobo-temporal",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72801.stl"
+ },
+ {
+  "fma": "FMA72804",
+  "nome_en": "Posterior part of right superior temporal gyrus",
+  "chave": "lobo-temporal",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72804.stl"
+ },
+ {
+  "fma": "FMA72805",
+  "nome_en": "Posterior part of left superior temporal gyrus",
+  "chave": "lobo-temporal",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72805.stl"
+ },
+ {
+  "fma": "FMA72826",
+  "nome_en": "Right caudate nucleus",
+  "chave": "nucleo-caudado",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72826.stl"
+ },
+ {
+  "fma": "FMA72827",
+  "nome_en": "Left caudate nucleus",
+  "chave": "nucleo-caudado",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72827.stl"
+ },
+ {
+  "fma": "FMA72828",
+  "nome_en": "Right putamen",
+  "chave": "nucleo-lentiforme",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72828.stl"
+ },
+ {
+  "fma": "FMA72829",
+  "nome_en": "Left putamen",
+  "chave": "nucleo-lentiforme",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72829.stl"
+ },
+ {
+  "fma": "FMA72830",
+  "nome_en": "Right globus pallidus",
+  "chave": "nucleo-lentiforme",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72830.stl"
+ },
+ {
+  "fma": "FMA72831",
+  "nome_en": "Left globus pallidus",
+  "chave": "nucleo-lentiforme",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72831.stl"
+ },
+ {
+  "fma": "FMA72832",
+  "nome_en": "Right amygdala",
+  "chave": "corpo-amigdaloide",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72832.stl"
+ },
+ {
+  "fma": "FMA72833",
+  "nome_en": "Left amygdala",
+  "chave": "corpo-amigdaloide",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72833.stl"
+ },
+ {
+  "fma": "FMA72908",
+  "nome_en": "Anterior limb of right internal capsule",
+  "chave": "capsula-interna",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72908.stl"
+ },
+ {
+  "fma": "FMA72909",
+  "nome_en": "Anterior limb of left internal capsule",
+  "chave": "capsula-interna",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72909.stl"
+ },
+ {
+  "fma": "FMA72924",
+  "nome_en": "Right fornix of forebrain",
+  "chave": "fornice",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72924.stl"
+ },
+ {
+  "fma": "FMA72925",
+  "nome_en": "Left fornix of forebrain",
+  "chave": "fornice",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72925.stl"
+ },
+ {
+  "fma": "FMA72939",
+  "nome_en": "Right stria terminalis",
+  "chave": "corpo-amigdaloide",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72939.stl"
+ },
+ {
+  "fma": "FMA72940",
+  "nome_en": "Left stria terminalis",
+  "chave": "corpo-amigdaloide",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72940.stl"
+ },
+ {
+  "fma": "FMA72975",
+  "nome_en": "Right occipital lobe",
+  "chave": "lobo-occipital",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72975.stl"
+ },
+ {
+  "fma": "FMA72976",
+  "nome_en": "Left occipital lobe",
+  "chave": "lobo-occipital",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72976.stl"
+ },
+ {
+  "fma": "FMA72977",
+  "nome_en": "Right insula",
+  "chave": "insula",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA72977.stl"
+ },
+ {
+  "fma": "FMA72978",
+  "nome_en": "Left insula",
+  "chave": "insula",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA72978.stl"
+ },
+ {
+  "fma": "FMA73303",
+  "nome_en": "Right lateral geniculate body",
+  "chave": "talamo",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA73303.stl"
+ },
+ {
+  "fma": "FMA73304",
+  "nome_en": "Left lateral geniculate body",
+  "chave": "talamo",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA73304.stl"
+ },
+ {
+  "fma": "FMA73309",
+  "nome_en": "Right medial geniculate body",
+  "chave": "talamo",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA73309.stl"
+ },
+ {
+  "fma": "FMA73310",
+  "nome_en": "Left medial geniculate body",
+  "chave": "talamo",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA73310.stl"
+ },
+ {
+  "fma": "FMA7333",
+  "nome_en": "Upper lobe of right lung",
+  "chave": "pulmao-direito",
+  "lado": "",
+  "sistema": "respiratorio",
+  "arquivo": "FMA7333.stl"
+ },
+ {
+  "fma": "FMA7337",
+  "nome_en": "Lower lobe of right lung",
+  "chave": "pulmao-direito",
+  "lado": "",
+  "sistema": "respiratorio",
+  "arquivo": "FMA7337.stl"
+ },
+ {
+  "fma": "FMA73413",
+  "nome_en": "Right stria medullaris of thalamus",
+  "chave": "epitalamo",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA73413.stl"
+ },
+ {
+  "fma": "FMA73414",
+  "nome_en": "Left stria medullaris of thalamus",
+  "chave": "epitalamo",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA73414.stl"
+ },
+ {
+  "fma": "FMA73422",
+  "nome_en": "Right superior colliculus",
+  "chave": "mesencefalo",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA73422.stl"
+ },
+ {
+  "fma": "FMA73423",
+  "nome_en": "Left superior colliculus",
+  "chave": "mesencefalo",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA73423.stl"
+ },
+ {
+  "fma": "FMA73434",
+  "nome_en": "Right inferior colliculus",
+  "chave": "mesencefalo",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA73434.stl"
+ },
+ {
+  "fma": "FMA73435",
+  "nome_en": "Left inferior colliculus",
+  "chave": "mesencefalo",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA73435.stl"
+ },
+ {
+  "fma": "FMA73461",
+  "nome_en": "Brachium of right superior colliculus",
+  "chave": "mesencefalo",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA73461.stl"
+ },
+ {
+  "fma": "FMA73462",
+  "nome_en": "Brachium of left superior colliculus",
+  "chave": "mesencefalo",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA73462.stl"
+ },
+ {
+  "fma": "FMA73463",
+  "nome_en": "Brachium of right inferior colliculus",
+  "chave": "mesencefalo",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA73463.stl"
+ },
+ {
+  "fma": "FMA73464",
+  "nome_en": "Brachium of left inferior colliculus",
+  "chave": "mesencefalo",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA73464.stl"
+ },
+ {
+  "fma": "FMA7370",
+  "nome_en": "Upper lobe of left lung",
+  "chave": "pulmao-esquerdo",
+  "lado": "",
+  "sistema": "respiratorio",
+  "arquivo": "FMA7370.stl"
+ },
+ {
+  "fma": "FMA7371",
+  "nome_en": "Lower lobe of left lung",
+  "chave": "pulmao-esquerdo",
+  "lado": "",
+  "sistema": "respiratorio",
+  "arquivo": "FMA7371.stl"
+ },
+ {
+  "fma": "FMA7383",
+  "nome_en": "Middle lobe of right lung",
+  "chave": "pulmao-direito",
+  "lado": "",
+  "sistema": "respiratorio",
+  "arquivo": "FMA7383.stl"
+ },
+ {
+  "fma": "FMA7394",
+  "nome_en": "Trachea",
+  "chave": "traqueia",
+  "lado": "",
+  "sistema": "respiratorio",
+  "arquivo": "FMA7394.stl"
+ },
+ {
+  "fma": "FMA74075",
+  "nome_en": "Set of right levatores costarum longi",
+  "chave": "levantadores-das-costelas",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA74075.stl"
+ },
+ {
+  "fma": "FMA74076",
+  "nome_en": "Set of left levatores costarum longi",
+  "chave": "levantadores-das-costelas",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA74076.stl"
+ },
+ {
+  "fma": "FMA74077",
+  "nome_en": "Set of right levatores costarum breves",
+  "chave": "levantadores-das-costelas",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA74077.stl"
+ },
+ {
+  "fma": "FMA74078",
+  "nome_en": "Set of left levatores costarum breves",
+  "chave": "levantadores-das-costelas",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA74078.stl"
+ },
+ {
+  "fma": "FMA7409",
+  "nome_en": "Bronchus",
+  "chave": "bronquios",
+  "lado": "",
+  "sistema": "respiratorio",
+  "arquivo": "FMA7409.stl"
+ },
+ {
+  "fma": "FMA74140",
+  "nome_en": "Set of dorsal interossei of right foot",
+  "chave": "interosseos-dorsais-do-pe",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA74140.stl"
+ },
+ {
+  "fma": "FMA74141",
+  "nome_en": "Set of dorsal interossei of left foot",
+  "chave": "interosseos-dorsais-do-pe",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA74141.stl"
+ },
+ {
+  "fma": "FMA7486",
+  "nome_en": "Manubrium",
+  "chave": "manubrio-do-esterno",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7486.stl"
+ },
+ {
+  "fma": "FMA7487",
+  "nome_en": "Body of sternum",
+  "chave": "corpo-do-esterno",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7487.stl"
+ },
+ {
+  "fma": "FMA74877",
+  "nome_en": "Mammillary body",
+  "chave": "hipotalamo",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA74877.stl"
+ },
+ {
+  "fma": "FMA7488",
+  "nome_en": "Xiphoid process",
+  "chave": "processo-xifoide",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7488.stl"
+ },
+ {
+  "fma": "FMA75351",
+  "nome_en": "Interventricular foramen",
+  "chave": "sistema-ventricular",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA75351.stl"
+ },
+ {
+  "fma": "FMA76751",
+  "nome_en": "Set of posterior veins of left ventricle",
+  "chave": "veias-cardiacas",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA76751.stl"
+ },
+ {
+  "fma": "FMA76775",
+  "nome_en": "Set of medial lumbar intertransversarius muscles",
+  "chave": "intertransversarios",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA76775.stl"
+ },
+ {
+  "fma": "FMA76891",
+  "nome_en": "Mesocolic taenia",
+  "chave": "colo",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA76891.stl"
+ },
+ {
+  "fma": "FMA76892",
+  "nome_en": "Omental taenia",
+  "chave": "colo",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA76892.stl"
+ },
+ {
+  "fma": "FMA76893",
+  "nome_en": "Free taenia",
+  "chave": "colo",
+  "lado": "",
+  "sistema": "digestorio",
+  "arquivo": "FMA76893.stl"
+ },
+ {
+  "fma": "FMA76994",
+  "nome_en": "Right posterolateral branch of right coronary artery",
+  "chave": "arterias-coronarias",
+  "lado": "D",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA76994.stl"
+ },
+ {
+  "fma": "FMA78449",
+  "nome_en": "Right lateral ventricle",
+  "chave": "sistema-ventricular",
+  "lado": "D",
+  "sistema": "nervoso",
+  "arquivo": "FMA78449.stl"
+ },
+ {
+  "fma": "FMA78450",
+  "nome_en": "Left lateral ventricle",
+  "chave": "sistema-ventricular",
+  "lado": "E",
+  "sistema": "nervoso",
+  "arquivo": "FMA78450.stl"
+ },
+ {
+  "fma": "FMA78454",
+  "nome_en": "Third ventricle",
+  "chave": "sistema-ventricular",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA78454.stl"
+ },
+ {
+  "fma": "FMA78467",
+  "nome_en": "Cerebral aqueduct",
+  "chave": "sistema-ventricular",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA78467.stl"
+ },
+ {
+  "fma": "FMA78469",
+  "nome_en": "Fourth ventricle",
+  "chave": "sistema-ventricular",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA78469.stl"
+ },
+ {
+  "fma": "FMA78497",
+  "nome_en": "Central canal of spinal cord",
+  "chave": "sistema-ventricular",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA78497.stl"
+ },
+ {
+  "fma": "FMA7857",
+  "nome_en": "Right first rib",
+  "chave": "costela-1",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7857.stl"
+ },
+ {
+  "fma": "FMA7875",
+  "nome_en": "Right first costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7875.stl"
+ },
+ {
+  "fma": "FMA7882",
+  "nome_en": "Right second rib",
+  "chave": "costela-2",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7882.stl"
+ },
+ {
+  "fma": "FMA7886",
+  "nome_en": "Right second costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7886.stl"
+ },
+ {
+  "fma": "FMA7909",
+  "nome_en": "Right third rib",
+  "chave": "costela-3",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7909.stl"
+ },
+ {
+  "fma": "FMA7913",
+  "nome_en": "Right third costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7913.stl"
+ },
+ {
+  "fma": "FMA7957",
+  "nome_en": "Right fourth rib",
+  "chave": "costela-4",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7957.stl"
+ },
+ {
+  "fma": "FMA7976",
+  "nome_en": "Right fourth costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7976.stl"
+ },
+ {
+  "fma": "FMA7987",
+  "nome_en": "Left first rib",
+  "chave": "costela-1",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA7987.stl"
+ },
+ {
+  "fma": "FMA79979",
+  "nome_en": "Sternocostal part of right pectoralis major",
+  "chave": "peitoral-maior",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA79979.stl"
+ },
+ {
+  "fma": "FMA79980",
+  "nome_en": "Sternocostal part of left pectoralis major",
+  "chave": "peitoral-maior",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA79980.stl"
+ },
+ {
+  "fma": "FMA8005",
+  "nome_en": "Left first costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8005.stl"
+ },
+ {
+  "fma": "FMA8012",
+  "nome_en": "Left second rib",
+  "chave": "costela-2",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8012.stl"
+ },
+ {
+  "fma": "FMA8031",
+  "nome_en": "Left second costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8031.stl"
+ },
+ {
+  "fma": "FMA8039",
+  "nome_en": "Left third rib",
+  "chave": "costela-3",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8039.stl"
+ },
+ {
+  "fma": "FMA8058",
+  "nome_en": "Left third costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8058.stl"
+ },
+ {
+  "fma": "FMA8066",
+  "nome_en": "Right fifth rib",
+  "chave": "costela-5",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8066.stl"
+ },
+ {
+  "fma": "FMA8070",
+  "nome_en": "Right fifth costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8070.stl"
+ },
+ {
+  "fma": "FMA8093",
+  "nome_en": "Left fifth rib",
+  "chave": "costela-5",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8093.stl"
+ },
+ {
+  "fma": "FMA8112",
+  "nome_en": "Left fifth costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8112.stl"
+ },
+ {
+  "fma": "FMA8148",
+  "nome_en": "Left fourth rib",
+  "chave": "costela-4",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8148.stl"
+ },
+ {
+  "fma": "FMA8167",
+  "nome_en": "Left fourth costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8167.stl"
+ },
+ {
+  "fma": "FMA8175",
+  "nome_en": "Right sixth rib",
+  "chave": "costela-6",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8175.stl"
+ },
+ {
+  "fma": "FMA81752",
+  "nome_en": "Right cervical rotator",
+  "chave": "rotadores",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA81752.stl"
+ },
+ {
+  "fma": "FMA81753",
+  "nome_en": "Left cervical rotator",
+  "chave": "rotadores",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA81753.stl"
+ },
+ {
+  "fma": "FMA8194",
+  "nome_en": "Right sixth costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8194.stl"
+ },
+ {
+  "fma": "FMA8202",
+  "nome_en": "Left sixth rib",
+  "chave": "costela-6",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8202.stl"
+ },
+ {
+  "fma": "FMA8221",
+  "nome_en": "Left sixth costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8221.stl"
+ },
+ {
+  "fma": "FMA8229",
+  "nome_en": "Right seventh rib",
+  "chave": "costela-7",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8229.stl"
+ },
+ {
+  "fma": "FMA8248",
+  "nome_en": "Right seventh costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8248.stl"
+ },
+ {
+  "fma": "FMA8256",
+  "nome_en": "Left seventh rib",
+  "chave": "costela-7",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8256.stl"
+ },
+ {
+  "fma": "FMA8275",
+  "nome_en": "Left seventh costal cartilage",
+  "chave": "cartilagens-costais",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8275.stl"
+ },
+ {
+  "fma": "FMA8283",
+  "nome_en": "Right eighth rib",
+  "chave": "costela-8",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8283.stl"
+ },
+ {
+  "fma": "FMA8310",
+  "nome_en": "Left eighth rib",
+  "chave": "costela-8",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8310.stl"
+ },
+ {
+  "fma": "FMA8364",
+  "nome_en": "Right ninth rib",
+  "chave": "costela-9",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8364.stl"
+ },
+ {
+  "fma": "FMA83740",
+  "nome_en": "Interpeduncular fossa",
+  "chave": "mesencefalo",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA83740.stl"
+ },
+ {
+  "fma": "FMA8391",
+  "nome_en": "Left ninth rib",
+  "chave": "costela-9",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8391.stl"
+ },
+ {
+  "fma": "FMA8445",
+  "nome_en": "Right tenth rib",
+  "chave": "costela-10",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8445.stl"
+ },
+ {
+  "fma": "FMA8472",
+  "nome_en": "Left tenth rib",
+  "chave": "costela-10",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8472.stl"
+ },
+ {
+  "fma": "FMA8531",
+  "nome_en": "Right eleventh rib",
+  "chave": "costela-11",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8531.stl"
+ },
+ {
+  "fma": "FMA8532",
+  "nome_en": "Left eleventh rib",
+  "chave": "costela-11",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8532.stl"
+ },
+ {
+  "fma": "FMA8533",
+  "nome_en": "Right twelfth rib",
+  "chave": "costela-12",
+  "lado": "D",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8533.stl"
+ },
+ {
+  "fma": "FMA8534",
+  "nome_en": "Left twelfth rib",
+  "chave": "costela-12",
+  "lado": "E",
+  "sistema": "esqueletico",
+  "arquivo": "FMA8534.stl"
+ },
+ {
+  "fma": "FMA86034",
+  "nome_en": "Opponens digiti minimi of right foot",
+  "chave": "flexor-curto-do-dedo-minimo-do-pe",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA86034.stl"
+ },
+ {
+  "fma": "FMA86035",
+  "nome_en": "Opponens digiti minimi of left foot",
+  "chave": "flexor-curto-do-dedo-minimo-do-pe",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA86035.stl"
+ },
+ {
+  "fma": "FMA86464",
+  "nome_en": "Corpus callosum",
+  "chave": "corpo-caloso",
+  "lado": "",
+  "sistema": "nervoso",
+  "arquivo": "FMA86464.stl"
+ },
+ {
+  "fma": "FMA9165",
+  "nome_en": "First thoracic vertebra",
+  "chave": "vertebra-t1",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA9165.stl"
+ },
+ {
+  "fma": "FMA9187",
+  "nome_en": "Second thoracic vertebra",
+  "chave": "vertebra-t2",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA9187.stl"
+ },
+ {
+  "fma": "FMA9209",
+  "nome_en": "Third thoracic vertebra",
+  "chave": "vertebra-t3",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA9209.stl"
+ },
+ {
+  "fma": "FMA9248",
+  "nome_en": "Fourth thoracic vertebra",
+  "chave": "vertebra-t4",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA9248.stl"
+ },
+ {
+  "fma": "FMA9352",
+  "nome_en": "Papillary muscle of left ventricle",
+  "chave": "musculos-papilares",
+  "lado": "E",
+  "sistema": "cardiovascular",
+  "arquivo": "FMA9352.stl"
+ },
+ {
+  "fma": "FMA9600",
+  "nome_en": "Prostate",
+  "chave": "prostata",
+  "lado": "",
+  "sistema": "genital",
+  "arquivo": "FMA9600.stl"
+ },
+ {
+  "fma": "FMA9710",
+  "nome_en": "Vomer",
+  "chave": "vomer",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA9710.stl"
+ },
+ {
+  "fma": "FMA9756",
+  "nome_en": "External intercostal muscle",
+  "chave": "intercostais-externos",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA9756.stl"
+ },
+ {
+  "fma": "FMA9757",
+  "nome_en": "Internal intercostal muscle",
+  "chave": "intercostais-internos",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA9757.stl"
+ },
+ {
+  "fma": "FMA9758",
+  "nome_en": "Innermost intercostal muscle",
+  "chave": "intercostais-intimos",
+  "lado": "",
+  "sistema": "muscular",
+  "arquivo": "FMA9758.stl"
+ },
+ {
+  "fma": "FMA9761",
+  "nome_en": "Right transversus thoracis",
+  "chave": "transverso-do-torax",
+  "lado": "D",
+  "sistema": "muscular",
+  "arquivo": "FMA9761.stl"
+ },
+ {
+  "fma": "FMA9762",
+  "nome_en": "Left transversus thoracis",
+  "chave": "transverso-do-torax",
+  "lado": "E",
+  "sistema": "muscular",
+  "arquivo": "FMA9762.stl"
+ },
+ {
+  "fma": "FMA9922",
+  "nome_en": "Fifth thoracic vertebra",
+  "chave": "vertebra-t5",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA9922.stl"
+ },
+ {
+  "fma": "FMA9945",
+  "nome_en": "Sixth thoracic vertebra",
+  "chave": "vertebra-t6",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA9945.stl"
+ },
+ {
+  "fma": "FMA9968",
+  "nome_en": "Seventh thoracic vertebra",
+  "chave": "vertebra-t7",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA9968.stl"
+ },
+ {
+  "fma": "FMA9991",
+  "nome_en": "Eighth thoracic vertebra",
+  "chave": "vertebra-t8",
+  "lado": "",
+  "sistema": "esqueletico",
+  "arquivo": "FMA9991.stl"
+ },
+ {
+  "fma": "FMA7163",
+  "nome_en": "Skin",
+  "chave": "pele",
+  "lado": "",
+  "sistema": "tegumentar",
+  "arquivo": "FMA7163.stl"
+ },
+ {
+  "fma": "FMA7163",
+  "nome_en": "Skin",
+  "chave": "pele",
+  "lado": "",
+  "sistema": "tegumentar",
+  "arquivo": "FMA7163.stl"
+ },
+ {
+  "fma": "FMA7163",
+  "nome_en": "Skin",
+  "chave": "pele",
+  "lado": "",
+  "sistema": "tegumentar",
+  "arquivo": "FMA7163.stl"
+ }
+]

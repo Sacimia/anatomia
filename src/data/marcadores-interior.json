@@ -1,0 +1,904 @@
+{
+ "piramides-renais": {
+  "papila-renal": {
+   "E": [
+    0.059,
+    1.0694,
+    0.0704
+   ],
+   "D": [
+    -0.0687,
+    1.0557,
+    0.0729
+   ]
+  },
+  "base-da-piramide": {
+   "E": [
+    0.0658,
+    1.0676,
+    0.0715
+   ],
+   "D": [
+    -0.0741,
+    1.0523,
+    0.0691
+   ]
+  }
+ },
+ "pelve-renal": {
+  "calices-maiores": {
+   "E": [
+    0.0458,
+    1.087,
+    0.0736
+   ],
+   "D": [
+    -0.0545,
+    1.0725,
+    0.0694
+   ]
+  },
+  "calices-menores": {
+   "E": [
+    0.0615,
+    1.0512,
+    0.0811
+   ],
+   "D": [
+    -0.067,
+    1.0346,
+    0.0733
+   ]
+  },
+  "pelve-propriamente-dita": {
+   "E": [
+    0.037,
+    1.0639,
+    0.0825
+   ],
+   "D": [
+    -0.0451,
+    1.0503,
+    0.0799
+   ]
+  }
+ },
+ "coracao": {
+  "atrio-direito-cavidade": {
+   "": [
+    -0.0018,
+    1.2251,
+    0.1358
+   ]
+  },
+  "ventriculo-direito-cavidade": {
+   "": [
+    0.0038,
+    1.2235,
+    0.1446
+   ]
+  },
+  "atrio-esquerdo-cavidade": {
+   "": [
+    0.0358,
+    1.2315,
+    0.1118
+   ]
+  },
+  "ventriculo-esquerdo-cavidade": {
+   "": [
+    0.0414,
+    1.2307,
+    0.1166
+   ]
+  },
+  "septo-interventricular": {
+   "": [
+    0.0226,
+    1.2271,
+    0.1306
+   ]
+  },
+  "septo-interatrial": {
+   "": [
+    0.017,
+    1.2283,
+    0.1238
+   ]
+  }
+ },
+ "rim": {
+  "cortex-renal": {
+   "E": [
+    0.0717,
+    1.0683,
+    0.0692
+   ],
+   "D": [
+    -0.0792,
+    1.0527,
+    0.0672
+   ]
+  },
+  "colunas-renais": {
+   "E": [
+    0.0557,
+    1.0752,
+    0.0731
+   ],
+   "D": [
+    -0.0642,
+    1.0603,
+    0.07
+   ]
+  },
+  "seio-renal": {
+   "E": [
+    0.0407,
+    1.0644,
+    0.0811
+   ],
+   "D": [
+    -0.0488,
+    1.0505,
+    0.0785
+   ]
+  }
+ },
+ "rim-interior": {
+  "cortex-renal": {
+   "E": [
+    0.0717,
+    1.0683,
+    0.0692
+   ],
+   "D": [
+    -0.0792,
+    1.0527,
+    0.0672
+   ]
+  },
+  "colunas-renais": {
+   "E": [
+    0.0557,
+    1.0752,
+    0.0731
+   ],
+   "D": [
+    -0.0642,
+    1.0603,
+    0.07
+   ]
+  },
+  "seio-renal": {
+   "E": [
+    0.0407,
+    1.0644,
+    0.0811
+   ],
+   "D": [
+    -0.0488,
+    1.0505,
+    0.0785
+   ]
+  }
+ },
+ "arterias-intrarrenais": {
+  "arteria-renal-hilo": {
+   "E": [
+    0.0215,
+    1.0626,
+    0.092
+   ],
+   "D": [
+    -0.0277,
+    1.0481,
+    0.0828
+   ]
+  },
+  "arterias-segmentares": {
+   "E": [
+    0.0511,
+    1.0595,
+    0.0787
+   ],
+   "D": [
+    -0.0588,
+    1.0454,
+    0.0767
+   ]
+  },
+  "arterias-interlobares": {
+   "E": [
+    0.0699,
+    1.0486,
+    0.0748
+   ],
+   "D": [
+    -0.0786,
+    1.0329,
+    0.0738
+   ]
+  },
+  "arterias-arqueadas": {
+   "E": [
+    0.0791,
+    1.0653,
+    0.0738
+   ],
+   "D": [
+    -0.0884,
+    1.0457,
+    0.0586
+   ]
+  },
+  "arterias-interlobulares": {
+   "E": [
+    0.083,
+    1.0654,
+    0.0732
+   ],
+   "D": [
+    -0.0919,
+    1.0452,
+    0.0568
+   ]
+  }
+ },
+ "bexiga-urinaria": {
+  "ostio-do-ureter": {
+   "D": [
+    -0.0135,
+    0.8153,
+    0.0605
+   ],
+   "E": [
+    0.0138,
+    0.8152,
+    0.0608
+   ]
+  },
+  "ostio-interno-da-uretra": {
+   "": [
+    0.0,
+    0.7932,
+    0.088
+   ]
+  },
+  "trigono-vesical": {
+   "": [
+    0.0,
+    0.8045,
+    0.0669
+   ]
+  },
+  "prega-interureterica": {
+   "": [
+    0.0001,
+    0.8153,
+    0.0606
+   ]
+  },
+  "uvula-da-bexiga": {
+   "": [
+    0.0,
+    0.7955,
+    0.0838
+   ]
+  }
+ },
+ "trigono-da-bexiga": {
+  "trigono-vesical": {
+   "": [
+    0.0,
+    0.8045,
+    0.0669
+   ]
+  }
+ },
+ "esofago": {
+  "pregas-longitudinais-esofago": {
+   "": [
+    -0.001,
+    1.289,
+    0.072
+   ]
+  },
+  "mucosa": {
+   "": [
+    -0.001,
+    1.289,
+    0.072
+   ]
+  }
+ },
+ "estomago": {
+  "pregas-gastricas": {
+   "": [
+    0.0387,
+    1.1213,
+    0.1356
+   ]
+  },
+  "mucosa": {
+   "": [
+    0.0387,
+    1.1213,
+    0.1356
+   ]
+  }
+ },
+ "duodeno": {
+  "pregas-circulares-duodeno": {
+   "": [
+    -0.0165,
+    1.0258,
+    0.1402
+   ]
+  },
+  "mucosa": {
+   "": [
+    -0.0165,
+    1.0258,
+    0.1402
+   ]
+  }
+ },
+ "jejuno-e-ileo": {
+  "pregas-circulares": {
+   "": [
+    0.0192,
+    0.9466,
+    0.1543
+   ]
+  },
+  "mucosa": {
+   "": [
+    0.0192,
+    0.9466,
+    0.1543
+   ]
+  }
+ },
+ "colo-transverso": {
+  "pregas-semilunares": {
+   "": [
+    0.0428,
+    1.0493,
+    0.1595
+   ]
+  },
+  "mucosa": {
+   "": [
+    0.0428,
+    1.0493,
+    0.1595
+   ]
+  }
+ },
+ "colo-ascendente": {
+  "pregas-semilunares": {
+   "": [
+    -0.0751,
+    0.9865,
+    0.1189
+   ]
+  },
+  "mucosa": {
+   "": [
+    -0.0751,
+    0.9865,
+    0.1189
+   ]
+  }
+ },
+ "colo-descendente": {
+  "pregas-semilunares": {
+   "": [
+    0.0767,
+    0.9861,
+    0.0964
+   ]
+  },
+  "mucosa": {
+   "": [
+    0.0767,
+    0.9861,
+    0.0964
+   ]
+  }
+ },
+ "colo-sigmoide": {
+  "pregas-semilunares": {
+   "": [
+    0.0424,
+    0.8865,
+    0.1147
+   ]
+  },
+  "mucosa": {
+   "": [
+    0.0424,
+    0.8865,
+    0.1147
+   ]
+  }
+ },
+ "reto": {
+  "pregas-transversais-reto": {
+   "": [
+    0.001,
+    0.8351,
+    0.0535
+   ]
+  },
+  "mucosa": {
+   "": [
+    0.001,
+    0.8351,
+    0.0535
+   ]
+  }
+ },
+ "mucosa-esofago": {
+  "pregas-da-mucosa": {
+   "": [
+    -0.001,
+    1.289,
+    0.072
+   ]
+  },
+  "tela-submucosa": {
+   "": [
+    -0.001,
+    1.289,
+    0.072
+   ]
+  }
+ },
+ "mucosa-estomago": {
+  "pregas-da-mucosa": {
+   "": [
+    0.0387,
+    1.1213,
+    0.1356
+   ]
+  },
+  "tela-submucosa": {
+   "": [
+    0.0387,
+    1.1213,
+    0.1356
+   ]
+  }
+ },
+ "mucosa-duodeno": {
+  "pregas-da-mucosa": {
+   "": [
+    -0.0165,
+    1.0258,
+    0.1402
+   ]
+  },
+  "tela-submucosa": {
+   "": [
+    -0.0165,
+    1.0258,
+    0.1402
+   ]
+  }
+ },
+ "mucosa-jejuno-e-ileo": {
+  "pregas-da-mucosa": {
+   "": [
+    0.0192,
+    0.9466,
+    0.1543
+   ]
+  },
+  "tela-submucosa": {
+   "": [
+    0.0192,
+    0.9466,
+    0.1543
+   ]
+  }
+ },
+ "mucosa-colo-ascendente": {
+  "pregas-da-mucosa": {
+   "": [
+    -0.0751,
+    0.9865,
+    0.1189
+   ]
+  },
+  "tela-submucosa": {
+   "": [
+    -0.0751,
+    0.9865,
+    0.1189
+   ]
+  }
+ },
+ "mucosa-colo-transverso": {
+  "pregas-da-mucosa": {
+   "": [
+    0.0428,
+    1.0493,
+    0.1595
+   ]
+  },
+  "tela-submucosa": {
+   "": [
+    0.0428,
+    1.0493,
+    0.1595
+   ]
+  }
+ },
+ "mucosa-colo-descendente": {
+  "pregas-da-mucosa": {
+   "": [
+    0.0767,
+    0.9861,
+    0.0964
+   ]
+  },
+  "tela-submucosa": {
+   "": [
+    0.0767,
+    0.9861,
+    0.0964
+   ]
+  }
+ },
+ "mucosa-colo-sigmoide": {
+  "pregas-da-mucosa": {
+   "": [
+    0.0424,
+    0.8865,
+    0.1147
+   ]
+  },
+  "tela-submucosa": {
+   "": [
+    0.0424,
+    0.8865,
+    0.1147
+   ]
+  }
+ },
+ "mucosa-reto": {
+  "pregas-da-mucosa": {
+   "": [
+    0.001,
+    0.8351,
+    0.0535
+   ]
+  },
+  "tela-submucosa": {
+   "": [
+    0.001,
+    0.8351,
+    0.0535
+   ]
+  }
+ },
+ "figado": {
+  "ramos-portais": {
+   "": [
+    -0.0505,
+    1.1188,
+    0.1424
+   ]
+  },
+  "porta-do-figado": {
+   "": [
+    -0.032,
+    1.104,
+    0.118
+   ]
+  },
+  "veias-hepaticas-ponto": {
+   "": [
+    -0.025,
+    1.182,
+    0.124
+   ]
+  }
+ },
+ "ducto-pancreatico": {
+  "ducto-principal": {
+   "": [
+    0.0123,
+    1.072,
+    0.1372
+   ]
+  },
+  "papila-maior": {
+   "": [
+    -0.0468,
+    1.052,
+    0.125
+   ]
+  },
+  "papila-menor": {
+   "": [
+    -0.0428,
+    1.07,
+    0.129
+   ]
+  },
+  "ducto-acessorio": {
+   "": [
+    -0.0337,
+    1.0603,
+    0.1327
+   ]
+  }
+ },
+ "traqueia": {
+  "carina": {
+   "": [
+    -0.0007,
+    1.3012,
+    0.0994
+   ]
+  },
+  "cartilagens-traqueais": {
+   "": [
+    -0.0007,
+    1.3626,
+    0.1193
+   ]
+  },
+  "parede-membranacea": {
+   "": [
+    -0.0007,
+    1.3626,
+    0.0772
+   ]
+  }
+ },
+ "lobo-inferior-direito": {
+  "seg-segmento-superior-direito": {
+   "": [
+    -0.0602,
+    1.2498,
+    0.0441
+   ]
+  },
+  "seg-segmento-basal-medial-direito": {
+   "": [
+    -0.0338,
+    1.2114,
+    0.074
+   ]
+  },
+  "seg-segmento-basal-anterior-direito": {
+   "": [
+    -0.103,
+    1.2057,
+    0.0973
+   ]
+  },
+  "seg-segmento-basal-lateral-direito": {
+   "": [
+    -0.0894,
+    1.207,
+    0.0505
+   ]
+  },
+  "seg-segmento-basal-posterior-direito": {
+   "": [
+    -0.063,
+    1.1642,
+    0.0386
+   ]
+  }
+ },
+ "lobo-inferior-esquerdo": {
+  "seg-segmento-superior-esquerdo": {
+   "": [
+    0.0576,
+    1.2506,
+    0.0479
+   ]
+  },
+  "seg-segmento-basal-anteromedial-esquerdo": {
+   "": [
+    0.1007,
+    1.1849,
+    0.1267
+   ]
+  },
+  "seg-segmento-basal-lateral-esquerdo": {
+   "": [
+    0.0943,
+    1.2064,
+    0.0736
+   ]
+  },
+  "seg-segmento-basal-posterior-esquerdo": {
+   "": [
+    0.0558,
+    1.1833,
+    0.0492
+   ]
+  }
+ },
+ "lobo-medio-direito": {
+  "seg-segmento-lateral-medio": {
+   "": [
+    -0.0786,
+    1.2343,
+    0.1138
+   ]
+  },
+  "seg-segmento-medial-medio": {
+   "": [
+    -0.0502,
+    1.2141,
+    0.165
+   ]
+  }
+ },
+ "lobo-superior-direito": {
+  "seg-segmento-apical-direito": {
+   "": [
+    -0.0451,
+    1.3272,
+    0.0827
+   ]
+  },
+  "seg-segmento-posterior-direito": {
+   "": [
+    -0.0728,
+    1.2848,
+    0.0735
+   ]
+  },
+  "seg-segmento-anterior-direito": {
+   "": [
+    -0.0512,
+    1.2742,
+    0.1344
+   ]
+  }
+ },
+ "lobo-superior-esquerdo": {
+  "seg-segmento-apicoposterior-esquerdo": {
+   "": [
+    0.054,
+    1.3213,
+    0.0719
+   ]
+  },
+  "seg-segmento-anterior-esquerdo": {
+   "": [
+    0.0534,
+    1.2983,
+    0.1235
+   ]
+  },
+  "seg-segmento-lingular-superior": {
+   "": [
+    0.0854,
+    1.2615,
+    0.0972
+   ]
+  },
+  "seg-segmento-lingular-inferior": {
+   "": [
+    0.0733,
+    1.2139,
+    0.1625
+   ]
+  }
+ },
+ "bronquios": {
+  "principal-direito": {
+   "": [
+    -0.0135,
+    1.2951,
+    0.0815
+   ]
+  },
+  "lobares-D": {
+   "": [
+    -0.0335,
+    1.2971,
+    0.0815
+   ]
+  },
+  "principal-esquerdo": {
+   "": [
+    0.0115,
+    1.2971,
+    0.0815
+   ]
+  },
+  "lobares-E": {
+   "": [
+    0.0275,
+    1.2791,
+    0.0785
+   ]
+  }
+ },
+ "bronquiolos": {
+  "bronquiolos-terminais": {
+   "D": [
+    -0.0331,
+    1.2678,
+    0.0436
+   ],
+   "E": [
+    0.0687,
+    1.2658,
+    0.1385
+   ]
+  }
+ },
+ "ramos-das-arterias-pulmonares": {
+  "hilo-arterial": {
+   "D": [
+    -0.0212,
+    1.285,
+    0.0955
+   ],
+   "E": [
+    0.0335,
+    1.2878,
+    0.1182
+   ]
+  },
+  "ramos-perifericos": {
+   "D": [
+    -0.0554,
+    1.3232,
+    0.079
+   ],
+   "E": [
+    0.0273,
+    1.1935,
+    0.0827
+   ]
+  }
+ },
+ "ramos-das-veias-pulmonares": {
+  "hilo-venoso": {
+   "D": [
+    -0.0202,
+    1.2509,
+    0.0829
+   ],
+   "E": [
+    0.0395,
+    1.2535,
+    0.0825
+   ]
+  },
+  "veias-intersegmentares": {
+   "D": [
+    -0.0553,
+    1.3426,
+    0.078
+   ],
+   "E": [
+    0.0283,
+    1.3249,
+    0.1212
+   ]
+  }
+ },
+ "arterias-bronquicas": {
+  "origem-na-aorta": {
+   "": [
+    0.0163,
+    1.2634,
+    0.0516
+   ]
+  }
+ }
+}

@@ -1,0 +1,1916 @@
+{
+  "occipitofrontal": [
+    { "t": "o", "osso": "osso-occipital", "lado": "", "p": [-0.0002, 1.5614, 0.0039] },
+    { "t": "o", "osso": "osso-occipital", "lado": "D", "p": [-0.0392, 1.5382, 0.016] },
+    { "t": "o", "osso": "osso-occipital", "lado": "E", "p": [0.039, 1.539, 0.0163] }
+  ],
+  "orbicular-do-olho": [
+    { "t": "o", "osso": "osso-frontal", "lado": "D", "p": [-0.0309, 1.5441, 0.169] },
+    { "t": "o", "osso": "maxila", "lado": "D", "p": [-0.0167, 1.5201, 0.1702] },
+    { "t": "o", "osso": "osso-lacrimal", "lado": "D", "p": [-0.0118, 1.5271, 0.1694] },
+    { "t": "o", "osso": "osso-frontal", "lado": "E", "p": [0.0303, 1.5443, 0.1691] },
+    { "t": "o", "osso": "maxila", "lado": "E", "p": [0.0151, 1.5205, 0.1702] },
+    { "t": "o", "osso": "osso-lacrimal", "lado": "E", "p": [0.011, 1.5258, 0.1688] }
+  ],
+  "orbicular-da-boca": [
+    { "t": "o", "osso": "maxila", "lado": "D", "p": [-0.0119, 1.4819, 0.1786] },
+    { "t": "o", "osso": "maxila", "lado": "E", "p": [0.0104, 1.4822, 0.1786] },
+    { "t": "o", "osso": "mandibula", "lado": "", "p": [-0.0008, 1.4549, 0.1751] }
+  ],
+  "zigomatico-maior": [
+    { "t": "o", "osso": "osso-zigomatico", "lado": "D", "p": [-0.0494, 1.505, 0.1528] },
+    { "t": "o", "osso": "osso-zigomatico", "lado": "E", "p": [0.0467, 1.5022, 0.1538] }
+  ],
+  "zigomatico-menor": [
+    { "t": "o", "osso": "osso-zigomatico", "lado": "D", "p": [-0.0407, 1.5068, 0.1631] },
+    { "t": "o", "osso": "osso-zigomatico", "lado": "E", "p": [0.0392, 1.507, 0.1632] }
+  ],
+  "bucinador": [
+    { "t": "o", "osso": "maxila", "lado": "D", "p": [-0.0298, 1.483, 0.152] },
+    { "t": "o", "osso": "mandibula", "lado": "D", "p": [-0.0281, 1.4629, 0.1543] },
+    { "t": "o", "osso": "maxila", "lado": "E", "p": [0.0284, 1.4827, 0.1514] },
+    { "t": "o", "osso": "mandibula", "lado": "E", "p": [0.0276, 1.4636, 0.1532] }
+  ],
+  "masseter": [
+    { "t": "o", "osso": "osso-zigomatico", "lado": "D", "p": [-0.0542, 1.5027, 0.1392] },
+    { "t": "o", "osso": "maxila", "lado": "D", "p": [-0.044, 1.4911, 0.1514] },
+    { "t": "i", "osso": "mandibula", "lado": "D", "p": [-0.0406, 1.4678, 0.1255] },
+    { "t": "o", "osso": "osso-zigomatico", "lado": "E", "p": [0.0531, 1.5031, 0.1384] },
+    { "t": "o", "osso": "maxila", "lado": "E", "p": [0.0427, 1.4912, 0.1517] },
+    { "t": "i", "osso": "mandibula", "lado": "E", "p": [0.039, 1.4671, 0.1254] }
+  ],
+  "temporal-musculo": [
+    { "t": "o", "osso": "osso-temporal", "lado": "D", "p": [-0.0602, 1.5373, 0.1057] },
+    { "t": "o", "osso": "osso-parietal", "lado": "D", "p": [-0.0659, 1.5668, 0.0951] },
+    { "t": "o", "osso": "osso-frontal", "lado": "D", "p": [-0.053, 1.5669, 0.1416] },
+    { "t": "o", "osso": "osso-esfenoide", "lado": "D", "p": [-0.0473, 1.5399, 0.1368] },
+    { "t": "i", "osso": "mandibula", "lado": "D", "p": [-0.0417, 1.4967, 0.137] },
+    { "t": "o", "osso": "osso-temporal", "lado": "E", "p": [0.0594, 1.5373, 0.1044] },
+    { "t": "o", "osso": "osso-parietal", "lado": "E", "p": [0.0652, 1.5662, 0.0916] },
+    { "t": "o", "osso": "osso-frontal", "lado": "E", "p": [0.0528, 1.5668, 0.1422] },
+    { "t": "o", "osso": "osso-esfenoide", "lado": "E", "p": [0.0462, 1.5406, 0.1365] },
+    { "t": "i", "osso": "mandibula", "lado": "E", "p": [0.0405, 1.497, 0.1372] }
+  ],
+  "pterigoideo-lateral": [
+    { "t": "o", "osso": "osso-esfenoide", "lado": "D", "p": [-0.0296, 1.508, 0.1185] },
+    { "t": "i", "osso": "mandibula", "lado": "D", "p": [-0.0409, 1.5103, 0.1088] },
+    { "t": "o", "osso": "osso-esfenoide", "lado": "E", "p": [0.0287, 1.508, 0.1178] },
+    { "t": "i", "osso": "mandibula", "lado": "E", "p": [0.0397, 1.5103, 0.1088] }
+  ],
+  "pterigoideo-medial": [
+    { "t": "o", "osso": "osso-esfenoide", "lado": "D", "p": [-0.0223, 1.4972, 0.1274] },
+    { "t": "o", "osso": "maxila", "lado": "D", "p": [-0.0257, 1.4898, 0.1376] },
+    { "t": "i", "osso": "mandibula", "lado": "D", "p": [-0.0346, 1.4755, 0.1165] },
+    { "t": "o", "osso": "osso-esfenoide", "lado": "E", "p": [0.0219, 1.4974, 0.1266] },
+    { "t": "o", "osso": "maxila", "lado": "E", "p": [0.0245, 1.4908, 0.1365] },
+    { "t": "i", "osso": "mandibula", "lado": "E", "p": [0.033, 1.4751, 0.1177] }
+  ],
+  "corrugador-do-supercilio": [
+    { "t": "o", "osso": "osso-frontal", "lado": "D", "p": [-0.0197, 1.5477, 0.1755] },
+    { "t": "o", "osso": "osso-frontal", "lado": "E", "p": [0.0185, 1.5476, 0.1754] }
+  ],
+  "procero": [
+    { "t": "o", "osso": "osso-nasal", "lado": "D", "p": [-0.0035, 1.5356, 0.1809] },
+    { "t": "o", "osso": "osso-nasal", "lado": "E", "p": [0.0021, 1.5357, 0.1811] }
+  ],
+  "nasal-musculo": [
+    { "t": "o", "osso": "maxila", "lado": "D", "p": [-0.0092, 1.5177, 0.1812] },
+    { "t": "o", "osso": "maxila", "lado": "E", "p": [0.008, 1.5172, 0.1808] }
+  ],
+  "abaixador-do-septo-nasal": [
+    { "t": "o", "osso": "maxila", "lado": "D", "p": [-0.0066, 1.4847, 0.1813] },
+    { "t": "o", "osso": "maxila", "lado": "E", "p": [0.0055, 1.4844, 0.1815] }
+  ],
+  "levantador-do-labio-superior": [
+    { "t": "o", "osso": "maxila", "lado": "D", "p": [-0.0209, 1.5031, 0.1712] },
+    { "t": "o", "osso": "maxila", "lado": "E", "p": [0.0202, 1.5034, 0.1709] }
+  ],
+  "levantador-do-labio-superior-e-da-asa-do-nariz": [
+    { "t": "o", "osso": "maxila", "lado": "D", "p": [-0.0135, 1.5081, 0.1754] },
+    { "t": "o", "osso": "maxila", "lado": "E", "p": [0.0122, 1.5086, 0.1756] }
+  ],
+  "levantador-do-angulo-da-boca": [
+    { "t": "o", "osso": "maxila", "lado": "D", "p": [-0.0212, 1.4915, 0.1703] },
+    { "t": "o", "osso": "maxila", "lado": "E", "p": [0.0201, 1.4895, 0.17] }
+  ],
+  "abaixador-do-angulo-da-boca": [
+    { "t": "o", "osso": "mandibula", "lado": "D", "p": [-0.0236, 1.4454, 0.1588] },
+    { "t": "o", "osso": "mandibula", "lado": "E", "p": [0.0223, 1.4458, 0.1589] }
+  ],
+  "abaixador-do-labio-inferior": [
+    { "t": "o", "osso": "mandibula", "lado": "D", "p": [-0.018, 1.4514, 0.1676] },
+    { "t": "o", "osso": "mandibula", "lado": "E", "p": [0.0155, 1.4528, 0.1688] }
+  ],
+  "mentual": [
+    { "t": "o", "osso": "mandibula", "lado": "D", "p": [-0.007, 1.4432, 0.1742] },
+    { "t": "o", "osso": "mandibula", "lado": "E", "p": [0.006, 1.4438, 0.174] }
+  ],
+  "platisma": [
+    { "t": "i", "osso": "mandibula", "lado": "D", "p": [-0.0213, 1.4461, 0.1546] },
+    { "t": "i", "osso": "mandibula", "lado": "E", "p": [0.0197, 1.4459, 0.1554] }
+  ],
+  "esternocleidomastoideo": [
+    {
+      "t": "o",
+      "osso": "manubrio-do-esterno",
+      "lado": "D",
+      "p": [-0.0113, 1.3352, 0.1521]
+    },
+    { "t": "o", "osso": "clavicula", "lado": "D", "p": [-0.0344, 1.3557, 0.1353] },
+    { "t": "i", "osso": "osso-temporal", "lado": "D", "p": [-0.0552, 1.5049, 0.069] },
+    { "t": "i", "osso": "osso-occipital", "lado": "D", "p": [-0.0511, 1.5071, 0.054] },
+    {
+      "t": "o",
+      "osso": "manubrio-do-esterno",
+      "lado": "E",
+      "p": [0.0098, 1.3358, 0.1519]
+    },
+    { "t": "o", "osso": "clavicula", "lado": "E", "p": [0.0344, 1.3551, 0.134] },
+    { "t": "i", "osso": "osso-temporal", "lado": "E", "p": [0.054, 1.5053, 0.0687] },
+    { "t": "i", "osso": "osso-occipital", "lado": "E", "p": [0.0498, 1.5072, 0.054] }
+  ],
+  "digastrico": [
+    { "t": "o", "osso": "osso-temporal", "lado": "D", "p": [-0.0536, 1.5005, 0.0797] },
+    { "t": "i", "osso": "mandibula", "lado": "D", "p": [-0.0101, 1.4406, 0.1606] },
+    { "t": "i", "osso": "osso-hioide", "lado": "D", "p": [-0.0135, 1.4418, 0.1301] },
+    { "t": "o", "osso": "osso-temporal", "lado": "E", "p": [0.0498, 1.4989, 0.083] },
+    { "t": "i", "osso": "mandibula", "lado": "E", "p": [0.0088, 1.4407, 0.1606] },
+    { "t": "i", "osso": "osso-hioide", "lado": "E", "p": [0.012, 1.4421, 0.1301] }
+  ],
+  "estilo-hioideo": [
+    { "t": "o", "osso": "osso-temporal", "lado": "D", "p": [-0.0383, 1.4928, 0.0948] },
+    { "t": "i", "osso": "osso-hioide", "lado": "D", "p": [-0.0136, 1.4419, 0.1282] },
+    { "t": "o", "osso": "osso-temporal", "lado": "E", "p": [0.037, 1.4898, 0.096] },
+    { "t": "i", "osso": "osso-hioide", "lado": "E", "p": [0.0125, 1.4421, 0.1282] }
+  ],
+  "milo-hioideo": [
+    { "t": "o", "osso": "mandibula", "lado": "D", "p": [-0.0156, 1.4502, 0.1505] },
+    { "t": "i", "osso": "osso-hioide", "lado": "D", "p": [-0.0056, 1.441, 0.1316] },
+    { "t": "o", "osso": "mandibula", "lado": "E", "p": [0.0144, 1.4503, 0.1505] },
+    { "t": "i", "osso": "osso-hioide", "lado": "E", "p": [0.0047, 1.4409, 0.131] }
+  ],
+  "genio-hioideo": [
+    { "t": "o", "osso": "mandibula", "lado": "D", "p": [-0.0016, 1.4424, 0.1653] },
+    { "t": "i", "osso": "osso-hioide", "lado": "D", "p": [-0.0059, 1.4411, 0.1306] },
+    { "t": "o", "osso": "mandibula", "lado": "E", "p": [0.0002, 1.4421, 0.1651] },
+    { "t": "i", "osso": "osso-hioide", "lado": "E", "p": [0.0048, 1.4408, 0.13] }
+  ],
+  "esterno-hioideo": [
+    {
+      "t": "o",
+      "osso": "manubrio-do-esterno",
+      "lado": "D",
+      "p": [-0.0087, 1.3352, 0.1293]
+    },
+    { "t": "o", "osso": "clavicula", "lado": "D", "p": [-0.017, 1.345, 0.1251] },
+    { "t": "i", "osso": "osso-hioide", "lado": "D", "p": [-0.0098, 1.4336, 0.1296] },
+    {
+      "t": "o",
+      "osso": "manubrio-do-esterno",
+      "lado": "E",
+      "p": [0.0075, 1.3352, 0.1292]
+    },
+    { "t": "o", "osso": "clavicula", "lado": "E", "p": [0.0152, 1.3442, 0.1253] },
+    { "t": "i", "osso": "osso-hioide", "lado": "E", "p": [0.0085, 1.4333, 0.1294] }
+  ],
+  "esternotireoideo": [
+    {
+      "t": "o",
+      "osso": "manubrio-do-esterno",
+      "lado": "D",
+      "p": [-0.0131, 1.3284, 0.1319]
+    },
+    { "t": "o", "osso": "manubrio-do-esterno", "lado": "E", "p": [0.0118, 1.329, 0.1319] }
+  ],
+  "tireo-hioideo": [
+    { "t": "i", "osso": "osso-hioide", "lado": "D", "p": [-0.0137, 1.4341, 0.1239] },
+    { "t": "i", "osso": "osso-hioide", "lado": "E", "p": [0.0132, 1.4345, 0.1229] }
+  ],
+  "omo-hioideo": [
+    { "t": "o", "osso": "escapula", "lado": "D", "p": [-0.0974, 1.3379, 0.0428] },
+    { "t": "i", "osso": "osso-hioide", "lado": "D", "p": [-0.0141, 1.4353, 0.1265] },
+    { "t": "o", "osso": "escapula", "lado": "E", "p": [0.0961, 1.3376, 0.0429] },
+    { "t": "i", "osso": "osso-hioide", "lado": "E", "p": [0.0129, 1.4352, 0.1262] }
+  ],
+  "escaleno-anterior": [
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0228, 1.4306, 0.0899]
+    },
+    { "t": "i", "osso": "costela-1", "lado": "D", "p": [-0.0504, 1.3565, 0.1016] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0215, 1.4157, 0.0899]
+    },
+    { "t": "i", "osso": "costela-1", "lado": "E", "p": [0.0488, 1.3563, 0.1019] }
+  ],
+  "escaleno-medio": [
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0321, 1.3956, 0.0739]
+    },
+    { "t": "i", "osso": "costela-1", "lado": "D", "p": [-0.0499, 1.3661, 0.0907] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0266, 1.4183, 0.0845]
+    },
+    { "t": "i", "osso": "costela-1", "lado": "E", "p": [0.0482, 1.3663, 0.0902] }
+  ],
+  "escaleno-posterior": [
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0281, 1.4036, 0.0804]
+    },
+    { "t": "i", "osso": "costela-2", "lado": "D", "p": [-0.062, 1.368, 0.0633] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.028, 1.4037, 0.0791]
+    },
+    { "t": "i", "osso": "costela-2", "lado": "E", "p": [0.0607, 1.369, 0.0641] }
+  ],
+  "longo-do-pescoco": [
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0135, 1.4663, 0.0933]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0067, 1.3708, 0.083]
+    },
+    { "t": "i", "osso": "atlas-c1", "lado": "D", "p": [-0.006, 1.4775, 0.0974] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0086, 1.4671, 0.0944]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0055, 1.3715, 0.0824]
+    },
+    { "t": "i", "osso": "atlas-c1", "lado": "E", "p": [0.0044, 1.4772, 0.0976] }
+  ],
+  "longo-da-cabeca": [
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0226, 1.4183, 0.0904]
+    },
+    { "t": "i", "osso": "osso-occipital", "lado": "D", "p": [-0.0025, 1.5049, 0.1015] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0202, 1.4198, 0.0907]
+    },
+    { "t": "i", "osso": "osso-occipital", "lado": "E", "p": [0.0041, 1.5041, 0.0992] }
+  ],
+  "reto-anterior-da-cabeca": [
+    { "t": "o", "osso": "atlas-c1", "lado": "D", "p": [-0.0197, 1.4865, 0.0938] },
+    { "t": "i", "osso": "osso-occipital", "lado": "D", "p": [-0.0087, 1.4978, 0.0935] },
+    { "t": "o", "osso": "atlas-c1", "lado": "E", "p": [0.0181, 1.4857, 0.0933] },
+    { "t": "i", "osso": "osso-occipital", "lado": "E", "p": [0.0074, 1.4983, 0.0937] }
+  ],
+  "reto-lateral-da-cabeca": [
+    { "t": "o", "osso": "atlas-c1", "lado": "D", "p": [-0.0348, 1.4817, 0.0869] },
+    { "t": "i", "osso": "osso-occipital", "lado": "D", "p": [-0.0359, 1.4961, 0.0795] },
+    { "t": "o", "osso": "atlas-c1", "lado": "E", "p": [0.033, 1.479, 0.0868] },
+    { "t": "i", "osso": "osso-occipital", "lado": "E", "p": [0.0343, 1.4961, 0.0795] }
+  ],
+  "reto-posterior-maior-da-cabeca": [
+    { "t": "o", "osso": "axis-c2", "lado": "D", "p": [-0.003, 1.4562, 0.0498] },
+    { "t": "i", "osso": "osso-occipital", "lado": "D", "p": [-0.03, 1.4964, 0.0492] },
+    { "t": "o", "osso": "axis-c2", "lado": "E", "p": [0.0009, 1.4565, 0.0501] },
+    { "t": "i", "osso": "osso-occipital", "lado": "E", "p": [0.0289, 1.497, 0.0487] }
+  ],
+  "reto-posterior-menor-da-cabeca": [
+    { "t": "o", "osso": "atlas-c1", "lado": "D", "p": [-0.0022, 1.4778, 0.0541] },
+    { "t": "i", "osso": "osso-occipital", "lado": "D", "p": [-0.0123, 1.4969, 0.0378] },
+    { "t": "o", "osso": "atlas-c1", "lado": "E", "p": [0.0014, 1.4778, 0.0543] },
+    { "t": "i", "osso": "osso-occipital", "lado": "E", "p": [0.0118, 1.497, 0.0376] }
+  ],
+  "obliquo-superior-da-cabeca": [
+    { "t": "o", "osso": "atlas-c1", "lado": "D", "p": [-0.0402, 1.4815, 0.0799] },
+    { "t": "i", "osso": "osso-occipital", "lado": "D", "p": [-0.035, 1.4979, 0.0492] },
+    { "t": "o", "osso": "atlas-c1", "lado": "E", "p": [0.0386, 1.4789, 0.0803] },
+    { "t": "i", "osso": "osso-occipital", "lado": "E", "p": [0.0338, 1.4976, 0.0498] }
+  ],
+  "obliquo-inferior-da-cabeca": [
+    { "t": "o", "osso": "axis-c2", "lado": "D", "p": [-0.0066, 1.4542, 0.0537] },
+    { "t": "i", "osso": "atlas-c1", "lado": "D", "p": [-0.0383, 1.4773, 0.0821] },
+    { "t": "o", "osso": "axis-c2", "lado": "E", "p": [0.0087, 1.457, 0.0596] },
+    { "t": "i", "osso": "atlas-c1", "lado": "E", "p": [0.0349, 1.4762, 0.0805] }
+  ],
+  "trapezio": [
+    { "t": "o", "osso": "osso-occipital", "lado": "D", "p": [-0.0169, 1.5052, 0.0282] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.001, 1.4524, 0.0488]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.001, 1.3263, 0.0019]
+    },
+    { "t": "i", "osso": "clavicula", "lado": "D", "p": [-0.1176, 1.3616, 0.0637] },
+    { "t": "i", "osso": "escapula", "lado": "D", "p": [-0.1265, 1.3404, 0.0256] },
+    { "t": "o", "osso": "osso-occipital", "lado": "E", "p": [0.0194, 1.5044, 0.03] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0011, 1.452, 0.0483]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [-0.0001, 1.3268, 0.0023]
+    },
+    { "t": "i", "osso": "clavicula", "lado": "E", "p": [0.1137, 1.362, 0.0662] },
+    { "t": "i", "osso": "escapula", "lado": "E", "p": [0.126, 1.3411, 0.0268] }
+  ],
+  "latissimo-do-dorso": [
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0006, 1.1825, 0.0026]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "D",
+      "p": [-0.0011, 1.0407, 0.0294]
+    },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0535, 0.9326, 0.0333] },
+    { "t": "o", "osso": "costelas", "lado": "D", "p": [-0.1116, 1.0845, 0.0539] },
+    { "t": "i", "osso": "umero", "lado": "D", "p": [-0.1731, 1.2679, 0.0759] },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [-0.0009, 1.182, 0.0024]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "E",
+      "p": [-0.0003, 1.0404, 0.0295]
+    },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0582, 0.9382, 0.0355] },
+    { "t": "o", "osso": "costelas", "lado": "E", "p": [0.1082, 1.0862, 0.0521] },
+    { "t": "i", "osso": "umero", "lado": "E", "p": [0.1726, 1.2668, 0.0765] }
+  ],
+  "levantador-da-escapula": [
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0405, 1.4757, 0.0845]
+    },
+    { "t": "i", "osso": "escapula", "lado": "D", "p": [-0.073, 1.3436, 0.0171] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0263, 1.4316, 0.0868]
+    },
+    { "t": "i", "osso": "escapula", "lado": "E", "p": [0.0718, 1.3437, 0.0174] }
+  ],
+  "romboide-maior": [
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0013, 1.3267, 0.002]
+    },
+    { "t": "i", "osso": "escapula", "lado": "D", "p": [-0.0679, 1.2551, -0.0059] },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [-0.0001, 1.3259, 0.0021]
+    },
+    { "t": "i", "osso": "escapula", "lado": "E", "p": [0.0665, 1.2571, -0.0057] }
+  ],
+  "romboide-menor": [
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0001, 1.3887, 0.0249]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.003, 1.3726, 0.0193]
+    },
+    { "t": "i", "osso": "escapula", "lado": "D", "p": [-0.0605, 1.3163, 0.0027] },
+    { "t": "o", "osso": "vertebras-cervicais", "lado": "E", "p": [0.0, 1.3905, 0.0266] },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [-0.0009, 1.3741, 0.0203]
+    },
+    { "t": "i", "osso": "escapula", "lado": "E", "p": [0.0594, 1.3174, 0.0028] }
+  ],
+  "serratil-posterior-superior": [
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0023, 1.3884, 0.0257]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0019, 1.3704, 0.0181]
+    },
+    { "t": "i", "osso": "costelas", "lado": "D", "p": [-0.0911, 1.3132, 0.036] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0011, 1.3874, 0.0252]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [-0.0005, 1.3728, 0.02]
+    },
+    { "t": "i", "osso": "costelas", "lado": "E", "p": [0.0913, 1.3114, 0.0372] }
+  ],
+  "serratil-posterior-inferior": [
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.001, 1.0716, 0.0254]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "D",
+      "p": [-0.0006, 0.9845, 0.035]
+    },
+    { "t": "i", "osso": "costelas", "lado": "D", "p": [-0.094, 1.1018, 0.0319] },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0007, 1.0705, 0.0258]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "E",
+      "p": [0.0007, 1.0349, 0.0319]
+    },
+    { "t": "i", "osso": "costelas", "lado": "E", "p": [0.0927, 1.1018, 0.0326] }
+  ],
+  "esplenio-da-cabeca": [
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0028, 1.3868, 0.0267]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0026, 1.3715, 0.0194]
+    },
+    { "t": "i", "osso": "osso-temporal", "lado": "D", "p": [-0.0544, 1.5046, 0.0668] },
+    { "t": "i", "osso": "osso-occipital", "lado": "D", "p": [-0.0484, 1.5041, 0.0548] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0018, 1.3864, 0.0254]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [-0.0003, 1.3723, 0.0201]
+    },
+    { "t": "i", "osso": "osso-temporal", "lado": "E", "p": [0.0537, 1.5048, 0.067] },
+    { "t": "i", "osso": "osso-occipital", "lado": "E", "p": [0.045, 1.5019, 0.0551] }
+  ],
+  "esplenio-do-pescoco": [
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0017, 1.243, 0.0027]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0382, 1.4773, 0.0841]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0029, 1.2735, 0.0036]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0366, 1.4756, 0.0836]
+    }
+  ],
+  "iliocostal": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0492, 0.9309, 0.0348] },
+    { "t": "o", "osso": "sacro", "lado": "D", "p": [-0.0182, 0.8663, 0.02] },
+    { "t": "i", "osso": "costelas", "lado": "D", "p": [-0.0782, 1.1571, 0.0126] },
+    {
+      "t": "i",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0284, 1.4035, 0.0807]
+    },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0478, 0.928, 0.0339] },
+    { "t": "o", "osso": "sacro", "lado": "E", "p": [0.0171, 0.8663, 0.0194] },
+    { "t": "i", "osso": "costelas", "lado": "E", "p": [0.076, 1.1571, 0.0126] },
+    {
+      "t": "i",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0255, 1.4197, 0.0841]
+    }
+  ],
+  "longuissimo": [
+    { "t": "o", "osso": "sacro", "lado": "D", "p": [-0.0054, 0.8874, 0.0228] },
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "D",
+      "p": [-0.015, 0.9658, 0.0475]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0343, 1.3754, 0.0464]
+    },
+    { "t": "i", "osso": "costelas", "lado": "D", "p": [-0.0582, 1.2665, 0.0078] },
+    { "t": "i", "osso": "osso-temporal", "lado": "D", "p": [-0.0557, 1.5027, 0.0736] },
+    { "t": "o", "osso": "sacro", "lado": "E", "p": [0.0053, 0.8867, 0.0221] },
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "E",
+      "p": [0.0165, 0.9667, 0.0502]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0315, 1.3752, 0.0476]
+    },
+    { "t": "i", "osso": "costelas", "lado": "E", "p": [0.055, 1.266, 0.008] },
+    { "t": "i", "osso": "osso-temporal", "lado": "E", "p": [0.0548, 1.5032, 0.0728] }
+  ],
+  "espinal-musculo": [
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "D",
+      "p": [-0.003, 1.0398, 0.0348]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0025, 1.2334, 0.0035]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0014, 1.2542, 0.0053]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0046, 1.3852, 0.0311]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "E",
+      "p": [0.0025, 1.0366, 0.0347]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.001, 1.2666, 0.0043]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0004, 1.2816, 0.0054]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0026, 1.3853, 0.0317]
+    }
+  ],
+  "semiespinal-da-cabeca": [
+    { "t": "o", "osso": "vertebras-cervicais", "lado": "D", "p": [-0.024, 1.43, 0.073] },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0318, 1.3919, 0.0612]
+    },
+    { "t": "i", "osso": "osso-occipital", "lado": "D", "p": [-0.0254, 1.5053, 0.0305] },
+    {
+      "t": "o",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0213, 1.4091, 0.0683]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0296, 1.3909, 0.0608]
+    },
+    { "t": "i", "osso": "osso-occipital", "lado": "E", "p": [0.0248, 1.5049, 0.0311] }
+  ],
+  "semiespinal-do-pescoco": [
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.027, 1.3532, 0.0341]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-cervicais",
+      "lado": "D",
+      "p": [-0.0128, 1.391, 0.0476]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0256, 1.3524, 0.0333]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-cervicais",
+      "lado": "E",
+      "p": [0.0125, 1.3958, 0.0523]
+    }
+  ],
+  "semiespinal-do-torax": [
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0031, 1.2441, 0.0081]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.025, 1.2742, 0.0124]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0032, 1.2467, 0.0078]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0256, 1.2752, 0.0108]
+    }
+  ],
+  "multifido": [
+    { "t": "o", "osso": "sacro", "lado": "D", "p": [-0.02, 0.8781, 0.0257] },
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "D",
+      "p": [-0.019, 0.9575, 0.0538]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-lombares",
+      "lado": "D",
+      "p": [-0.0177, 0.9756, 0.0539]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0121, 1.2872, 0.0149]
+    },
+    { "t": "o", "osso": "sacro", "lado": "E", "p": [0.0189, 0.874, 0.0233] },
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "E",
+      "p": [0.0135, 0.9563, 0.0497]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-lombares",
+      "lado": "E",
+      "p": [0.0168, 0.9701, 0.0545]
+    },
+    { "t": "i", "osso": "vertebras-toracicas", "lado": "E", "p": [0.0112, 1.2885, 0.014] }
+  ],
+  "rotadores": [
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "",
+      "p": [-0.0016, 1.3103, 0.0199]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-toracicas",
+      "lado": "",
+      "p": [-0.0017, 1.3252, 0.028]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0112, 1.0726, 0.0443]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0086, 1.0799, 0.0441]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.009, 1.0729, 0.0438]
+    },
+    {
+      "t": "i",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0079, 1.0779, 0.0443]
+    }
+  ],
+  "interespinais": [
+    { "t": "o", "osso": "vertebras-lombares", "lado": "", "p": [-0.0005, 0.985, 0.0386] }
+  ],
+  "intertransversarios": [
+    { "t": "o", "osso": "vertebras-lombares", "lado": "", "p": [-0.0118, 0.9757, 0.0731] }
+  ],
+  "levantadores-das-costelas": [
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0372, 1.3857, 0.0608]
+    },
+    { "t": "i", "osso": "costelas", "lado": "D", "p": [-0.0586, 1.2066, 0.0088] },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0295, 1.3481, 0.034]
+    },
+    { "t": "i", "osso": "costelas", "lado": "E", "p": [0.0544, 1.1753, 0.0114] }
+  ],
+  "peitoral-maior": [
+    { "t": "o", "osso": "clavicula", "lado": "D", "p": [-0.0673, 1.3479, 0.1268] },
+    { "t": "o", "osso": "corpo-do-esterno", "lado": "D", "p": [-0.0128, 1.2527, 0.1908] },
+    {
+      "t": "o",
+      "osso": "cartilagens-costais",
+      "lado": "D",
+      "p": [-0.048, 1.2083, 0.1917]
+    },
+    { "t": "i", "osso": "umero", "lado": "D", "p": [-0.1848, 1.2693, 0.0826] },
+    { "t": "o", "osso": "clavicula", "lado": "E", "p": [0.0591, 1.3447, 0.1277] },
+    { "t": "o", "osso": "corpo-do-esterno", "lado": "E", "p": [0.0118, 1.2504, 0.1913] },
+    {
+      "t": "o",
+      "osso": "cartilagens-costais",
+      "lado": "E",
+      "p": [0.046, 1.2161, 0.1888]
+    },
+    { "t": "i", "osso": "umero", "lado": "E", "p": [0.1802, 1.2738, 0.0826] }
+  ],
+  "peitoral-menor": [
+    { "t": "o", "osso": "costelas", "lado": "D", "p": [-0.1013, 1.2485, 0.152] },
+    { "t": "i", "osso": "escapula", "lado": "D", "p": [-0.1253, 1.3371, 0.0915] },
+    { "t": "o", "osso": "costelas", "lado": "E", "p": [0.1008, 1.2505, 0.1489] },
+    { "t": "i", "osso": "escapula", "lado": "E", "p": [0.1239, 1.3372, 0.0911] }
+  ],
+  "subclavio": [
+    { "t": "o", "osso": "costela-1", "lado": "D", "p": [-0.0592, 1.3378, 0.1256] },
+    { "t": "i", "osso": "clavicula", "lado": "D", "p": [-0.0782, 1.3476, 0.1096] },
+    { "t": "o", "osso": "costela-1", "lado": "E", "p": [0.0566, 1.3373, 0.1264] },
+    { "t": "i", "osso": "clavicula", "lado": "E", "p": [0.0778, 1.3479, 0.1095] }
+  ],
+  "serratil-anterior": [
+    { "t": "o", "osso": "costelas", "lado": "D", "p": [-0.121, 1.1927, 0.0648] },
+    { "t": "i", "osso": "escapula", "lado": "D", "p": [-0.0853, 1.2773, 0.012] },
+    { "t": "o", "osso": "costelas", "lado": "E", "p": [0.1185, 1.1936, 0.0616] },
+    { "t": "i", "osso": "escapula", "lado": "E", "p": [0.0853, 1.2771, 0.0128] }
+  ],
+  "intercostais-externos": [
+    { "t": "o", "osso": "costelas", "lado": "D", "p": [-0.1018, 1.2532, 0.0875] },
+    { "t": "o", "osso": "costelas", "lado": "E", "p": [0.1007, 1.2549, 0.0836] }
+  ],
+  "intercostais-internos": [
+    { "t": "o", "osso": "costelas", "lado": "D", "p": [-0.1131, 1.212, 0.0978] },
+    { "t": "o", "osso": "costelas", "lado": "E", "p": [0.1044, 1.2413, 0.1059] }
+  ],
+  "intercostais-intimos": [
+    { "t": "o", "osso": "costelas", "lado": "D", "p": [-0.1132, 1.2118, 0.0978] },
+    { "t": "o", "osso": "costelas", "lado": "E", "p": [0.1113, 1.2125, 0.0968] }
+  ],
+  "transverso-do-torax": [
+    { "t": "o", "osso": "corpo-do-esterno", "lado": "D", "p": [-0.0159, 1.2251, 0.1849] },
+    { "t": "o", "osso": "processo-xifoide", "lado": "D", "p": [-0.0064, 1.1831, 0.1942] },
+    {
+      "t": "i",
+      "osso": "cartilagens-costais",
+      "lado": "D",
+      "p": [-0.041, 1.2235, 0.1842]
+    },
+    { "t": "o", "osso": "corpo-do-esterno", "lado": "E", "p": [0.0157, 1.2252, 0.1852] },
+    { "t": "o", "osso": "processo-xifoide", "lado": "E", "p": [0.0053, 1.1828, 0.1942] },
+    {
+      "t": "i",
+      "osso": "cartilagens-costais",
+      "lado": "E",
+      "p": [0.0409, 1.2222, 0.1847]
+    }
+  ],
+  "diafragma": [
+    { "t": "o", "osso": "processo-xifoide", "lado": "", "p": [-0.0028, 1.181, 0.1944] },
+    { "t": "o", "osso": "costelas", "lado": "D", "p": [-0.0631, 1.0484, 0.0457] },
+    { "t": "o", "osso": "costelas", "lado": "E", "p": [0.0874, 1.0597, 0.0635] },
+    { "t": "o", "osso": "vertebras-lombares", "lado": "", "p": [-0.008, 1.065, 0.0888] }
+  ],
+  "reto-do-abdome": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0106, 0.8112, 0.1472] },
+    { "t": "i", "osso": "processo-xifoide", "lado": "D", "p": [-0.0081, 1.1805, 0.2001] },
+    {
+      "t": "i",
+      "osso": "cartilagens-costais",
+      "lado": "D",
+      "p": [-0.0494, 1.1604, 0.2008]
+    },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0101, 0.8125, 0.145] },
+    { "t": "i", "osso": "processo-xifoide", "lado": "E", "p": [0.0054, 1.1812, 0.2005] },
+    {
+      "t": "i",
+      "osso": "cartilagens-costais",
+      "lado": "E",
+      "p": [0.0487, 1.1612, 0.2009]
+    }
+  ],
+  "piramidal": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0135, 0.8117, 0.148] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0135, 0.8116, 0.1489] }
+  ],
+  "obliquo-externo": [
+    { "t": "o", "osso": "costelas", "lado": "D", "p": [-0.1316, 1.1538, 0.1267] },
+    { "t": "i", "osso": "osso-do-quadril", "lado": "D", "p": [-0.1146, 0.9372, 0.1109] },
+    { "t": "o", "osso": "costelas", "lado": "E", "p": [0.1287, 1.1509, 0.1321] },
+    { "t": "i", "osso": "osso-do-quadril", "lado": "E", "p": [0.114, 0.9375, 0.1128] }
+  ],
+  "obliquo-interno": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.1073, 0.9373, 0.1106] },
+    { "t": "i", "osso": "costelas", "lado": "D", "p": [-0.1097, 1.0256, 0.0832] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.1098, 0.9342, 0.1171] },
+    { "t": "i", "osso": "costelas", "lado": "E", "p": [0.1078, 1.0256, 0.0831] }
+  ],
+  "transverso-do-abdome": [
+    {
+      "t": "o",
+      "osso": "cartilagens-costais",
+      "lado": "D",
+      "p": [-0.0794, 1.0845, 0.1696]
+    },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0882, 0.9055, 0.1234] },
+    {
+      "t": "o",
+      "osso": "cartilagens-costais",
+      "lado": "E",
+      "p": [0.0805, 1.0823, 0.1665]
+    },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0811, 0.9019, 0.1209] }
+  ],
+  "quadrado-do-lombo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0453, 0.9257, 0.0357] },
+    { "t": "i", "osso": "costela-12", "lado": "D", "p": [-0.0495, 1.063, 0.0405] },
+    {
+      "t": "i",
+      "osso": "vertebras-lombares",
+      "lado": "D",
+      "p": [-0.0295, 1.0636, 0.0536]
+    },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0477, 0.9294, 0.0373] },
+    { "t": "i", "osso": "costela-12", "lado": "E", "p": [0.049, 1.0614, 0.0401] },
+    { "t": "i", "osso": "vertebras-lombares", "lado": "E", "p": [0.0305, 1.0619, 0.0543] }
+  ],
+  "psoas-maior": [
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "D",
+      "p": [-0.0228, 1.0631, 0.0837]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "D",
+      "p": [-0.0172, 1.0961, 0.0883]
+    },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.0903, 0.7535, 0.0738] },
+    {
+      "t": "o",
+      "osso": "vertebras-lombares",
+      "lado": "E",
+      "p": [0.0242, 0.9701, 0.0923]
+    },
+    {
+      "t": "o",
+      "osso": "vertebras-toracicas",
+      "lado": "E",
+      "p": [0.0158, 1.0933, 0.0891]
+    },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.0902, 0.7536, 0.0728] }
+  ],
+  "iliaco": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0882, 0.8821, 0.1097] },
+    { "t": "o", "osso": "sacro", "lado": "D", "p": [-0.0591, 0.9084, 0.0715] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.0902, 0.7667, 0.0923] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0893, 0.882, 0.1129] },
+    { "t": "o", "osso": "sacro", "lado": "E", "p": [0.0609, 0.9108, 0.0732] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.087, 0.7698, 0.0929] }
+  ],
+  "ligamento-inguinal": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0682, 0.8529, 0.1507] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0833, 0.8682, 0.1507] }
+  ],
+  "pubococcigeo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0198, 0.7947, 0.1135] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0164, 0.7932, 0.1134] }
+  ],
+  "puborretal": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0173, 0.7905, 0.112] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0163, 0.7915, 0.1128] }
+  ],
+  "iliococcigeo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0425, 0.8237, 0.0497] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0429, 0.8243, 0.0489] }
+  ],
+  "arco-tendineo-do-levantador-do-anus": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0304, 0.8033, 0.0989] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0103, 0.7958, 0.1185] }
+  ],
+  "coccigeo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0432, 0.8284, 0.0482] },
+    { "t": "i", "osso": "sacro", "lado": "D", "p": [-0.0125, 0.8219, 0.0262] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0432, 0.8277, 0.0482] },
+    { "t": "i", "osso": "sacro", "lado": "E", "p": [0.0119, 0.8234, 0.0259] }
+  ],
+  "deltoide": [
+    { "t": "o", "osso": "clavicula", "lado": "D", "p": [-0.1128, 1.3575, 0.0833] },
+    { "t": "o", "osso": "escapula", "lado": "D", "p": [-0.1364, 1.3403, 0.0415] },
+    { "t": "i", "osso": "umero", "lado": "D", "p": [-0.1851, 1.3044, 0.08] },
+    { "t": "o", "osso": "clavicula", "lado": "E", "p": [0.1115, 1.3579, 0.0838] },
+    { "t": "o", "osso": "escapula", "lado": "E", "p": [0.1369, 1.3415, 0.0447] },
+    { "t": "i", "osso": "umero", "lado": "E", "p": [0.1855, 1.2954, 0.0792] }
+  ],
+  "supraespinal": [
+    { "t": "o", "osso": "escapula", "lado": "D", "p": [-0.1257, 1.3394, 0.0396] },
+    { "t": "i", "osso": "umero", "lado": "D", "p": [-0.1758, 1.3411, 0.0774] },
+    { "t": "o", "osso": "escapula", "lado": "E", "p": [0.1246, 1.3392, 0.0394] },
+    { "t": "i", "osso": "umero", "lado": "E", "p": [0.1757, 1.3407, 0.0772] }
+  ],
+  "infraespinal": [
+    { "t": "o", "osso": "escapula", "lado": "D", "p": [-0.1086, 1.3035, 0.0194] },
+    { "t": "i", "osso": "umero", "lado": "D", "p": [-0.1789, 1.33, 0.0604] },
+    { "t": "o", "osso": "escapula", "lado": "E", "p": [0.1059, 1.3019, 0.0187] },
+    { "t": "i", "osso": "umero", "lado": "E", "p": [0.1756, 1.33, 0.0595] }
+  ],
+  "redondo-menor": [
+    { "t": "o", "osso": "escapula", "lado": "D", "p": [-0.1194, 1.2693, 0.0253] },
+    { "t": "i", "osso": "umero", "lado": "D", "p": [-0.1809, 1.3186, 0.064] },
+    { "t": "o", "osso": "escapula", "lado": "E", "p": [0.1204, 1.2726, 0.0277] },
+    { "t": "i", "osso": "umero", "lado": "E", "p": [0.1798, 1.318, 0.064] }
+  ],
+  "redondo-maior": [
+    { "t": "o", "osso": "escapula", "lado": "D", "p": [-0.1029, 1.2334, 0.0064] },
+    { "t": "i", "osso": "umero", "lado": "D", "p": [-0.1675, 1.2818, 0.0718] },
+    { "t": "o", "osso": "escapula", "lado": "E", "p": [0.1024, 1.2338, 0.007] },
+    { "t": "i", "osso": "umero", "lado": "E", "p": [0.1675, 1.2785, 0.0716] }
+  ],
+  "subescapular": [
+    { "t": "o", "osso": "escapula", "lado": "D", "p": [-0.1033, 1.2943, 0.0323] },
+    { "t": "i", "osso": "umero", "lado": "D", "p": [-0.1532, 1.3211, 0.0865] },
+    { "t": "o", "osso": "escapula", "lado": "E", "p": [0.1033, 1.2941, 0.0334] },
+    { "t": "i", "osso": "umero", "lado": "E", "p": [0.1521, 1.322, 0.0871] }
+  ],
+  "biceps-braquial": [
+    { "t": "o", "osso": "escapula", "lado": "D", "p": [-0.136, 1.3378, 0.0843] },
+    { "t": "i", "osso": "radio", "lado": "D", "p": [-0.2273, 1.0166, 0.0786] },
+    { "t": "o", "osso": "escapula", "lado": "E", "p": [0.1366, 1.3368, 0.0824] },
+    { "t": "i", "osso": "radio", "lado": "E", "p": [0.2265, 1.0155, 0.0795] }
+  ],
+  "coracobraquial": [
+    { "t": "o", "osso": "escapula", "lado": "D", "p": [-0.1345, 1.3319, 0.0936] },
+    { "t": "i", "osso": "umero", "lado": "D", "p": [-0.1863, 1.1991, 0.0677] },
+    { "t": "o", "osso": "escapula", "lado": "E", "p": [0.1339, 1.3324, 0.0935] },
+    { "t": "i", "osso": "umero", "lado": "E", "p": [0.1857, 1.1951, 0.0663] }
+  ],
+  "braquial": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.2055, 1.1188, 0.0708] },
+    { "t": "i", "osso": "ulna", "lado": "D", "p": [-0.2135, 1.0304, 0.0717] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.2051, 1.1216, 0.0715] },
+    { "t": "i", "osso": "ulna", "lado": "E", "p": [0.2121, 1.0301, 0.072] }
+  ],
+  "triceps-braquial": [
+    { "t": "o", "osso": "escapula", "lado": "D", "p": [-0.1376, 1.2951, 0.0509] },
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.2014, 1.1445, 0.0561] },
+    { "t": "i", "osso": "ulna", "lado": "D", "p": [-0.2092, 1.0526, 0.046] },
+    { "t": "o", "osso": "escapula", "lado": "E", "p": [0.1369, 1.2957, 0.0514] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.1993, 1.1514, 0.0566] },
+    { "t": "i", "osso": "ulna", "lado": "E", "p": [0.2082, 1.0524, 0.046] }
+  ],
+  "anconeo": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.2237, 1.0651, 0.0479] },
+    { "t": "i", "osso": "ulna", "lado": "D", "p": [-0.2164, 1.0231, 0.0483] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.2234, 1.0651, 0.0481] },
+    { "t": "i", "osso": "ulna", "lado": "E", "p": [0.2157, 1.0177, 0.0494] }
+  ],
+  "braquiorradial": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.2233, 1.1035, 0.0608] },
+    { "t": "i", "osso": "radio", "lado": "D", "p": [-0.2722, 0.8501, 0.1089] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.2211, 1.1058, 0.0609] },
+    { "t": "i", "osso": "radio", "lado": "E", "p": [0.2722, 0.844, 0.1102] }
+  ],
+  "pronador-redondo": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.1975, 1.057, 0.0749] },
+    { "t": "o", "osso": "ulna", "lado": "D", "p": [-0.2064, 1.0304, 0.0718] },
+    { "t": "i", "osso": "radio", "lado": "D", "p": [-0.2433, 0.9804, 0.0836] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.1965, 1.0576, 0.0751] },
+    { "t": "o", "osso": "ulna", "lado": "E", "p": [0.2063, 1.0303, 0.0716] },
+    { "t": "i", "osso": "radio", "lado": "E", "p": [0.2422, 0.9805, 0.0841] }
+  ],
+  "flexor-radial-do-carpo": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.19, 1.0583, 0.0726] },
+    { "t": "i", "osso": "metacarpal-2", "lado": "D", "p": [-0.2683, 0.7936, 0.1274] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.1908, 1.0559, 0.074] },
+    { "t": "i", "osso": "metacarpal-2", "lado": "E", "p": [0.2668, 0.7938, 0.1274] }
+  ],
+  "palmar-longo": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.1827, 1.0597, 0.0696] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.1821, 1.0599, 0.0697] }
+  ],
+  "flexor-ulnar-do-carpo": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.1852, 1.0536, 0.0608] },
+    { "t": "o", "osso": "ulna", "lado": "D", "p": [-0.2164, 0.9473, 0.0778] },
+    { "t": "i", "osso": "pisiforme", "lado": "D", "p": [-0.2365, 0.8079, 0.1287] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.1832, 1.0539, 0.0612] },
+    { "t": "o", "osso": "ulna", "lado": "E", "p": [0.217, 0.9314, 0.0833] },
+    { "t": "i", "osso": "pisiforme", "lado": "E", "p": [0.235, 0.8075, 0.1288] }
+  ],
+  "flexor-superficial-dos-dedos": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.1877, 1.0523, 0.0685] },
+    { "t": "o", "osso": "ulna", "lado": "D", "p": [-0.2027, 1.0322, 0.0713] },
+    { "t": "o", "osso": "radio", "lado": "D", "p": [-0.2407, 0.9675, 0.0862] },
+    {
+      "t": "i",
+      "osso": "falanges-medias-da-mao",
+      "lado": "D",
+      "p": [-0.2266, 0.7132, 0.1582]
+    },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.1864, 1.0519, 0.0683] },
+    { "t": "o", "osso": "ulna", "lado": "E", "p": [0.2016, 1.0322, 0.0714] },
+    { "t": "o", "osso": "radio", "lado": "E", "p": [0.2421, 0.9545, 0.0895] },
+    {
+      "t": "i",
+      "osso": "falanges-medias-da-mao",
+      "lado": "E",
+      "p": [0.2253, 0.7135, 0.158]
+    }
+  ],
+  "flexor-profundo-dos-dedos": [
+    { "t": "o", "osso": "ulna", "lado": "D", "p": [-0.2216, 0.9616, 0.0806] },
+    {
+      "t": "i",
+      "osso": "falanges-distais-da-mao",
+      "lado": "D",
+      "p": [-0.2235, 0.6986, 0.1691]
+    },
+    { "t": "o", "osso": "ulna", "lado": "E", "p": [0.2196, 0.966, 0.0793] },
+    {
+      "t": "i",
+      "osso": "falanges-distais-da-mao",
+      "lado": "E",
+      "p": [0.2223, 0.6985, 0.1692]
+    }
+  ],
+  "flexor-longo-do-polegar": [
+    { "t": "o", "osso": "radio", "lado": "D", "p": [-0.2527, 0.9026, 0.0958] },
+    {
+      "t": "i",
+      "osso": "falange-distal-da-mao-1",
+      "lado": "D",
+      "p": [-0.3129, 0.7487, 0.1591]
+    },
+    { "t": "o", "osso": "radio", "lado": "E", "p": [0.2519, 0.9071, 0.094] },
+    {
+      "t": "i",
+      "osso": "falange-distal-da-mao-1",
+      "lado": "E",
+      "p": [0.3118, 0.7486, 0.1596]
+    }
+  ],
+  "pronador-quadrado": [
+    { "t": "o", "osso": "ulna", "lado": "D", "p": [-0.2326, 0.8618, 0.1064] },
+    { "t": "i", "osso": "radio", "lado": "D", "p": [-0.2606, 0.8513, 0.1093] },
+    { "t": "o", "osso": "ulna", "lado": "E", "p": [0.2326, 0.858, 0.1074] },
+    { "t": "i", "osso": "radio", "lado": "E", "p": [0.2575, 0.8418, 0.1131] }
+  ],
+  "extensor-radial-longo-do-carpo": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.232, 1.0855, 0.0532] },
+    { "t": "i", "osso": "metacarpal-2", "lado": "D", "p": [-0.2749, 0.7938, 0.1151] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.2309, 1.0846, 0.0531] },
+    { "t": "i", "osso": "metacarpal-2", "lado": "E", "p": [0.2744, 0.7931, 0.1153] }
+  ],
+  "extensor-radial-curto-do-carpo": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.2345, 1.0737, 0.0517] },
+    { "t": "i", "osso": "metacarpal-3", "lado": "D", "p": [-0.264, 0.7916, 0.1098] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.2323, 1.0759, 0.0516] },
+    { "t": "i", "osso": "metacarpal-3", "lado": "E", "p": [0.2631, 0.7917, 0.1102] }
+  ],
+  "extensor-dos-dedos": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.2347, 1.0666, 0.0517] },
+    {
+      "t": "i",
+      "osso": "falanges-medias-da-mao",
+      "lado": "D",
+      "p": [-0.3031, 0.6954, 0.1496]
+    },
+    {
+      "t": "i",
+      "osso": "falanges-distais-da-mao",
+      "lado": "D",
+      "p": [-0.3067, 0.6842, 0.1675]
+    },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.2293, 1.0643, 0.0505] },
+    {
+      "t": "i",
+      "osso": "falanges-medias-da-mao",
+      "lado": "E",
+      "p": [0.3021, 0.6952, 0.1501]
+    },
+    {
+      "t": "i",
+      "osso": "falanges-distais-da-mao",
+      "lado": "E",
+      "p": [0.3054, 0.6838, 0.1673]
+    }
+  ],
+  "extensor-do-dedo-minimo": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.2296, 1.0543, 0.0533] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-5",
+      "lado": "D",
+      "p": [-0.2316, 0.7374, 0.1361]
+    },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.2286, 1.0549, 0.0534] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-5",
+      "lado": "E",
+      "p": [0.23, 0.7375, 0.1361]
+    }
+  ],
+  "extensor-ulnar-do-carpo": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.2258, 1.062, 0.0493] },
+    { "t": "o", "osso": "ulna", "lado": "D", "p": [-0.2298, 0.8778, 0.0897] },
+    { "t": "i", "osso": "metacarpal-5", "lado": "D", "p": [-0.2365, 0.7903, 0.1188] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.2244, 1.063, 0.0488] },
+    { "t": "o", "osso": "ulna", "lado": "E", "p": [0.2292, 0.8708, 0.0919] },
+    { "t": "i", "osso": "metacarpal-5", "lado": "E", "p": [0.2347, 0.7898, 0.119] }
+  ],
+  "supinador": [
+    { "t": "o", "osso": "umero", "lado": "D", "p": [-0.2375, 1.0577, 0.0568] },
+    { "t": "o", "osso": "ulna", "lado": "D", "p": [-0.2262, 1.0119, 0.0612] },
+    { "t": "i", "osso": "radio", "lado": "D", "p": [-0.2407, 1.0068, 0.0727] },
+    { "t": "o", "osso": "umero", "lado": "E", "p": [0.2364, 1.0574, 0.0574] },
+    { "t": "o", "osso": "ulna", "lado": "E", "p": [0.2253, 1.0103, 0.0619] },
+    { "t": "i", "osso": "radio", "lado": "E", "p": [0.2392, 1.0084, 0.0727] }
+  ],
+  "abdutor-longo-do-polegar": [
+    { "t": "o", "osso": "ulna", "lado": "D", "p": [-0.2323, 0.9505, 0.0787] },
+    { "t": "o", "osso": "radio", "lado": "D", "p": [-0.2621, 0.8748, 0.0964] },
+    { "t": "i", "osso": "metacarpal-1", "lado": "D", "p": [-0.2867, 0.803, 0.1245] },
+    { "t": "o", "osso": "ulna", "lado": "E", "p": [0.2309, 0.9602, 0.0759] },
+    { "t": "o", "osso": "radio", "lado": "E", "p": [0.2585, 0.8811, 0.0959] },
+    { "t": "i", "osso": "metacarpal-1", "lado": "E", "p": [0.2858, 0.8023, 0.1245] }
+  ],
+  "extensor-curto-do-polegar": [
+    { "t": "o", "osso": "radio", "lado": "D", "p": [-0.2578, 0.8531, 0.0977] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-1",
+      "lado": "D",
+      "p": [-0.3093, 0.7725, 0.141]
+    },
+    { "t": "o", "osso": "radio", "lado": "E", "p": [0.2503, 0.8595, 0.0993] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-1",
+      "lado": "E",
+      "p": [0.3082, 0.773, 0.1413]
+    }
+  ],
+  "extensor-longo-do-polegar": [
+    { "t": "o", "osso": "ulna", "lado": "D", "p": [-0.2313, 0.899, 0.0887] },
+    {
+      "t": "i",
+      "osso": "falange-distal-da-mao-1",
+      "lado": "D",
+      "p": [-0.3182, 0.747, 0.156]
+    },
+    { "t": "o", "osso": "ulna", "lado": "E", "p": [0.23, 0.8974, 0.0899] },
+    {
+      "t": "i",
+      "osso": "falange-distal-da-mao-1",
+      "lado": "E",
+      "p": [0.3171, 0.7471, 0.1563]
+    }
+  ],
+  "extensor-do-indicador": [
+    { "t": "o", "osso": "ulna", "lado": "D", "p": [-0.2367, 0.8551, 0.1] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-2",
+      "lado": "D",
+      "p": [-0.2935, 0.713, 0.1379]
+    },
+    { "t": "o", "osso": "ulna", "lado": "E", "p": [0.2361, 0.8568, 0.1004] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-2",
+      "lado": "E",
+      "p": [0.2927, 0.7123, 0.1383]
+    }
+  ],
+  "retinaculo-dos-flexores": [
+    { "t": "o", "osso": "escafoide", "lado": "D", "p": [-0.2697, 0.8149, 0.1229] },
+    { "t": "o", "osso": "trapezio-osso", "lado": "D", "p": [-0.2688, 0.8123, 0.1287] },
+    { "t": "i", "osso": "pisiforme", "lado": "D", "p": [-0.2384, 0.8053, 0.1314] },
+    { "t": "i", "osso": "hamato", "lado": "D", "p": [-0.2458, 0.8003, 0.1296] },
+    { "t": "o", "osso": "escafoide", "lado": "E", "p": [0.2688, 0.8147, 0.1229] },
+    { "t": "o", "osso": "trapezio-osso", "lado": "E", "p": [0.2678, 0.8128, 0.1282] },
+    { "t": "i", "osso": "pisiforme", "lado": "E", "p": [0.2369, 0.8057, 0.1314] },
+    { "t": "i", "osso": "hamato", "lado": "E", "p": [0.2444, 0.8001, 0.1296] }
+  ],
+  "abdutor-curto-do-polegar": [
+    { "t": "o", "osso": "escafoide", "lado": "D", "p": [-0.2682, 0.816, 0.1217] },
+    { "t": "o", "osso": "trapezio-osso", "lado": "D", "p": [-0.2692, 0.8137, 0.1281] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-1",
+      "lado": "D",
+      "p": [-0.3044, 0.7755, 0.1483]
+    },
+    { "t": "o", "osso": "escafoide", "lado": "E", "p": [0.2669, 0.8161, 0.1217] },
+    { "t": "o", "osso": "trapezio-osso", "lado": "E", "p": [0.268, 0.8138, 0.1278] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-1",
+      "lado": "E",
+      "p": [0.3036, 0.7758, 0.1485]
+    }
+  ],
+  "flexor-curto-do-polegar": [
+    { "t": "o", "osso": "trapezio-osso", "lado": "D", "p": [-0.2705, 0.8021, 0.1251] },
+    { "t": "o", "osso": "capitato", "lado": "D", "p": [-0.2587, 0.8, 0.1229] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-1",
+      "lado": "D",
+      "p": [-0.3035, 0.775, 0.1486]
+    },
+    { "t": "o", "osso": "trapezio-osso", "lado": "E", "p": [0.2688, 0.8023, 0.125] },
+    { "t": "o", "osso": "capitato", "lado": "E", "p": [0.2589, 0.8, 0.1236] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-1",
+      "lado": "E",
+      "p": [0.3019, 0.7747, 0.1484]
+    }
+  ],
+  "oponente-do-polegar": [
+    { "t": "o", "osso": "trapezio-osso", "lado": "D", "p": [-0.272, 0.8117, 0.1288] },
+    { "t": "i", "osso": "metacarpal-1", "lado": "D", "p": [-0.2939, 0.7951, 0.1368] },
+    { "t": "o", "osso": "trapezio-osso", "lado": "E", "p": [0.2709, 0.8109, 0.1292] },
+    { "t": "i", "osso": "metacarpal-1", "lado": "E", "p": [0.291, 0.7965, 0.1358] }
+  ],
+  "adutor-do-polegar": [
+    { "t": "o", "osso": "capitato", "lado": "D", "p": [-0.2609, 0.7966, 0.1225] },
+    { "t": "o", "osso": "metacarpal-3", "lado": "D", "p": [-0.2625, 0.7769, 0.1243] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-1",
+      "lado": "D",
+      "p": [-0.2997, 0.7704, 0.1427]
+    },
+    { "t": "o", "osso": "capitato", "lado": "E", "p": [0.2595, 0.797, 0.1225] },
+    { "t": "o", "osso": "metacarpal-3", "lado": "E", "p": [0.2613, 0.777, 0.124] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-1",
+      "lado": "E",
+      "p": [0.2986, 0.7701, 0.1422]
+    }
+  ],
+  "abdutor-do-dedo-minimo-da-mao": [
+    { "t": "o", "osso": "pisiforme", "lado": "D", "p": [-0.2354, 0.8017, 0.1308] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-5",
+      "lado": "D",
+      "p": [-0.2254, 0.7436, 0.1413]
+    },
+    { "t": "o", "osso": "pisiforme", "lado": "E", "p": [0.2338, 0.8018, 0.1307] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-5",
+      "lado": "E",
+      "p": [0.2244, 0.7438, 0.1416]
+    }
+  ],
+  "flexor-curto-do-dedo-minimo-da-mao": [
+    { "t": "o", "osso": "hamato", "lado": "D", "p": [-0.2444, 0.7997, 0.1281] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-5",
+      "lado": "D",
+      "p": [-0.2284, 0.745, 0.1427]
+    },
+    { "t": "o", "osso": "hamato", "lado": "E", "p": [0.243, 0.8001, 0.1282] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-da-mao-5",
+      "lado": "E",
+      "p": [0.227, 0.7455, 0.1425]
+    }
+  ],
+  "oponente-do-dedo-minimo": [
+    { "t": "o", "osso": "hamato", "lado": "D", "p": [-0.2451, 0.7984, 0.1284] },
+    { "t": "i", "osso": "metacarpal-5", "lado": "D", "p": [-0.2335, 0.7704, 0.1286] },
+    { "t": "o", "osso": "hamato", "lado": "E", "p": [0.244, 0.7988, 0.1287] },
+    { "t": "i", "osso": "metacarpal-5", "lado": "E", "p": [0.2335, 0.7741, 0.1283] }
+  ],
+  "interosseos-palmares": [
+    { "t": "o", "osso": "metacarpal-2", "lado": "D", "p": [-0.2795, 0.7528, 0.1297] },
+    { "t": "o", "osso": "metacarpal-4", "lado": "D", "p": [-0.2507, 0.7545, 0.1297] },
+    { "t": "o", "osso": "metacarpal-5", "lado": "D", "p": [-0.2369, 0.7613, 0.1318] },
+    {
+      "t": "i",
+      "osso": "falanges-proximais-da-mao",
+      "lado": "D",
+      "p": [-0.2539, 0.7369, 0.1373]
+    },
+    { "t": "o", "osso": "metacarpal-2", "lado": "E", "p": [0.278, 0.7501, 0.1306] },
+    { "t": "o", "osso": "metacarpal-4", "lado": "E", "p": [0.2496, 0.7539, 0.1297] },
+    { "t": "o", "osso": "metacarpal-5", "lado": "E", "p": [0.2357, 0.7586, 0.1329] },
+    {
+      "t": "i",
+      "osso": "falanges-proximais-da-mao",
+      "lado": "E",
+      "p": [0.2351, 0.7428, 0.14]
+    }
+  ],
+  "interosseos-dorsais-da-mao": [
+    { "t": "o", "osso": "metacarpal-2", "lado": "D", "p": [-0.2801, 0.7611, 0.1231] },
+    { "t": "o", "osso": "metacarpal-3", "lado": "D", "p": [-0.2628, 0.7538, 0.122] },
+    { "t": "o", "osso": "metacarpal-4", "lado": "D", "p": [-0.2477, 0.7561, 0.1228] },
+    {
+      "t": "i",
+      "osso": "falanges-proximais-da-mao",
+      "lado": "D",
+      "p": [-0.269, 0.7306, 0.1381]
+    },
+    { "t": "o", "osso": "metacarpal-2", "lado": "E", "p": [0.28, 0.7566, 0.1245] },
+    { "t": "o", "osso": "metacarpal-3", "lado": "E", "p": [0.263, 0.7501, 0.1244] },
+    { "t": "o", "osso": "metacarpal-4", "lado": "E", "p": [0.2459, 0.7518, 0.1256] },
+    {
+      "t": "i",
+      "osso": "falanges-proximais-da-mao",
+      "lado": "E",
+      "p": [0.2649, 0.7311, 0.1375]
+    }
+  ],
+  "gluteo-maximo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.045, 0.9008, 0.026] },
+    { "t": "o", "osso": "sacro", "lado": "D", "p": [-0.02, 0.8316, 0.0253] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.1109, 0.7075, 0.0786] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0498, 0.9096, 0.0269] },
+    { "t": "o", "osso": "sacro", "lado": "E", "p": [0.0207, 0.8359, 0.0259] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.1098, 0.7147, 0.077] }
+  ],
+  "gluteo-medio": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0932, 0.9239, 0.0706] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.1342, 0.8024, 0.0692] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.1015, 0.9252, 0.0814] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.1332, 0.8013, 0.0692] }
+  ],
+  "gluteo-minimo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0887, 0.8784, 0.0836] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.1339, 0.814, 0.0831] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0963, 0.8866, 0.089] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.1326, 0.8142, 0.0839] }
+  ],
+  "tensor-da-fascia-lata": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.1187, 0.8989, 0.1376] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.1141, 0.8854, 0.1386] }
+  ],
+  "piriforme": [
+    { "t": "o", "osso": "sacro", "lado": "D", "p": [-0.031, 0.8644, 0.037] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.1238, 0.8178, 0.0783] },
+    { "t": "o", "osso": "sacro", "lado": "E", "p": [0.0348, 0.8648, 0.0399] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.1207, 0.818, 0.0778] }
+  ],
+  "obturador-interno": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0433, 0.808, 0.0838] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.1074, 0.8068, 0.0795] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0439, 0.8081, 0.0861] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.1072, 0.8063, 0.0795] }
+  ],
+  "gemeo-superior": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0491, 0.8277, 0.0508] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.107, 0.8116, 0.0801] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0498, 0.8267, 0.0512] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.1063, 0.8124, 0.0808] }
+  ],
+  "gemeo-inferior": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0622, 0.7959, 0.043] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.1192, 0.8087, 0.0839] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0636, 0.7978, 0.0428] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.1164, 0.8083, 0.0838] }
+  ],
+  "quadrado-femoral": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0667, 0.777, 0.0637] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.1079, 0.7792, 0.0646] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0644, 0.7734, 0.0631] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.1072, 0.7782, 0.0639] }
+  ],
+  "obturador-externo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0335, 0.7912, 0.1031] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.0996, 0.7991, 0.0776] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0364, 0.7881, 0.0942] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.1012, 0.8001, 0.077] }
+  ],
+  "trato-iliotibial": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.1258, 0.9396, 0.1002] },
+    { "t": "i", "osso": "tibia", "lado": "D", "p": [-0.0992, 0.3803, 0.0901] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.1258, 0.9343, 0.1059] },
+    { "t": "i", "osso": "tibia", "lado": "E", "p": [0.0978, 0.379, 0.09] }
+  ],
+  "sartorio": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.1153, 0.8932, 0.147] },
+    { "t": "i", "osso": "tibia", "lado": "D", "p": [-0.0595, 0.3668, 0.0849] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.1155, 0.8928, 0.1459] },
+    { "t": "i", "osso": "tibia", "lado": "E", "p": [0.056, 0.3768, 0.0837] }
+  ],
+  "reto-femoral": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0973, 0.8523, 0.106] },
+    { "t": "i", "osso": "patela", "lado": "D", "p": [-0.0837, 0.4179, 0.102] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0987, 0.8527, 0.1068] },
+    { "t": "i", "osso": "patela", "lado": "E", "p": [0.0828, 0.418, 0.1019] }
+  ],
+  "vasto-lateral": [
+    { "t": "o", "osso": "femur", "lado": "D", "p": [-0.1072, 0.5415, 0.0924] },
+    { "t": "i", "osso": "patela", "lado": "D", "p": [-0.0939, 0.4126, 0.1023] },
+    { "t": "o", "osso": "femur", "lado": "E", "p": [0.1064, 0.5516, 0.0934] },
+    { "t": "i", "osso": "patela", "lado": "E", "p": [0.0924, 0.4123, 0.1019] }
+  ],
+  "vasto-medial": [
+    { "t": "o", "osso": "femur", "lado": "D", "p": [-0.0734, 0.4896, 0.0963] },
+    { "t": "i", "osso": "patela", "lado": "D", "p": [-0.0775, 0.4181, 0.0985] },
+    { "t": "o", "osso": "femur", "lado": "E", "p": [0.074, 0.5049, 0.0968] },
+    { "t": "i", "osso": "patela", "lado": "E", "p": [0.0766, 0.4182, 0.0987] }
+  ],
+  "vasto-intermedio": [
+    { "t": "o", "osso": "femur", "lado": "D", "p": [-0.0994, 0.528, 0.0984] },
+    { "t": "i", "osso": "patela", "lado": "D", "p": [-0.0839, 0.4153, 0.099] },
+    { "t": "o", "osso": "femur", "lado": "E", "p": [0.0981, 0.5527, 0.0994] },
+    { "t": "i", "osso": "patela", "lado": "E", "p": [0.0827, 0.4151, 0.0988] }
+  ],
+  "adutor-longo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0178, 0.7983, 0.1428] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.0832, 0.6067, 0.0965] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0176, 0.7977, 0.141] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.0825, 0.6108, 0.1003] }
+  ],
+  "adutor-curto": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0253, 0.7971, 0.1283] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.0907, 0.6917, 0.0952] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0243, 0.7982, 0.132] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.0901, 0.6945, 0.0955] }
+  ],
+  "adutor-magno": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0294, 0.7653, 0.0869] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.0795, 0.6042, 0.0782] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0285, 0.7664, 0.0888] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.0795, 0.6096, 0.0786] }
+  ],
+  "gracil": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0171, 0.7799, 0.1179] },
+    { "t": "i", "osso": "tibia", "lado": "D", "p": [-0.0492, 0.3759, 0.0751] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0152, 0.7805, 0.1185] },
+    { "t": "i", "osso": "tibia", "lado": "E", "p": [0.0411, 0.3871, 0.0713] }
+  ],
+  "pectineo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0258, 0.8082, 0.144] },
+    { "t": "i", "osso": "femur", "lado": "D", "p": [-0.0944, 0.7198, 0.0966] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0252, 0.8085, 0.144] },
+    { "t": "i", "osso": "femur", "lado": "E", "p": [0.0937, 0.7178, 0.0977] }
+  ],
+  "biceps-femoral": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0599, 0.7748, 0.0463] },
+    { "t": "o", "osso": "femur", "lado": "D", "p": [-0.0991, 0.5649, 0.0735] },
+    { "t": "i", "osso": "fibula", "lado": "D", "p": [-0.1185, 0.3829, 0.0525] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0563, 0.7747, 0.0458] },
+    { "t": "o", "osso": "femur", "lado": "E", "p": [0.1014, 0.4873, 0.0668] },
+    { "t": "i", "osso": "fibula", "lado": "E", "p": [0.1182, 0.3825, 0.0537] }
+  ],
+  "semitendineo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0483, 0.7672, 0.052] },
+    { "t": "i", "osso": "tibia", "lado": "D", "p": [-0.0442, 0.3816, 0.0543] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0475, 0.7669, 0.0539] },
+    { "t": "i", "osso": "tibia", "lado": "E", "p": [0.0454, 0.3782, 0.0574] }
+  ],
+  "semimembranaceo": [
+    { "t": "o", "osso": "osso-do-quadril", "lado": "D", "p": [-0.0448, 0.7606, 0.0642] },
+    { "t": "i", "osso": "tibia", "lado": "D", "p": [-0.0472, 0.3805, 0.0711] },
+    { "t": "o", "osso": "osso-do-quadril", "lado": "E", "p": [0.0389, 0.7613, 0.0669] },
+    { "t": "i", "osso": "tibia", "lado": "E", "p": [0.0435, 0.3843, 0.0685] }
+  ],
+  "tibial-anterior": [
+    { "t": "o", "osso": "tibia", "lado": "D", "p": [-0.0921, 0.2831, 0.085] },
+    {
+      "t": "i",
+      "osso": "cuneiforme-medial",
+      "lado": "D",
+      "p": [-0.0642, 0.0335, 0.1198]
+    },
+    { "t": "i", "osso": "metatarsal-1", "lado": "D", "p": [-0.0643, 0.0338, 0.1285] },
+    { "t": "o", "osso": "tibia", "lado": "E", "p": [0.0905, 0.2763, 0.082] },
+    { "t": "i", "osso": "cuneiforme-medial", "lado": "E", "p": [0.0628, 0.0348, 0.1186] },
+    { "t": "i", "osso": "metatarsal-1", "lado": "E", "p": [0.0632, 0.0345, 0.1264] }
+  ],
+  "extensor-longo-dos-dedos": [
+    { "t": "o", "osso": "tibia", "lado": "D", "p": [-0.1033, 0.3085, 0.0764] },
+    { "t": "o", "osso": "fibula", "lado": "D", "p": [-0.108, 0.2737, 0.0623] },
+    {
+      "t": "i",
+      "osso": "falanges-distais-do-pe",
+      "lado": "D",
+      "p": [-0.1294, 0.0007, 0.2011]
+    },
+    { "t": "o", "osso": "tibia", "lado": "E", "p": [0.0998, 0.2786, 0.0766] },
+    { "t": "o", "osso": "fibula", "lado": "E", "p": [0.1077, 0.3042, 0.0634] },
+    {
+      "t": "i",
+      "osso": "falanges-distais-do-pe",
+      "lado": "E",
+      "p": [0.1151, 0.0011, 0.2154]
+    }
+  ],
+  "extensor-longo-do-halux": [
+    { "t": "o", "osso": "fibula", "lado": "D", "p": [-0.1058, 0.1865, 0.0586] },
+    {
+      "t": "i",
+      "osso": "falange-distal-do-pe-1",
+      "lado": "D",
+      "p": [-0.081, 0.0072, 0.206]
+    },
+    { "t": "o", "osso": "fibula", "lado": "E", "p": [0.1061, 0.2404, 0.0602] },
+    {
+      "t": "i",
+      "osso": "falange-distal-do-pe-1",
+      "lado": "E",
+      "p": [0.0797, 0.0071, 0.206]
+    }
+  ],
+  "fibular-terceiro": [
+    { "t": "o", "osso": "fibula", "lado": "D", "p": [-0.1009, 0.125, 0.0558] },
+    { "t": "i", "osso": "metatarsal-5", "lado": "D", "p": [-0.1138, 0.0242, 0.1052] },
+    { "t": "o", "osso": "fibula", "lado": "E", "p": [0.0999, 0.1252, 0.056] },
+    { "t": "i", "osso": "metatarsal-5", "lado": "E", "p": [0.1131, 0.0232, 0.1058] }
+  ],
+  "fibular-longo": [
+    { "t": "o", "osso": "fibula", "lado": "D", "p": [-0.1105, 0.2527, 0.0496] },
+    { "t": "i", "osso": "metatarsal-1", "lado": "D", "p": [-0.0795, 0.0264, 0.1194] },
+    { "t": "i", "osso": "cuneiforme-medial", "lado": "D", "p": [-0.0787, 0.027, 0.1134] },
+    { "t": "o", "osso": "fibula", "lado": "E", "p": [0.1125, 0.277, 0.0511] },
+    { "t": "i", "osso": "metatarsal-1", "lado": "E", "p": [0.0781, 0.0265, 0.1194] },
+    { "t": "i", "osso": "cuneiforme-medial", "lado": "E", "p": [0.0775, 0.027, 0.113] }
+  ],
+  "fibular-curto": [
+    { "t": "o", "osso": "fibula", "lado": "D", "p": [-0.1035, 0.1375, 0.0464] },
+    { "t": "i", "osso": "metatarsal-5", "lado": "D", "p": [-0.1117, 0.0147, 0.0856] },
+    { "t": "o", "osso": "fibula", "lado": "E", "p": [0.1022, 0.1373, 0.0469] },
+    { "t": "i", "osso": "metatarsal-5", "lado": "E", "p": [0.11, 0.0148, 0.0865] }
+  ],
+  "gastrocnemio": [
+    { "t": "o", "osso": "femur", "lado": "D", "p": [-0.0709, 0.445, 0.0577] },
+    { "t": "o", "osso": "femur", "lado": "E", "p": [0.0707, 0.444, 0.0572] }
+  ],
+  "soleo": [
+    { "t": "o", "osso": "tibia", "lado": "D", "p": [-0.0812, 0.3466, 0.0622] },
+    { "t": "o", "osso": "fibula", "lado": "D", "p": [-0.1088, 0.371, 0.0482] },
+    { "t": "o", "osso": "tibia", "lado": "E", "p": [0.078, 0.3471, 0.0625] },
+    { "t": "o", "osso": "fibula", "lado": "E", "p": [0.1075, 0.3667, 0.0478] }
+  ],
+  "plantar-musculo": [
+    { "t": "o", "osso": "femur", "lado": "D", "p": [-0.0915, 0.4397, 0.0507] },
+    { "t": "o", "osso": "femur", "lado": "E", "p": [0.0912, 0.4415, 0.0523] }
+  ],
+  "tendao-do-calcaneo": [
+    { "t": "i", "osso": "calcaneo", "lado": "D", "p": [-0.0707, 0.0275, 0.0148] },
+    { "t": "i", "osso": "calcaneo", "lado": "E", "p": [0.0685, 0.0241, 0.0144] }
+  ],
+  "popliteo": [
+    { "t": "o", "osso": "femur", "lado": "D", "p": [-0.1095, 0.4242, 0.0496] },
+    { "t": "i", "osso": "tibia", "lado": "D", "p": [-0.0758, 0.3738, 0.0514] },
+    { "t": "o", "osso": "femur", "lado": "E", "p": [0.1086, 0.4277, 0.0505] },
+    { "t": "i", "osso": "tibia", "lado": "E", "p": [0.0773, 0.3762, 0.049] }
+  ],
+  "flexor-longo-dos-dedos": [
+    { "t": "o", "osso": "tibia", "lado": "D", "p": [-0.0725, 0.2383, 0.0591] },
+    {
+      "t": "i",
+      "osso": "falanges-distais-do-pe",
+      "lado": "D",
+      "p": [-0.1013, -0.0016, 0.2198]
+    },
+    { "t": "o", "osso": "tibia", "lado": "E", "p": [0.0657, 0.1523, 0.054] },
+    {
+      "t": "i",
+      "osso": "falanges-distais-do-pe",
+      "lado": "E",
+      "p": [0.0999, -0.0016, 0.22]
+    }
+  ],
+  "flexor-longo-do-halux": [
+    { "t": "o", "osso": "fibula", "lado": "D", "p": [-0.1072, 0.234, 0.0494] },
+    {
+      "t": "i",
+      "osso": "falange-distal-do-pe-1",
+      "lado": "D",
+      "p": [-0.0774, -0.0019, 0.2076]
+    },
+    { "t": "o", "osso": "fibula", "lado": "E", "p": [0.1064, 0.2323, 0.0488] },
+    {
+      "t": "i",
+      "osso": "falange-distal-do-pe-1",
+      "lado": "E",
+      "p": [0.076, -0.0021, 0.2079]
+    }
+  ],
+  "tibial-posterior": [
+    { "t": "o", "osso": "tibia", "lado": "D", "p": [-0.08, 0.2287, 0.0603] },
+    { "t": "o", "osso": "fibula", "lado": "D", "p": [-0.1063, 0.2693, 0.0577] },
+    { "t": "i", "osso": "navicular", "lado": "D", "p": [-0.0591, 0.0399, 0.0918] },
+    {
+      "t": "i",
+      "osso": "cuneiforme-medial",
+      "lado": "D",
+      "p": [-0.0681, 0.0285, 0.1046]
+    },
+    { "t": "o", "osso": "tibia", "lado": "E", "p": [0.0741, 0.1879, 0.0574] },
+    { "t": "o", "osso": "fibula", "lado": "E", "p": [0.1046, 0.2757, 0.0568] },
+    { "t": "i", "osso": "navicular", "lado": "E", "p": [0.0588, 0.0393, 0.0915] },
+    { "t": "i", "osso": "cuneiforme-medial", "lado": "E", "p": [0.0669, 0.0291, 0.1042] }
+  ],
+  "extensor-curto-dos-dedos": [
+    { "t": "o", "osso": "calcaneo", "lado": "D", "p": [-0.0992, 0.0401, 0.0724] },
+    { "t": "o", "osso": "calcaneo", "lado": "E", "p": [0.0983, 0.0386, 0.0709] }
+  ],
+  "extensor-curto-do-halux": [
+    { "t": "o", "osso": "calcaneo", "lado": "D", "p": [-0.0924, 0.0423, 0.0774] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-1",
+      "lado": "D",
+      "p": [-0.072, 0.0138, 0.1824]
+    },
+    { "t": "o", "osso": "calcaneo", "lado": "E", "p": [0.0912, 0.0418, 0.0771] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-1",
+      "lado": "E",
+      "p": [0.0708, 0.0138, 0.1828]
+    }
+  ],
+  "abdutor-do-halux": [
+    { "t": "o", "osso": "calcaneo", "lado": "D", "p": [-0.0663, 0.0076, 0.0425] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-1",
+      "lado": "D",
+      "p": [-0.064, 0.0036, 0.1779]
+    },
+    { "t": "o", "osso": "calcaneo", "lado": "E", "p": [0.0655, 0.0087, 0.0432] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-1",
+      "lado": "E",
+      "p": [0.0623, 0.0039, 0.1784]
+    }
+  ],
+  "flexor-curto-dos-dedos": [
+    { "t": "o", "osso": "calcaneo", "lado": "D", "p": [-0.0748, 0.0008, 0.0372] },
+    {
+      "t": "i",
+      "osso": "falanges-medias-do-pe",
+      "lado": "D",
+      "p": [-0.0987, 0.0009, 0.2072]
+    },
+    { "t": "o", "osso": "calcaneo", "lado": "E", "p": [0.0748, 0.0004, 0.0362] },
+    {
+      "t": "i",
+      "osso": "falanges-medias-do-pe",
+      "lado": "E",
+      "p": [0.0975, 0.0009, 0.208]
+    }
+  ],
+  "abdutor-do-dedo-minimo-do-pe": [
+    { "t": "o", "osso": "calcaneo", "lado": "D", "p": [-0.0788, 0.0041, 0.0397] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-5",
+      "lado": "D",
+      "p": [-0.1337, -0.001, 0.1532]
+    },
+    { "t": "o", "osso": "calcaneo", "lado": "E", "p": [0.0777, 0.0053, 0.0415] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-5",
+      "lado": "E",
+      "p": [0.1325, -0.0013, 0.1536]
+    }
+  ],
+  "quadrado-plantar": [
+    { "t": "o", "osso": "calcaneo", "lado": "D", "p": [-0.0791, 0.0106, 0.0542] },
+    { "t": "o", "osso": "calcaneo", "lado": "E", "p": [0.0759, 0.0106, 0.0527] }
+  ],
+  "flexor-curto-do-halux": [
+    { "t": "o", "osso": "cuboide", "lado": "D", "p": [-0.0883, 0.0278, 0.0995] },
+    {
+      "t": "o",
+      "osso": "cuneiforme-lateral",
+      "lado": "D",
+      "p": [-0.0882, 0.0283, 0.1096]
+    },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-1",
+      "lado": "D",
+      "p": [-0.0738, -0.0004, 0.1811]
+    },
+    { "t": "o", "osso": "cuboide", "lado": "E", "p": [0.0869, 0.0275, 0.0994] },
+    { "t": "o", "osso": "cuneiforme-lateral", "lado": "E", "p": [0.0866, 0.0283, 0.109] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-1",
+      "lado": "E",
+      "p": [0.0712, -0.0003, 0.1793]
+    }
+  ],
+  "adutor-do-halux": [
+    { "t": "o", "osso": "metatarsal-2", "lado": "D", "p": [-0.0904, 0.0192, 0.138] },
+    { "t": "o", "osso": "metatarsal-3", "lado": "D", "p": [-0.0987, 0.0163, 0.1372] },
+    { "t": "o", "osso": "metatarsal-4", "lado": "D", "p": [-0.1063, 0.0131, 0.1309] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-1",
+      "lado": "D",
+      "p": [-0.0782, 0.0006, 0.1753]
+    },
+    { "t": "o", "osso": "metatarsal-2", "lado": "E", "p": [0.0902, 0.0169, 0.1422] },
+    { "t": "o", "osso": "metatarsal-3", "lado": "E", "p": [0.0973, 0.0162, 0.1367] },
+    { "t": "o", "osso": "metatarsal-4", "lado": "E", "p": [0.1049, 0.0137, 0.1312] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-1",
+      "lado": "E",
+      "p": [0.0764, 0.0002, 0.1754]
+    }
+  ],
+  "flexor-curto-do-dedo-minimo-do-pe": [
+    { "t": "o", "osso": "metatarsal-5", "lado": "D", "p": [-0.119, 0.0061, 0.1219] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-5",
+      "lado": "D",
+      "p": [-0.1329, -0.002, 0.1566]
+    },
+    { "t": "o", "osso": "metatarsal-5", "lado": "E", "p": [0.1176, 0.0058, 0.122] },
+    {
+      "t": "i",
+      "osso": "falange-proximal-do-pe-5",
+      "lado": "E",
+      "p": [0.131, -0.0017, 0.1562]
+    }
+  ],
+  "interosseos-plantares": [
+    { "t": "o", "osso": "metatarsal-3", "lado": "D", "p": [-0.1042, 0.0157, 0.1482] },
+    { "t": "o", "osso": "metatarsal-4", "lado": "D", "p": [-0.1125, 0.0123, 0.1366] },
+    { "t": "o", "osso": "metatarsal-5", "lado": "D", "p": [-0.1125, 0.012, 0.1207] },
+    {
+      "t": "i",
+      "osso": "falanges-proximais-do-pe",
+      "lado": "D",
+      "p": [-0.1092, 0.0044, 0.175]
+    },
+    { "t": "o", "osso": "metatarsal-3", "lado": "E", "p": [0.1026, 0.016, 0.148] },
+    { "t": "o", "osso": "metatarsal-4", "lado": "E", "p": [0.1115, 0.0125, 0.1375] },
+    { "t": "o", "osso": "metatarsal-5", "lado": "E", "p": [0.1118, 0.0123, 0.1217] },
+    {
+      "t": "i",
+      "osso": "falanges-proximais-do-pe",
+      "lado": "E",
+      "p": [0.1278, 0.0026, 0.159]
+    }
+  ],
+  "interosseos-dorsais-do-pe": [
+    { "t": "o", "osso": "metatarsal-2", "lado": "D", "p": [-0.0941, 0.024, 0.1542] },
+    { "t": "o", "osso": "metatarsal-3", "lado": "D", "p": [-0.1049, 0.0215, 0.1461] },
+    { "t": "o", "osso": "metatarsal-4", "lado": "D", "p": [-0.1162, 0.0152, 0.1409] },
+    {
+      "t": "i",
+      "osso": "falanges-proximais-do-pe",
+      "lado": "D",
+      "p": [-0.0943, 0.0094, 0.1805]
+    },
+    { "t": "o", "osso": "metatarsal-2", "lado": "E", "p": [0.092, 0.0248, 0.1526] },
+    { "t": "o", "osso": "metatarsal-3", "lado": "E", "p": [0.1037, 0.0222, 0.1433] },
+    { "t": "o", "osso": "metatarsal-4", "lado": "E", "p": [0.1137, 0.0167, 0.1409] },
+    {
+      "t": "i",
+      "osso": "falanges-proximais-do-pe",
+      "lado": "E",
+      "p": [0.0903, 0.0087, 0.1803]
+    }
+  ]
+}
