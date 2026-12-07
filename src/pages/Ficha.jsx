@@ -8,6 +8,7 @@ import Carregando from "../components/Carregando";
 import Amostra from "../components/Amostra";
 import ListaDeAcidentes from "../components/ListaDeAcidentes";
 import DicaPassar from "../components/DicaPassar";
+import Ossiculos, { temIlustracaoOssiculo } from "../components/Ossiculos";
 import Fixacoes from "../components/Fixacoes";
 import QUESTOES_POR_FICHA from "../data/questoes-por-ficha.json";
 import { ESTRUTURAS, ESTRUTURA_POR_ID, nosDaFicha } from "../data/estruturas";
@@ -186,6 +187,7 @@ export default function Ficha() {
             <DicaPassar dica={dica} />
             <Carregando />
           </figure>
+          {temIlustracaoOssiculo(e.id) && <Ossiculos id={e.id} />}
 
           <div className="linha" style={{ marginTop: 10 }}>
             {e.lados.length > 1 &&

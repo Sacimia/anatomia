@@ -32,7 +32,11 @@ export function limpar(t) {
 
 function rgb(hex) {
   const h = (hex || "#8a3324").replace("#", "");
-  return [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16));
+  let c = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16));
+  // cores claras (ex.: o bege do esquelético) ficam ilegíveis no papel: escurece
+  const luz = (0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]) / 255;
+  if (luz > 0.55) c = c.map((v) => Math.round(v * (0.42 / luz)));
+  return c;
 }
 
 /**
@@ -140,6 +144,52 @@ export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
     const c = rgb(sis?.cor);
     for (const it of grupo.itens) {
       const e = it.ficha;
+      if (it.tipo === "acidente") {
+        // acidente (forame, processo, parte): bloco compacto logo após a estrutura
+        caber(it.imagem ? 122 : 34);
+        if (y > M + 10) {
+          y += 3;
+          doc.setDrawColor(...c);
+          doc.setLineWidth(0.3);
+          doc.line(M, y, L - M, y);
+          y += 7;
+        }
+        it.pagina = doc.getNumberOfPages();
+        doc.setFont("helvetica", "bold");
+        doc.setFontSize(8);
+        cor(c);
+        doc.text(limpar(`Acidente · ${e.nome}`).toUpperCase(), M, y);
+        y += 6.5;
+        doc.setFont("times", "bold");
+        doc.setFontSize(16);
+        cor(tinta);
+        doc.text(doc.splitTextToSize(limpar(it.nome), LARG), M, y);
+        y += 6;
+        if (it.imagem) {
+          const w = 112;
+          const h = w * 0.75;
+          doc.addImage(it.imagem, "JPEG", (L - w) / 2, y, w, h, undefined, "FAST");
+          doc.setDrawColor(220, 210, 196);
+          doc.rect((L - w) / 2, y, w, h);
+          y += h + 4;
+          doc.setFont("helvetica", "italic");
+          doc.setFontSize(8);
+          cor(tinta3);
+          doc.text(
+            limpar(
+              it.ponto
+                ? `Fig. — ${it.nome}, marcado em ${e.nome} (${it.vista || "vista anterior"}).`
+                : `Fig. — Ossos onde fica: ${it.nome.toLowerCase()} (${it.vista || "vista anterior"}).`,
+            ),
+            L / 2,
+            y,
+            { align: "center" },
+          );
+          y += 6;
+        }
+        paragrafo(it.desc || `Faz parte de: ${e.nome}. Veja a ficha completa dessa estrutura.`);
+        continue;
+      }
       novaPagina();
       it.pagina = doc.getNumberOfPages();
       // faixa com a cor do sistema
@@ -163,7 +213,26 @@ export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
         doc.text(limpar(e.latim), M, y - 1);
         y += 6;
       }
-      if (it.imagem) {
+      if (it.imagem2) {
+        // esquema desenhado + localização no modelo 3D, lado a lado
+        const w = 84;
+        const h1 = w * 0.625;
+        const h2 = w * 0.75;
+        doc.setDrawColor(220, 210, 196);
+        doc.addImage(it.imagem2, "JPEG", M, y, w, h1, undefined, "FAST");
+        doc.rect(M, y, w, h1);
+        if (it.imagem) {
+          doc.addImage(it.imagem, "JPEG", L - M - w, y, w, h2, undefined, "FAST");
+          doc.rect(L - M - w, y, w, h2);
+        }
+        y += Math.max(h1, it.imagem ? h2 : 0) + 4;
+        doc.setFont("helvetica", "italic");
+        doc.setFontSize(8);
+        cor(tinta3);
+        doc.text(limpar("Esquema dos ossículos (não existem no modelo 3D)."), M + w / 2, y, { align: "center" });
+        if (it.imagem) doc.text(limpar("Localização: osso temporal no modelo 3D."), L - M - w / 2, y, { align: "center" });
+        y += 6;
+      } else if (it.imagem) {
         const w = 132;
         const h = w * 0.75;
         doc.setDrawColor(220, 210, 196);
@@ -287,7 +356,11 @@ export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
     const sis = SISTEMA_POR_ID[g.sistema];
     ys += 1.5;
     linhaSumario(sis?.nome || g.sistema, g.itens[0].pagina, { negrito: true, corT: rgb(sis?.cor) });
-    for (const it of g.itens) linhaSumario(it.ficha.nome, it.pagina, { recuo: 4 });
+    for (const it of g.itens)
+      linhaSumario(it.tipo === "acidente" ? "- " + it.nome : it.ficha.nome, it.pagina, {
+        recuo: it.tipo === "acidente" ? 9 : 4,
+        corT: it.tipo === "acidente" ? tinta2 : tinta,
+      });
   }
 
   // numeração e rodapé

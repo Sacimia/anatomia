@@ -8,14 +8,16 @@ import { useProgress } from "@react-three/drei";
 import Cena from "../three/Cena";
 import SistemaModelo from "../three/SistemaModelo";
 import { captura } from "../three/captura";
-import { ESTRUTURA_POR_ID, nosDaFicha } from "../data/estruturas";
-import { SISTEMAS, SISTEMA_POR_ID } from "../data/sistemas";
+import * as THREE from "three";
+import { nosDaFicha } from "../data/estruturas";
+import { SISTEMA_POR_ID } from "../data/sistemas";
 import { lerPdf } from "../lib/prova/extrair";
-import { reconhecer } from "../lib/prova/catalogo";
-import { ITENS_POR_FICHA } from "../lib/roteiroFichas";
 import { vistaDaFicha, ladoInicial } from "../lib/vistaDaFicha";
+import { entradasDoRoteiro, entradasDoTexto } from "../lib/livrinho/entradas";
+import { modoRoteiroLigado } from "../lib/modoRoteiro";
+import { CENTRO_DO_CORPO } from "../lib/modelos";
+import { temIlustracaoOssiculo, imagemOssiculos } from "../components/Ossiculos";
 
-const ORDEM_SISTEMA = Object.fromEntries(SISTEMAS.map((s, i) => [s.id, i]));
 const NOME_DA_VISTA = {
   anterior: "vista anterior",
   posterior: "vista posterior",
@@ -28,22 +30,17 @@ const NOME_DA_VISTA = {
 const LARGURA = 640;
 const ALTURA = 480;
 
-const ordenar = (ids) =>
-  ids
-    .map((id) => ESTRUTURA_POR_ID[id])
-    .filter(Boolean)
-    .sort(
-      (a, b) =>
-        (ORDEM_SISTEMA[a.sistema] ?? 99) - (ORDEM_SISTEMA[b.sistema] ?? 99) ||
-        a.nome.localeCompare(b.nome, "pt-BR"),
-    );
+const temFigura = (ent) =>
+  ent.tipo === "acidente" ? Boolean(ent.foco) : ent.e.nos?.length > 0 || ent.e.tipo === "articulacao";
 
 const proximoQuadro = () => new Promise((ok) => requestAnimationFrame(() => ok()));
 const esperar = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
 /** A mesma composição de modelos da ficha (estrutura em destaque e contexto). */
-function FiguraDaFicha({ e, lado }) {
-  const selecionada = useMemo(() => ({ id: e.id, lado }), [e.id, lado]);
+function FiguraDaFicha({ e, destaque }) {
+  const chave = JSON.stringify(destaque);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const selecionada = useMemo(() => destaque, [chave]);
   return (
     <>
       <SistemaModelo sistema={e.sistema} selecionada={selecionada} raioX sexo={e.sexo || null} />
@@ -66,7 +63,7 @@ function FiguraDaFicha({ e, lado }) {
 }
 
 /** Lê o canvas da cena sobre o fundo creme (JPEG não tem transparência). */
-function fotografar(canvas) {
+function fotografar(canvas, marca) {
   const c = document.createElement("canvas");
   c.width = canvas.width;
   c.height = canvas.height;
@@ -77,6 +74,32 @@ function fotografar(canvas) {
   g.fillStyle = grad;
   g.fillRect(0, 0, c.width, c.height);
   g.drawImage(canvas, 0, 0);
+  if (marca) {
+    // ponto do acidente, como o marcador da ficha, com o nome ao lado
+    const r = Math.round(c.width / 60);
+    g.lineWidth = r / 2.5;
+    g.strokeStyle = "#fff";
+    g.fillStyle = "#e0532f";
+    g.beginPath();
+    g.arc(marca.x, marca.y, r, 0, Math.PI * 2);
+    g.fill();
+    g.stroke();
+    g.font = `600 ${Math.round(r * 2.1)}px Arial, sans-serif`;
+    const w = g.measureText(marca.nome).width;
+    const esquerda = marca.x + r * 2 + w + 16 > c.width;
+    const x = esquerda ? marca.x - r * 2 - w - 12 : marca.x + r * 2;
+    const y = marca.y - r * 1.6;
+    g.fillStyle = "rgba(255,255,255,0.92)";
+    g.strokeStyle = "#e0532f";
+    g.lineWidth = 2;
+    g.beginPath();
+    g.roundRect?.(x - 6, y - r * 0.4, w + 12, r * 3.2, 6);
+    g.fill();
+    g.stroke();
+    g.fillStyle = "#3a2a22";
+    g.textBaseline = "middle";
+    g.fillText(marca.nome, x, y + r * 1.2);
+  }
   return c.toDataURL("image/jpeg", 0.86);
 }
 
@@ -84,7 +107,7 @@ export default function Livrinho() {
   const [etapa, setEtapa] = useState("enviar"); // enviar | escolher | gerando | pronto
   const [lendo, setLendo] = useState(null);
   const [erro, setErro] = useState("");
-  const [achadas, setAchadas] = useState([]); // fichas encontradas, em ordem
+  const [achadas, setAchadas] = useState([]); // entradas encontradas, na ordem do material
   const [marcadas, setMarcadas] = useState(new Set());
   const [titulo, setTitulo] = useState("");
   const [origem, setOrigem] = useState("");
@@ -97,10 +120,9 @@ export default function Livrinho() {
   const cancelar = useRef(false);
   const entrada = useRef(null);
 
-  function escolher(ids, tit, orig) {
-    const lista = ordenar(ids);
+  function escolher(lista, tit, orig) {
     setAchadas(lista);
-    setMarcadas(new Set(lista.map((e) => e.id)));
+    setMarcadas(new Set(lista.map((x) => x.chave)));
     setTitulo(tit);
     setOrigem(orig);
     setEtapa("escolher");
@@ -109,7 +131,7 @@ export default function Livrinho() {
   async function lerArquivos(arquivos) {
     if (!arquivos?.length) return;
     setErro("");
-    const acumulado = new Map();
+    let texto = "";
     let semTexto = 0;
     let paginas = 0;
     try {
@@ -120,7 +142,7 @@ export default function Livrinho() {
         );
         paginas += pgs.length;
         semTexto += pgs.filter((p) => p.texto.length < 80).length;
-        reconhecer(pgs.map((p) => p.texto).join("\n"), acumulado);
+        texto += pgs.map((p) => p.texto).join("\n") + "\n";
       }
     } catch {
       setLendo(null);
@@ -128,8 +150,8 @@ export default function Livrinho() {
       return;
     }
     setLendo(null);
-    const ids = [...acumulado.keys()].filter((id) => ESTRUTURA_POR_ID[id]);
-    if (!ids.length) {
+    const entradas = entradasDoTexto(texto);
+    if (!entradas.length) {
       setErro(
         semTexto === paginas
           ? "O PDF parece ser só imagem (slides ou digitalização): não há texto para ler. Tente o PDF original ou use o roteiro prático."
@@ -148,27 +170,36 @@ export default function Livrinho() {
           .trim(),
       )
       .join(", ");
-    escolher(ids, nomes, [...arquivos].map((a) => a.name).join(", "));
+    escolher(entradas, nomes, [...arquivos].map((a) => a.name).join(", "));
   }
 
-  /** Põe a estrutura na cena e espera ela estar enquadrada. */
-  function mostrar(e) {
+  /** Põe a estrutura (ou o acidente) na cena e espera estar enquadrada. */
+  function mostrar(ent) {
     return new Promise((ok) => {
       let feito = false;
-      const vista = vistaDaFicha(e);
+      const e = ent.e;
+      const vista = ent.vista || vistaDaFicha(e);
       const fim = (achou) => {
         if (feito) return;
         feito = true;
         ok({ achou, vista });
       };
-      const lado = ladoInicial(e);
-      const pecas = e.tipo === "articulacao" ? e.filhos.flatMap((f) => nosDaFicha(f)) : [];
+      let foco;
+      let destaque;
+      if (ent.tipo === "acidente") {
+        foco = ent.foco;
+        destaque = foco.ids ? { ids: foco.ids } : { id: e.id, lado: foco.lado };
+      } else {
+        const lado = ladoInicial(e);
+        const pecas = e.tipo === "articulacao" ? e.filhos.flatMap((f) => nosDaFicha(f)) : [];
+        foco = { ...(pecas.length ? { ids: pecas } : { id: e.id }), lado };
+        destaque = { id: e.id, lado };
+      }
       setAtual({
         e,
-        lado,
+        destaque,
         foco: {
-          ...(pecas.length ? { ids: pecas } : { id: e.id }),
-          lado,
+          ...foco,
           vista,
           semTransicao: true,
           tentativas: 100, // até 20 s: o modelo do sistema pode estar carregando
@@ -181,7 +212,7 @@ export default function Livrinho() {
   }
 
   async function gerar() {
-    const lista = achadas.filter((e) => marcadas.has(e.id));
+    const lista = achadas.filter((x) => marcadas.has(x.chave));
     if (!lista.length) return;
     cancelar.current = false;
     setEtapa("gerando");
@@ -189,12 +220,17 @@ export default function Livrinho() {
     const itens = [];
     for (let i = 0; i < lista.length; i++) {
       if (cancelar.current) break;
-      const e = lista[i];
-      setProgresso({ feito: i, total: lista.length, nome: e.nome });
+      const ent = lista[i];
+      setProgresso({ feito: i, total: lista.length, nome: ent.nome });
       let imagem = null;
+      let imagem2 = null;
       let vista = null;
-      if (comImagens && (e.nos?.length || e.tipo === "articulacao")) {
-        const r = await mostrar(e);
+      if (comImagens && ent.tipo === "ficha" && temIlustracaoOssiculo(ent.e.id)) {
+        // ossículos: esquema desenhado (não existem no modelo) + o temporal no 3D
+        imagem2 = await imagemOssiculos(ent.e.id);
+      }
+      if (comImagens && temFigura(ent)) {
+        const r = await mostrar(ent);
         if (r.achou) {
           // espera os modelos terminarem de carregar e a cena desenhar
           for (let k = 0; k < 100 && useProgress.getState().active; k++) await esperar(200);
@@ -203,12 +239,21 @@ export default function Livrinho() {
           await proximoQuadro();
           if (captura.gl) {
             captura.gl.render(captura.scene, captura.camera);
-            imagem = fotografar(captura.gl.domElement);
+            let marca = null;
+            if (ent.ponto) {
+              const v = new THREE.Vector3(...ent.ponto)
+                .sub(new THREE.Vector3(...CENTRO_DO_CORPO))
+                .project(captura.camera);
+              const tela = captura.gl.domElement;
+              if (Math.abs(v.x) < 1 && Math.abs(v.y) < 1)
+                marca = { x: ((v.x + 1) / 2) * tela.width, y: ((1 - v.y) / 2) * tela.height, nome: ent.nome };
+            }
+            imagem = fotografar(captura.gl.domElement, marca);
             vista = NOME_DA_VISTA[r.vista] || "vista " + r.vista.replace(/-/g, " ");
           }
         }
       }
-      itens.push({ ficha: e, imagem, vista });
+      itens.push({ ...ent, ficha: ent.e, imagem, imagem2, vista });
     }
     setAtual(null);
     if (cancelar.current) {
@@ -236,10 +281,10 @@ export default function Livrinho() {
 
   const porSistema = useMemo(() => {
     const g = [];
-    for (const e of achadas) {
+    for (const x of achadas) {
       const ult = g[g.length - 1];
-      if (ult && ult.sistema === e.sistema) ult.itens.push(e);
-      else g.push({ sistema: e.sistema, itens: [e] });
+      if (ult && ult.sistema === x.e.sistema) ult.itens.push(x);
+      else g.push({ sistema: x.e.sistema, itens: [x] });
     }
     return g;
   }, [achadas]);
@@ -252,6 +297,8 @@ export default function Livrinho() {
     });
 
   const minutos = Math.max(1, Math.round((marcadas.size * (comImagens ? 1.2 : 0.05)) / 60));
+  const nAcidentes = achadas.filter((x) => x.tipo === "acidente").length;
+  const acidentesMarcados = achadas.filter((x) => x.tipo === "acidente" && marcadas.has(x.chave)).length;
 
   return (
     <main className="pagina" style={{ maxWidth: 980 }}>
@@ -276,16 +323,18 @@ export default function Livrinho() {
             <b>Enviar PDF da matéria ou do roteiro</b>
             <small className="mut">Pode escolher mais de um arquivo.</small>
           </button>
-          <button
-            className="cartao livrinho-opcao"
-            onClick={() =>
-              escolher(Object.keys(ITENS_POR_FICHA), "Roteiro prático de anatomia", "Roteiro de estudo prático (Anatomia Humana Básica)")
-            }
-          >
-            <span className="livrinho-icone" aria-hidden="true">📋</span>
-            <b>Usar o roteiro prático</b>
-            <small className="mut">As estruturas do roteiro já cadastrado no site.</small>
-          </button>
+          {modoRoteiroLigado() && (
+            <button
+              className="cartao livrinho-opcao"
+              onClick={() =>
+                escolher(entradasDoRoteiro(), "Roteiro prático de anatomia", "Roteiro de estudo prático (Anatomia Humana Básica)")
+              }
+            >
+              <span className="livrinho-icone" aria-hidden="true">📋</span>
+              <b>Usar o roteiro prático</b>
+              <small className="mut">Na ordem do roteiro, com os acidentes e forames.</small>
+            </button>
+          )}
           <input
             ref={entrada}
             type="file"
@@ -325,6 +374,21 @@ export default function Livrinho() {
               <input type="checkbox" checked={comClinica} onChange={(ev) => setComClinica(ev.target.checked)} />
               Correlação clínica
             </label>
+            {nAcidentes > 0 && (
+              <label className="linha peq" style={{ gap: 6 }}>
+                <input
+                  type="checkbox"
+                  checked={acidentesMarcados > 0}
+                  onChange={(ev) =>
+                    alternar(
+                      achadas.filter((x) => x.tipo === "acidente").map((x) => x.chave),
+                      ev.target.checked,
+                    )
+                  }
+                />
+                Acidentes e forames como itens próprios ({nAcidentes})
+              </label>
+            )}
             <div className="linha">
               <b>
                 {marcadas.size} de {achadas.length} estruturas
@@ -340,14 +404,15 @@ export default function Livrinho() {
             </div>
           </div>
           <p className="mut peq">
-            Encontrei estas partes do corpo no material. Desmarque o que não quiser no livrinho.
+            Encontrei estas partes do corpo no material, na ordem em que aparecem. Desmarque o que
+            não quiser no livrinho.
           </p>
           {porSistema.map((g) => {
             const sis = SISTEMA_POR_ID[g.sistema];
-            const ids = g.itens.map((e) => e.id);
+            const ids = g.itens.map((x) => x.chave);
             const todas = ids.every((id) => marcadas.has(id));
             return (
-              <section className="cartao livrinho-sistema" key={g.sistema}>
+              <section className="cartao livrinho-sistema" key={g.sistema + ids[0]}>
                 <label className="linha livrinho-sis-titulo">
                   <input type="checkbox" checked={todas} onChange={(ev) => alternar(ids, ev.target.checked)} />
                   <span className="ponto-cor" style={{ background: sis?.cor }} />
@@ -357,17 +422,21 @@ export default function Livrinho() {
                   </small>
                 </label>
                 <div className="livrinho-itens">
-                  {g.itens.map((e) => (
-                    <label key={e.id}>
+                  {g.itens.map((x) => (
+                    <label key={x.chave} className={x.tipo === "acidente" ? "livrinho-acidente" : ""}>
                       <input
                         type="checkbox"
-                        checked={marcadas.has(e.id)}
-                        onChange={(ev) => alternar([e.id], ev.target.checked)}
+                        checked={marcadas.has(x.chave)}
+                        onChange={(ev) => alternar([x.chave], ev.target.checked)}
                       />
-                      {e.nome}
-                      {!e.nos?.length && e.tipo !== "articulacao" && (
-                        <small className="mut" title="Sem peça no modelo 3D: entra só o texto"> · sem 3D</small>
-                      )}
+                      <span>
+                        {x.tipo === "acidente" && "↳ "}
+                        {x.nome}
+                        {x.tipo === "acidente" && <small className="mut"> · {x.e.nome}</small>}
+                        {!temFigura(x) && !temIlustracaoOssiculo(x.e.id) && (
+                          <small className="mut" title="Sem peça no modelo 3D: entra só o texto"> · sem 3D</small>
+                        )}
+                      </span>
                     </label>
                   ))}
                 </div>
@@ -420,7 +489,7 @@ export default function Livrinho() {
       {atual && (
         <div className="livrinho-palco" ref={cenaRef} style={{ width: LARGURA, height: ALTURA }} aria-hidden="true">
           <Cena foco={atual.foco} zoom={false} bussola={false} principal>
-            <FiguraDaFicha e={atual.e} lado={atual.lado} key={atual.e.sistema} />
+            <FiguraDaFicha e={atual.e} destaque={atual.destaque} key={atual.e.sistema} />
           </Cena>
         </div>
       )}

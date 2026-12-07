@@ -10,37 +10,15 @@ import { useThree } from "@react-three/fiber";
 import { urlDoModelo, lerNomeDoNo, nomeDoNo, CENTRO_DO_CORPO } from "../lib/modelos";
 import { SISTEMA_POR_ID, CORES_ESPECIAIS, corArticular } from "../data/sistemas";
 import { ESTRUTURA_POR_ID, nosDaFicha } from "../data/estruturas";
-import MARCADORES_OSSOS from "../data/marcadores.json";
-import MARCADORES_NERVOS from "../data/marcadores-nervos.json";
-import MARCADORES_ARTICULARES from "../data/marcadores-articulares.json";
-import MARCADORES_ORGAOS from "../data/marcadores-orgaos.json";
-import MARCADORES_FEMININO from "../data/marcadores-feminino.json";
-import M_INTERIOR from "../data/marcadores-interior.json";
-import M_ROTEIRO from "../data/marcadores-roteiro.json";
 import FIXACOES_3D from "../data/fixacoes3d.json";
 import { nomeDoLado } from "../lib/texto";
 import { RotulosContext } from "./rotulos";
 import { useAtlas } from "../store/useAtlas";
+import { MARCADORES } from "../lib/marcadores";
 import { qualidadeEfetiva } from "../lib/desempenho";
 import { criarMaterial, tecidoDe, COR_DO_TECIDO } from "./materiais";
 import { atualizarTampas, descartarTampas } from "./tampas";
 import { deslocamentoPelvico, pontoPelvico, CAIXA_PELVE } from "./pelveFeminina";
-
-const MARCADORES = {
-  ...MARCADORES_OSSOS,
-  ...MARCADORES_NERVOS,
-  ...MARCADORES_ARTICULARES,
-  ...MARCADORES_ORGAOS,
-  ...MARCADORES_FEMININO,
-};
-// o interior dos órgãos acrescenta acidentes a fichas que já têm marcadores
-for (const [ficha, novos] of Object.entries(M_INTERIOR)) {
-  MARCADORES[ficha] = { ...MARCADORES[ficha], ...novos };
-}
-// acidentes do roteiro prático (scripts/marcadores_roteiro.py)
-for (const [ficha, novos] of Object.entries(M_ROTEIRO)) {
-  MARCADORES[ficha] = { ...MARCADORES[ficha], ...novos };
-}
 
 const CAIXA_P = new THREE.Box3(
   new THREE.Vector3(...CAIXA_PELVE.min),
@@ -175,6 +153,8 @@ function nomeCurtoDoOsso(osso) {
  */
 function estaSelecionada(dados, selecionada) {
   if (!selecionada) return false;
+  // várias peças de uma vez (livrinho: ossos que formam um forame)
+  if (selecionada.ids) return selecionada.ids.includes(dados.id);
   if (selecionada.id !== dados.id && !nosDaFicha(selecionada.id).includes(dados.id))
     return false;
   return !selecionada.lado || selecionada.lado === dados.lado;
@@ -426,7 +406,9 @@ export default function SistemaModelo({
 
   // Rótulos estilo atlas para a estrutura selecionada
   const mostrarRotulos = rotulos && selecionada && opacidade > 0;
-  const chaveSelecao = selecionada ? `${selecionada.id}|${selecionada.lado}` : "";
+  const chaveSelecao = selecionada
+    ? `${selecionada.id}|${selecionada.lado}|${(selecionada.ids || []).join(",")}`
+    : "";
   const chaveVisiveis =
     Object.keys(escondidas).join(",") + (isolar ? "|i" : "") + (somente || []).join(",");
 

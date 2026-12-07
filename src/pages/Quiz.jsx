@@ -29,20 +29,11 @@ import { ESTRUTURAS, ESTRUTURA_POR_ID } from "../data/estruturas";
 import { nomeDoLado } from "../lib/texto";
 import { conferir, dica, variantes } from "../lib/respostas";
 import { useAtlas } from "../store/useAtlas";
+import { MARCADORES } from "../lib/marcadores";
 import { modoRoteiroLigado } from "../lib/modoRoteiro";
 import { estaNoRoteiro, ACIDENTES_DO_ROTEIRO, FICHAS_DO_ROTEIRO } from "../lib/roteiroFichas";
-import M_OSSOS from "../data/marcadores.json";
-import M_NERVOS from "../data/marcadores-nervos.json";
-import M_ARTIC from "../data/marcadores-articulares.json";
-import M_ORGAOS from "../data/marcadores-orgaos.json";
-import M_FEMININO from "../data/marcadores-feminino.json";
-import M_INTERIOR from "../data/marcadores-interior.json";
 import FIXACOES_3D from "../data/fixacoes3d.json";
 
-const MARCADORES = { ...M_OSSOS, ...M_NERVOS, ...M_ARTIC, ...M_ORGAOS, ...M_FEMININO };
-for (const [ficha, novos] of Object.entries(M_INTERIOR)) {
-  MARCADORES[ficha] = { ...MARCADORES[ficha], ...novos };
-}
 
 /** Peças com malha própria (não grupos nem articulações). */
 // segmentos pulmonares e o interior dos pulmões só aparecem com as chaves do atlas: ficam fora do quiz 3D
@@ -246,9 +237,11 @@ function montarPerguntas(sistema, modo, quantidade) {
  */
 function montarProvaPratica(quantidade) {
   const sexo = useAtlas.getState().sexo;
+  // com o código secreto: só o roteiro; sem ele, todas as peças do atlas
   const pecas = PECAS.filter(
     (e) =>
-      estaNoRoteiro(e) && (!e.sexo || e.sexo === sexo || !SO_UM_SEXO.has(e.sistema)),
+      (!MODO_ROTEIRO || estaNoRoteiro(e)) &&
+      (!e.sexo || e.sexo === sexo || !SO_UM_SEXO.has(e.sistema)),
   );
   const acidentes = [];
   for (const e of ESTRUTURAS) {
@@ -257,7 +250,7 @@ function montarProvaPratica(quantidade) {
       if (
         ac.marcador &&
         MARCADORES[e.id][ac.marcador] &&
-        ACIDENTES_DO_ROTEIRO.has(`${e.id}|${ac.nome}`)
+        (!MODO_ROTEIRO || ACIDENTES_DO_ROTEIRO.has(`${e.id}|${ac.nome}`))
       )
         acidentes.push({ ficha: e, acidente: ac });
   }
@@ -375,8 +368,9 @@ export default function Quiz() {
           <div style={{ flex: "1 1 260px" }}>
             <h3 style={{ marginTop: 0 }}>🧪 Simulado da prova prática</h3>
             <p className="mut peq" style={{ margin: 0 }}>
-              Como no laboratório: cada estação mostra uma peça ou um acidente do roteiro,
-              com tempo contado. Sem correção durante a prova; o gabarito vem no fim.
+              Como no laboratório: cada estação mostra uma peça ou um acidente
+              {MODO_ROTEIRO ? " do roteiro" : ""}, com tempo contado. Sem correção durante a
+              prova; o gabarito vem no fim.
             </p>
           </div>
           <label className="peq">

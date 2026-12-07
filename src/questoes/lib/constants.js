@@ -15,7 +15,8 @@ export const ORIGENS = {
   banco: "Banco original",
   novas: "Novas questões",
   atlas: "Geradas das fichas do atlas",
-  roteiro: "Roteiro prático",
+  // as questões do roteiro só existem no site com o código secreto ligado
+  ...(modoRoteiroLigado() ? { roteiro: "Roteiro prático" } : {}),
 };
 
 const doRoteiro = questoesRoteiro.map((q) => ({ ...q, origem: "roteiro" }));
@@ -27,7 +28,6 @@ export const Q = modoRoteiroLigado()
       ...questoesBanco.map((q) => ({ ...q, origem: "banco" })),
       ...questoesNovas.map((q) => ({ ...q, origem: "novas" })),
       ...questoesAtlas.map((q) => ({ ...q, origem: "atlas" })),
-      ...doRoteiro,
     ];
 export const SYSTEMS = sistemas;
 export const REGIONS = regioes;

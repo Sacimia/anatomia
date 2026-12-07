@@ -1,5 +1,6 @@
 // Página inicial: frontispício do atlas com o esqueleto em 3D e os sistemas.
 
+import { modoRoteiroLigado } from "../lib/modoRoteiro";
 import { Link, useNavigate } from "react-router-dom";
 import Cena from "../three/Cena";
 import SistemaModelo from "../three/SistemaModelo";
@@ -38,13 +39,19 @@ export default function Inicio() {
             <Link className="btn pri" to="/atlas">
               Abrir o atlas 3D
             </Link>
-            <Link className="btn" to="/roteiro">
-              📋 Estudar para a prova
-            </Link>
+            {modoRoteiroLigado() ? (
+              <Link className="btn" to="/roteiro">
+                📋 Estudar para a prova
+              </Link>
+            ) : (
+              <Link className="btn" to="/quiz">
+                Simulado prático
+              </Link>
+            )}
           </div>
           <p className="capa-atalhos">
             <Link to="/estruturas">Índice de estruturas</Link>
-            <Link to="/quiz">Simulado prático</Link>
+            <Link to="/questoes">Questões</Link>
             <Link to="/revisao">Cartões de revisão</Link>
             <Link to="/atlas?sistema=tegumentar&corpo=feminino">Corpo feminino</Link>
           </p>

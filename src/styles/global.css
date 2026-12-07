@@ -3132,3 +3132,15 @@ button.acidente-nome:hover {
 .aviso.erro {
   border-color: var(--acento);
 }
+
+.ossiculos-figura svg {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+}
+
+.livrinho-itens .livrinho-acidente {
+  padding-left: 14px;
+  font-size: 13.5px;
+}

@@ -1,7 +1,7 @@
 // Estrutura geral: cabeçalho, rotas e rodapé.
 
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
-import { NavLink, Route, Routes, useLocation } from "react-router-dom";
+import { NavLink, Route, Routes, useLocation, Navigate } from "react-router-dom";
 import Marca from "./components/Marca";
 import { alternarModoRoteiro, escutarCodigo, modoRoteiroLigado } from "./lib/modoRoteiro";
 
@@ -77,19 +77,22 @@ function GrupoDoMenu({ nome, itens, pathname, aoNavegar }) {
       </button>
       <div className="menu-sub">
         <span className="menu-sub-titulo">{nome}</span>
-        {itens.map(([rota, rotulo, desc]) => (
-          <NavLink
-            key={rota}
-            to={rota}
-            onClick={() => {
-              setAberto(false);
-              aoNavegar();
-            }}
-          >
-            <b>{rotulo}</b>
-            <small>{desc}</small>
-          </NavLink>
-        ))}
+        {itens
+          // o roteiro prático só aparece com o código secreto ligado
+          .filter(([rota]) => rota !== "/roteiro" || modoRoteiroLigado())
+          .map(([rota, rotulo, desc]) => (
+            <NavLink
+              key={rota}
+              to={rota}
+              onClick={() => {
+                setAberto(false);
+                aoNavegar();
+              }}
+            >
+              <b>{rotulo}</b>
+              <small>{desc}</small>
+            </NavLink>
+          ))}
       </div>
     </div>
   );
@@ -245,7 +248,10 @@ export default function App() {
           <Route path="/respiracao" element={<Respiracao />} />
           <Route path="/revisao" element={<Revisao />} />
           <Route path="/creditos" element={<Creditos />} />
-          <Route path="/roteiro" element={<Roteiro />} />
+          <Route
+            path="/roteiro"
+            element={modoRoteiroLigado() ? <Roteiro /> : <Navigate to="/" replace />}
+          />
           <Route path="/livrinho" element={<Livrinho />} />
           <Route path="*" element={<div className="vazio">Página não encontrada.</div>} />
         </Routes>
@@ -258,9 +264,9 @@ export default function App() {
       )}
 
       <footer className="rodape">
-        <NavLink to="/creditos">Créditos e referências</NavLink> · Modelos 3D: BodyParts3D © 2008 Life Science Integrated Database Center, licença CC
-        BY-SA 2.1 JP. Material de estudo; não substitui livros-texto nem a orientação
-        docente.
+        <NavLink to="/creditos">Créditos e referências</NavLink> · Modelos 3D: BodyParts3D
+        © 2008 Life Science Integrated Database Center, licença CC BY-SA 2.1 JP. Material
+        de estudo; não substitui livros-texto nem a orientação docente.
       </footer>
     </div>
   );
