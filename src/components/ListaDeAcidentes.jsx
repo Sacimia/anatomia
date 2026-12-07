@@ -8,6 +8,7 @@ export default function ListaDeAcidentes({
   compacta = false,
   ativo,
   aoEscolher,
+  destaque,
 }) {
   const porTipo = Object.keys(TIPOS_DE_ACIDENTE)
     .map((tipo) => [tipo, acidentes.filter((a) => a.tipo === tipo)])
@@ -24,7 +25,20 @@ export default function ListaDeAcidentes({
               return (
                 <li
                   key={a.nome}
-                  className={a.marcador && a.marcador === ativo ? "ativo" : ""}
+                  className={
+                    (a.marcador && a.marcador === ativo ? "ativo" : "") +
+                    (destaque === a.nome ? " destaque" : "")
+                  }
+                  ref={
+                    destaque === a.nome
+                      ? (no) =>
+                          no &&
+                          setTimeout(
+                            () => no.scrollIntoView({ behavior: "smooth", block: "center" }),
+                            200,
+                          )
+                      : undefined
+                  }
                 >
                   {clicavel ? (
                     <button

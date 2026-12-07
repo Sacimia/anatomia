@@ -1,0 +1,1465 @@
+{
+ "fichas": [
+  {
+   "id": "classificacao-dos-ossos",
+   "nome": "Classificação dos ossos pela forma",
+   "latim": "Ossa",
+   "regiao": "Geral",
+   "sistema": "esqueletico",
+   "tipo": "estrutura",
+   "resumo": "Os ossos são agrupados pela forma: longos, curtos, planos, irregulares, alongados, sesamoides, pneumáticos e suturais.",
+   "descricao": "A forma do osso reflete sua função: alavancas (longos), absorção de choque (curtos), proteção e fixação muscular (planos).",
+   "acidentes": [
+    {
+     "tipo": "parte",
+     "nome": "Osso longo",
+     "desc": "Comprimento maior que a largura, com diáfise e duas epífises (ex.: fêmur, úmero, falanges)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Osso curto",
+     "desc": "Dimensões parecidas nos três eixos, quase cúbico (ex.: ossos do carpo e do tarso)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Osso alongado",
+     "desc": "Comprido, mas sem cavidade medular verdadeira (ex.: costelas, clavícula)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Osso plano",
+     "desc": "Fino e achatado, com duas lâminas de osso compacto (díploe no meio) (ex.: parietal, esterno, escápula)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Osso irregular",
+     "desc": "Forma complexa que não se encaixa nas outras (ex.: vértebras, esfenoide)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Osso sesamoide",
+     "desc": "Desenvolve-se dentro de um tendão, protegendo-o do atrito (ex.: patela, pisiforme)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Osso pneumático",
+     "desc": "Tem cavidades cheias de ar revestidas de mucosa (ex.: frontal, maxila, esfenoide, etmoide)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Osso sutural",
+     "desc": "Pequenos ossos extras dentro das suturas do crânio, frequentes na sutura lambdoidea (ossos wormianos)."
+    }
+   ],
+   "partes": [
+    "femur",
+    "ossos-do-carpo",
+    "osso-parietal",
+    "vertebras-lombares"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "estrutura-do-osso",
+   "nome": "Estrutura do osso",
+   "latim": "Structura ossis",
+   "regiao": "Geral",
+   "sistema": "esqueletico",
+   "tipo": "estrutura",
+   "resumo": "Partes de um osso longo e tecidos que o formam: epífises, metáfises, diáfise, osso compacto e esponjoso, cavidade medular, periósteo e endósteo.",
+   "descricao": "Num osso longo, a diáfise é um tubo de osso compacto com a cavidade medular no centro; as epífises têm osso esponjoso por dentro e cartilagem articular por fora. O crescimento em comprimento acontece na cartilagem epifisial, que vira linha epifisial no adulto.",
+   "acidentes": [
+    {
+     "tipo": "parte",
+     "nome": "Diáfise",
+     "desc": "Corpo (eixo) do osso longo, entre as duas epífises."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Epífise",
+     "desc": "Extremidade proximal ou distal do osso longo, geralmente mais larga e articular."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Metáfise",
+     "desc": "Região de transição entre diáfise e epífise, onde fica a cartilagem epifisial durante o crescimento."
+    },
+    {
+     "tipo": "camada",
+     "nome": "Cartilagem epifisial",
+     "desc": "Placa de cartilagem hialina na metáfise responsável pelo crescimento em comprimento; fraturas nela podem encurtar o membro."
+    },
+    {
+     "tipo": "camada",
+     "nome": "Linha epifisial",
+     "desc": "Cicatriz óssea que fica quando a cartilagem epifisial se ossifica, no fim do crescimento."
+    },
+    {
+     "tipo": "camada",
+     "nome": "Cartilagem articular",
+     "desc": "Camada de cartilagem hialina que cobre as faces articulares, sem periósteo; reduz o atrito e absorve impacto."
+    },
+    {
+     "tipo": "camada",
+     "nome": "Osso compacto",
+     "desc": "Tecido ósseo denso, organizado em ósteons (sistemas de Havers); forma a parede da diáfise e a casca dos ossos."
+    },
+    {
+     "tipo": "camada",
+     "nome": "Osso esponjoso",
+     "desc": "Rede de trabéculas ósseas com medula vermelha nos espaços; predomina nas epífises e nos ossos curtos."
+    },
+    {
+     "tipo": "seio",
+     "nome": "Cavidade medular",
+     "desc": "Canal no interior da diáfise com medula óssea amarela (gordura) no adulto."
+    },
+    {
+     "tipo": "camada",
+     "nome": "Periósteo",
+     "desc": "Membrana conjuntiva que reveste o osso por fora (exceto nas faces articulares); tem vasos, nervos e células que formam osso — essencial para a consolidação de fraturas."
+    },
+    {
+     "tipo": "camada",
+     "nome": "Endósteo",
+     "desc": "Membrana fina que reveste a cavidade medular e as trabéculas por dentro."
+    }
+   ],
+   "clinica": "A dor de uma fratura vem em grande parte do periósteo, muito inervado.",
+   "partes": [
+    "femur"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "acidentes-osseos",
+   "nome": "Acidentes ósseos (nomenclatura)",
+   "latim": "Nomina anatomica",
+   "regiao": "Geral",
+   "sistema": "esqueletico",
+   "tipo": "estrutura",
+   "resumo": "Glossário dos termos usados para descrever saliências, depressões e aberturas dos ossos.",
+   "descricao": "Projeções servem de inserção para músculos e ligamentos ou formam articulações; depressões e aberturas dão passagem a vasos, nervos e tendões ou recebem outros ossos.",
+   "acidentes": [
+    {
+     "tipo": "parte",
+     "nome": "Corpo",
+     "desc": "Massa principal do osso; nos ossos longos é a diáfise e nas vértebras a parte anterior que suporta peso."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Colo",
+     "desc": "Estreitamento logo abaixo de uma cabeça (ex.: colo do fêmur)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Eixo",
+     "desc": "Outro nome para a diáfise de um osso longo."
+    },
+    {
+     "tipo": "forame",
+     "nome": "Fissura",
+     "desc": "Fenda estreita entre ossos ou partes de um osso, por onde passam vasos e nervos (ex.: fissura orbital superior)."
+    },
+    {
+     "tipo": "forame",
+     "nome": "Forame",
+     "desc": "Furo que atravessa o osso (ex.: forame magno, forame obturado)."
+    },
+    {
+     "tipo": "forame",
+     "nome": "Meato",
+     "desc": "Canal em forma de tubo dentro do osso (ex.: meato acústico externo)."
+    },
+    {
+     "tipo": "fossa",
+     "nome": "Fossa",
+     "desc": "Depressão rasa ou área escavada (ex.: fossa infraespinal)."
+    },
+    {
+     "tipo": "fossa",
+     "nome": "Fóvea",
+     "desc": "Pequena depressão, geralmente articular (ex.: fóveas costais das vértebras torácicas)."
+    },
+    {
+     "tipo": "sulco",
+     "nome": "Sulco",
+     "desc": "Depressão alongada que acomoda vaso, nervo ou tendão (ex.: sulco do nervo radial)."
+    },
+    {
+     "tipo": "incisura",
+     "nome": "Incisura",
+     "desc": "Entalhe na margem de um osso (ex.: incisura isquiática maior)."
+    },
+    {
+     "tipo": "processo",
+     "nome": "Processo",
+     "desc": "Projeção em geral, com forma ou direção características (ex.: processo transverso)."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Côndilo",
+     "desc": "Saliência articular arredondada, geralmente em pares (ex.: côndilos do fêmur)."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Face",
+     "desc": "Superfície articular lisa, plana ou levemente curva."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Cabeça",
+     "desc": "Extremidade articular grande e arredondada, apoiada num colo (ex.: cabeça do úmero)."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Capítulo",
+     "desc": "Pequena cabeça articular arredondada (ex.: capítulo do úmero)."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Tróclea",
+     "desc": "Superfície articular em forma de carretel ou roldana (ex.: tróclea do úmero)."
+    },
+    {
+     "tipo": "linha",
+     "nome": "Crista",
+     "desc": "Elevação alongada e saliente (ex.: crista ilíaca)."
+    },
+    {
+     "tipo": "linha",
+     "nome": "Linha",
+     "desc": "Elevação linear, mais discreta que a crista (ex.: linha para o sóleo da tíbia)."
+    },
+    {
+     "tipo": "processo",
+     "nome": "Epicôndilo",
+     "desc": "Saliência acima ou ao lado de um côndilo, para inserção muscular (ex.: epicôndilos do úmero)."
+    },
+    {
+     "tipo": "processo",
+     "nome": "Espinha",
+     "desc": "Projeção pontiaguda (ex.: espinha da escápula, espinha isquiática)."
+    },
+    {
+     "tipo": "processo",
+     "nome": "Processo espinhoso",
+     "desc": "Projeção delgada e pontuda, como a das vértebras."
+    },
+    {
+     "tipo": "tuberosidade",
+     "nome": "Trocanter",
+     "desc": "Saliência muito grande e rugosa, só no fêmur (trocanter maior e menor)."
+    },
+    {
+     "tipo": "tuberosidade",
+     "nome": "Tubérculo",
+     "desc": "Pequena saliência arredondada (ex.: tubérculo maior do úmero)."
+    },
+    {
+     "tipo": "tuberosidade",
+     "nome": "Tuberosidade (túber)",
+     "desc": "Saliência grande e áspera para inserção muscular (ex.: tuberosidade da tíbia, túber isquiático)."
+    },
+    {
+     "tipo": "processo",
+     "nome": "Maléolo",
+     "desc": "Saliência arredondada do tornozelo (maléolo medial da tíbia e lateral da fíbula)."
+    },
+    {
+     "tipo": "tuberosidade",
+     "nome": "Protuberância",
+     "desc": "Abaulamento do osso (ex.: protuberância occipital externa)."
+    }
+   ],
+   "partes": [
+    "femur"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "suturas-do-cranio",
+   "nome": "Suturas do crânio",
+   "latim": "Suturae cranii",
+   "regiao": "Cabeça",
+   "sistema": "articular",
+   "tipo": "estrutura",
+   "resumo": "Articulações fibrosas, praticamente imóveis, que unem os ossos do crânio.",
+   "descricao": "As suturas são preenchidas por uma fina camada de tecido conjuntivo denso e se ossificam ao longo da vida adulta. No recém-nascido os ossos ainda são separados por fontículos (moleiras). Classificação: funcionalmente sinartroses; morfologicamente fibrosas.",
+   "acidentes": [
+    {
+     "tipo": "parte",
+     "nome": "Sutura plana",
+     "desc": "As margens dos ossos são retas e lisas (ex.: sutura internasal, entre os ossos nasais, e intermaxilar, entre as maxilas)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Sutura escamosa",
+     "desc": "Um osso se sobrepõe ao outro em bisel, como escamas (ex.: sutura parietotemporal)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Sutura serrátil",
+     "desc": "Margens denteadas que se encaixam como engrenagem (ex.: suturas coronal, sagital e lambdoidea)."
+    },
+    {
+     "tipo": "linha",
+     "nome": "Sutura coronal",
+     "desc": "Entre o frontal e os dois parietais."
+    },
+    {
+     "tipo": "linha",
+     "nome": "Sutura sagital",
+     "desc": "Entre os dois parietais, na linha mediana."
+    },
+    {
+     "tipo": "linha",
+     "nome": "Sutura lambdoidea",
+     "desc": "Entre os parietais e o occipital, em forma de letra lambda (λ)."
+    },
+    {
+     "tipo": "linha",
+     "nome": "Sutura internasal",
+     "desc": "Entre os dois ossos nasais."
+    },
+    {
+     "tipo": "linha",
+     "nome": "Sutura intermaxilar",
+     "desc": "Entre as duas maxilas, na linha mediana."
+    }
+   ],
+   "clinica": "O fechamento precoce de uma sutura (craniossinostose) deforma o crânio em crescimento.",
+   "partes": [
+    "osso-frontal",
+    "osso-parietal",
+    "osso-occipital",
+    "osso-temporal",
+    "osso-esfenoide"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "gonfose",
+   "nome": "Gonfose (articulações dentoalveolares)",
+   "latim": "Gomphosis",
+   "regiao": "Cabeça",
+   "sistema": "articular",
+   "tipo": "estrutura",
+   "resumo": "Articulação fibrosa entre a raiz do dente e o alvéolo da maxila ou da mandíbula.",
+   "descricao": "O dente fica preso ao alvéolo pelo ligamento periodontal, que permite movimentos mínimos e amortece a mastigação. Classificação: fibrosa; sinartrose.",
+   "acidentes": [],
+   "clinica": "A doença periodontal destrói o ligamento e o osso alveolar e faz os dentes amolecerem.",
+   "partes": [
+    "dentes",
+    "maxila",
+    "mandibula"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "sincondroses",
+   "nome": "Sincondroses",
+   "latim": "Synchondroses",
+   "regiao": "Geral",
+   "sistema": "articular",
+   "tipo": "estrutura",
+   "resumo": "Articulações cartilagíneas primárias, em que os ossos são unidos por cartilagem hialina.",
+   "descricao": "Algumas são temporárias (ossificam com a idade) e outras permanentes.",
+   "acidentes": [
+    {
+     "tipo": "parte",
+     "nome": "Sincondrose esfenoccipital",
+     "desc": "Entre o corpo do esfenoide e a parte basilar do occipital; temporária, ossifica no fim da adolescência."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Sincondrose costocondral",
+     "desc": "Entre cada costela e sua cartilagem costal; permanente."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Sincondrose esternocostal da 1ª costela",
+     "desc": "Entre a 1ª cartilagem costal e o manúbrio; diferente das articulações esternocostais da 2ª à 7ª, que são sinoviais."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Cartilagens epifisiais",
+     "desc": "As placas de crescimento dos ossos longos também são sincondroses temporárias."
+    }
+   ],
+   "partes": [
+    "osso-esfenoide",
+    "osso-occipital",
+    "manubrio-do-esterno"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "articulacoes-da-mao",
+   "nome": "Articulações da mão",
+   "latim": "Articulationes manus",
+   "regiao": "Membro superior",
+   "sistema": "articular",
+   "tipo": "estrutura",
+   "resumo": "Articulações sinoviais entre os ossos do carpo, os metacarpais e as falanges.",
+   "descricao": "Permitem a enorme variedade de movimentos finos da mão.",
+   "acidentes": [
+    {
+     "tipo": "articular",
+     "nome": "Articulações intercarpais",
+     "desc": "Entre os ossos do carpo; planas, com pequenos deslizamentos."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Articulações carpometacarpais",
+     "desc": "Entre a fileira distal do carpo e as bases dos metacarpais; a do polegar é selar e permite a oposição."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Articulações metacarpofalângicas",
+     "desc": "Entre a cabeça dos metacarpais e as falanges proximais; elipsóideas (flexão, extensão, abdução e adução)."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Articulações interfalângicas",
+     "desc": "Entre as falanges (proximais e distais; o polegar só tem uma); gínglimos (só flexão e extensão)."
+    }
+   ],
+   "partes": [
+    "mao"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "articulacoes-do-pe",
+   "nome": "Articulações do pé",
+   "latim": "Articulationes pedis",
+   "regiao": "Membro inferior",
+   "sistema": "articular",
+   "tipo": "estrutura",
+   "resumo": "Articulações sinoviais entre os ossos do tarso, os metatarsais e as falanges.",
+   "descricao": "Juntas mantêm os arcos do pé e permitem inversão, eversão e o rolamento da marcha.",
+   "acidentes": [
+    {
+     "tipo": "articular",
+     "nome": "Articulações intertarsais",
+     "desc": "Entre os ossos do tarso, incluindo a subtalar e a transversa do tarso (inversão e eversão)."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Articulações tarsometatarsais",
+     "desc": "Entre cuneiformes e cuboide e as bases dos metatarsais; planas."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Articulações metatarsofalângicas",
+     "desc": "Entre metatarsais e falanges proximais; elipsóideas."
+    },
+    {
+     "tipo": "articular",
+     "nome": "Articulações interfalângicas",
+     "desc": "Entre as falanges dos dedos do pé; gínglimos."
+    }
+   ],
+   "partes": [
+    "pe"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "musculo-esqueletico-estrutura",
+   "nome": "Músculo esquelético: partes",
+   "latim": "Musculus skeletalis",
+   "regiao": "Geral",
+   "sistema": "muscular",
+   "tipo": "estrutura",
+   "resumo": "Um músculo esquelético típico tem ventre, tendões ou aponeuroses e é envolvido por fáscia.",
+   "descricao": "O ventre é a parte carnosa que contrai; os tendões e aponeuroses transmitem a força ao osso. A origem costuma ser a fixação mais fixa e a inserção a mais móvel.",
+   "acidentes": [
+    {
+     "tipo": "parte",
+     "nome": "Ventre muscular",
+     "desc": "Parte carnosa, avermelhada, formada pelas fibras musculares que se contraem."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Tendão",
+     "desc": "Cordão de tecido conjuntivo denso que prende o músculo ao osso."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Aponeurose",
+     "desc": "Tendão achatado e largo, em lâmina (ex.: aponeuroses dos músculos do abdome, aponeurose toracolombar)."
+    },
+    {
+     "tipo": "camada",
+     "nome": "Fáscia muscular",
+     "desc": "Lâmina de tecido conjuntivo que envolve músculos e grupos musculares, separando-os em compartimentos."
+    }
+   ],
+   "clinica": "Inchaço dentro de um compartimento fechado pela fáscia pode comprimir vasos e nervos (síndrome compartimental).",
+   "partes": [
+    "biceps-braquial"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "iliopsoas",
+   "nome": "Músculo iliopsoas",
+   "latim": "Musculus iliopsoas",
+   "regiao": "Membro inferior",
+   "sistema": "muscular",
+   "tipo": "estrutura",
+   "resumo": "Conjunto do músculo ilíaco e do psoas maior, com inserção comum no trocanter menor do fêmur; o principal flexor do quadril.",
+   "descricao": "O psoas maior nasce dos corpos e processos transversos de T12 a L5 e o ilíaco da fossa ilíaca; os dois passam sob o ligamento inguinal e se inserem no trocanter menor.",
+   "acidentes": [
+    {
+     "tipo": "parte",
+     "nome": "Músculo ilíaco",
+     "desc": "Ocupa a fossa ilíaca."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Músculo psoas maior",
+     "desc": "Ao lado da coluna lombar."
+    }
+   ],
+   "clinica": "Abscessos do psoas podem descer pelo músculo até a coxa; o 'sinal do psoas' (dor ao estender o quadril) sugere apendicite retrocecal.",
+   "partes": [
+    "iliaco",
+    "psoas-maior"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "triceps-sural",
+   "nome": "Músculo tríceps sural",
+   "latim": "Musculus triceps surae",
+   "regiao": "Membro inferior",
+   "sistema": "muscular",
+   "tipo": "estrutura",
+   "resumo": "Conjunto do gastrocnêmio (duas cabeças) e do sóleo, inseridos no calcâneo pelo tendão do calcâneo; o principal flexor plantar.",
+   "descricao": "As duas cabeças do gastrocnêmio nascem dos côndilos do fêmur e o sóleo da tíbia e da fíbula; os três ventres formam a panturrilha.",
+   "acidentes": [
+    {
+     "tipo": "parte",
+     "nome": "Gastrocnêmio",
+     "desc": "Cabeças medial e lateral, superficiais; cruza o joelho."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Sóleo",
+     "desc": "Mais profundo, abaixo do joelho."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Tendão do calcâneo",
+     "desc": "O tendão mais forte do corpo."
+    }
+   ],
+   "clinica": "A ruptura do tendão do calcâneo impede ficar na ponta do pé.",
+   "partes": [
+    "gastrocnemio",
+    "soleo"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "pericardio",
+   "nome": "Pericárdio",
+   "latim": "Pericardium",
+   "regiao": "Tórax",
+   "sistema": "cardiovascular",
+   "tipo": "estrutura",
+   "resumo": "Saco fibrosseroso que envolve o coração e o início dos grandes vasos.",
+   "descricao": "Tem uma camada fibrosa externa, resistente, presa ao diafragma, e uma serosa interna com duas lâminas: a parietal, que forra o fibroso, e a visceral (epicárdio), na superfície do coração. Entre elas, a cavidade do pericárdio com um pouco de líquido.",
+   "acidentes": [
+    {
+     "tipo": "camada",
+     "nome": "Pericárdio fibroso",
+     "desc": "Camada externa resistente que impede a dilatação súbita do coração."
+    },
+    {
+     "tipo": "camada",
+     "nome": "Pericárdio seroso",
+     "desc": "Lâminas parietal e visceral (epicárdio)."
+    },
+    {
+     "tipo": "seio",
+     "nome": "Cavidade do pericárdio",
+     "desc": "Espaço virtual entre as lâminas serosas, com líquido lubrificante."
+    }
+   ],
+   "clinica": "O acúmulo rápido de líquido ou sangue na cavidade (tamponamento cardíaco) comprime o coração e é uma emergência.",
+   "partes": [
+    "coracao"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "mesenterio",
+   "nome": "Mesentério",
+   "latim": "Mesenterium",
+   "regiao": "Abdome",
+   "sistema": "digestorio",
+   "tipo": "estrutura",
+   "resumo": "Prega dupla de peritônio que prende o jejuno e o íleo à parede posterior do abdome.",
+   "descricao": "Sua raiz, de cerca de 15 cm, vai da flexura duodenojejunal (à esquerda de L2) até a junção ileocecal; entre suas lâminas passam os vasos mesentéricos superiores, linfáticos e nervos.",
+   "acidentes": [],
+   "clinica": "A torção do intestino sobre o mesentério (volvo) interrompe a irrigação e é cirúrgica.",
+   "partes": [
+    "jejuno-e-ileo"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "colo-apendices-omentais",
+   "nome": "Colo: tênias, haustros e apêndices omentais",
+   "latim": "Appendices omentales",
+   "regiao": "Abdome",
+   "sistema": "digestorio",
+   "tipo": "estrutura",
+   "resumo": "Marcas externas do intestino grosso: tênias do colo, haustros e apêndices omentais.",
+   "descricao": "As tênias são três faixas de músculo longitudinal; por serem mais curtas que o tubo, enrugam a parede em haustros, separados por dentro pelas pregas semilunares. Os apêndices omentais são pequenas bolsas de gordura presas à superfície.",
+   "acidentes": [
+    {
+     "tipo": "parte",
+     "nome": "Apêndices omentais",
+     "desc": "Pequenos pingentes de gordura revestidos de peritônio ao longo do colo."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Tênias do colo",
+     "desc": "Três faixas longitudinais que convergem na base do apêndice vermiforme."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Haustros",
+     "desc": "Saculações da parede entre as pregas semilunares."
+    }
+   ],
+   "partes": [
+    "colo"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "cavidade-nasal",
+   "nome": "Cavidade nasal",
+   "latim": "Cavitas nasi",
+   "regiao": "Cabeça",
+   "sistema": "respiratorio",
+   "tipo": "estrutura",
+   "resumo": "Espaço dividido pelo septo nasal, das narinas às cóanas; aquece, umedece e filtra o ar e abriga a mucosa olfatória.",
+   "descricao": "Cada metade tem um vestíbulo (com pelos), a região respiratória, revestida por mucosa muito vascularizada, e a região olfatória, no teto. Na parede lateral, as conchas nasais criam os meatos, onde drenam os seios paranasais e o ducto lacrimonasal.",
+   "acidentes": [
+    {
+     "tipo": "parte",
+     "nome": "Vestíbulo do nariz",
+     "desc": "Entrada da cavidade, logo após as narinas, revestida de pele com pelos (vibrissas)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Região respiratória",
+     "desc": "Maior parte da cavidade, com mucosa ciliada e muito vascularizada que aquece e umedece o ar."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Região olfatória",
+     "desc": "Teto da cavidade e parte alta do septo, com os receptores do nervo olfatório."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Septo nasal",
+     "desc": "Parede mediana formada pela lâmina perpendicular do etmoide (acima), pelo vômer (atrás e embaixo) e pela cartilagem do septo nasal (na frente)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Cartilagem do septo nasal",
+     "desc": "Parte anterior, cartilagínea, do septo."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Concha nasal superior",
+     "desc": "Pequena lâmina do etmoide; abaixo dela fica o meato superior."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Concha nasal média",
+     "desc": "Lâmina do etmoide; abaixo dela fica o meato médio."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Concha nasal inferior",
+     "desc": "Osso independente, a maior das conchas."
+    },
+    {
+     "tipo": "forame",
+     "nome": "Meato nasal superior",
+     "desc": "Abaixo da concha superior; drenam as células etmoidais posteriores."
+    },
+    {
+     "tipo": "forame",
+     "nome": "Meato nasal médio",
+     "desc": "Abaixo da concha média; drenam os seios frontal e maxilar e as células etmoidais anteriores."
+    },
+    {
+     "tipo": "forame",
+     "nome": "Meato nasal inferior",
+     "desc": "Abaixo da concha inferior; nele desemboca o ducto lacrimonasal (por isso o nariz escorre quando choramos)."
+    }
+   ],
+   "clinica": "A área de Kiesselbach, na parte anterior do septo, é a origem da maioria dos sangramentos nasais.",
+   "partes": [
+    "osso-nasal",
+    "concha-nasal-inferior",
+    "vomer",
+    "osso-etmoide"
+   ],
+   "roteiro": true
+  },
+  {
+   "id": "cavidade-da-laringe",
+   "nome": "Cavidade da laringe",
+   "latim": "Cavitas laryngis",
+   "regiao": "Pescoço",
+   "sistema": "respiratorio",
+   "tipo": "estrutura",
+   "resumo": "Interior da laringe, do ádito até a traqueia, dividido pelas pregas vestibulares e vocais.",
+   "descricao": "De cima para baixo: vestíbulo, pregas vestibulares, ventrículo, pregas vocais (com a rima da glote entre elas) e cavidade infraglótica.",
+   "acidentes": [
+    {
+     "tipo": "seio",
+     "nome": "Vestíbulo da laringe",
+     "desc": "Parte superior, do ádito até as pregas vestibulares."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Glote",
+     "desc": "Aparelho vocal: as pregas vocais e a fenda entre elas (rima da glote)."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Prega vestibular",
+     "desc": "Prega superior ('falsa corda vocal'), mais grossa, com função protetora."
+    },
+    {
+     "tipo": "parte",
+     "nome": "Prega vocal",
+     "desc": "Prega inferior ('corda vocal verdadeira'), com o ligamento e o músculo vocal; vibra para produzir a voz."
+    },
+    {
+     "tipo": "seio",
+     "nome": "Ventrículo da laringe",
+     "desc": "Recesso entre as pregas vestibular e vocal de cada lado."
+    },
+    {
+     "tipo": "seio",
+     "nome": "Cavidade infraglótica",
+     "desc": "Parte inferior, das pregas vocais até a traqueia."
+    }
+   ],
+   "clinica": "O edema da cavidade infraglótica obstrui a passagem do ar (crupe em crianças); a intubação passa entre as pregas vocais.",
+   "grupo": "laringe",
+   "partes": [
+    "laringe"
+   ],
+   "roteiro": true
+  }
+ ],
+ "acidentes": {
+  "cranio": [
+   {
+    "tipo": "fossa",
+    "nome": "Fossa anterior do crânio",
+    "desc": "Degrau mais alto da base interna do crânio; abriga os lobos frontais. Formada pelo frontal, etmoide (lâmina cribriforme) e asas menores do esfenoide."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Fossa média do crânio",
+    "desc": "Degrau intermediário, em forma de borboleta; abriga os lobos temporais e a hipófise (na sela turca). Contém o canal óptico, a fissura orbital superior e os forames redondo, oval e espinhoso."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Fossa posterior do crânio",
+    "desc": "A mais profunda; abriga cerebelo, ponte e bulbo. Contém o forame magno, o meato acústico interno, o forame jugular e o canal do hipoglosso."
+   },
+   {
+    "tipo": "forame",
+    "nome": "Forames da base do crânio",
+    "desc": "Vista interna: canal óptico, fissura orbital superior, forames redondo, oval e espinhoso, meato acústico interno, forame jugular e canal do hipoglosso. Vista externa: forames oval e espinhoso, canal carótico, forame jugular e canal do hipoglosso."
+   }
+  ],
+  "coluna-vertebral": [
+   {
+    "tipo": "parte",
+    "nome": "Curvatura cervical",
+    "desc": "Lordose (convexa para a frente); surge quando o bebê passa a sustentar a cabeça."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Curvatura torácica",
+    "desc": "Cifose (côncava para a frente); curvatura primária, presente desde a vida fetal."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Curvatura lombar",
+    "desc": "Lordose; aparece quando a criança começa a ficar em pé e andar."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Curvatura sacral",
+    "desc": "Cifose primária formada pelo sacro e cóccix."
+   },
+   {
+    "tipo": "forame",
+    "nome": "Canal vertebral",
+    "desc": "Tubo formado pelos forames vertebrais empilhados; contém a medula espinal, as meninges e as raízes nervosas."
+   },
+   {
+    "tipo": "forame",
+    "nome": "Forame intervertebral",
+    "desc": "Abertura lateral entre duas vértebras vizinhas (incisuras vertebrais superior e inferior); por ele sai o nervo espinal."
+   },
+   {
+    "tipo": "processo",
+    "nome": "Processo articular superior",
+    "desc": "Projeção que se articula com o processo articular inferior da vértebra de cima (articulação dos processos articulares)."
+   },
+   {
+    "tipo": "processo",
+    "nome": "Processo articular inferior",
+    "desc": "Projeção que se articula com o processo articular superior da vértebra de baixo."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Corpo vertebral",
+    "desc": "Parte anterior, cilíndrica, que suporta o peso; os corpos são unidos pelos discos intervertebrais."
+   },
+   {
+    "tipo": "forame",
+    "nome": "Forame vertebral",
+    "desc": "Abertura entre o corpo e o arco vertebral; os forames empilhados formam o canal vertebral."
+   },
+   {
+    "tipo": "processo",
+    "nome": "Processo espinhoso",
+    "desc": "Projeção posterior mediana do arco, palpável nas costas; inserção de músculos e ligamentos."
+   },
+   {
+    "tipo": "processo",
+    "nome": "Processo transverso",
+    "desc": "Projeção lateral de cada lado do arco; nas torácicas articula com o tubérculo da costela."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Vértebra típica",
+    "desc": "Corpo vertebral à frente e arco vertebral atrás (pedículos e lâminas), delimitando o forame vertebral; do arco saem um processo espinhoso, dois transversos e quatro articulares."
+   }
+  ],
+  "vertebras-toracicas": [
+   {
+    "tipo": "fossa",
+    "nome": "Fóveas costais",
+    "desc": "Pequenas faces articulares no corpo (fóveas costais superior e inferior) e no processo transverso (fóvea costal do processo transverso) que recebem a cabeça e o tubérculo das costelas. São a marca das vértebras torácicas."
+   }
+  ],
+  "costelas": [
+   {
+    "tipo": "articular",
+    "nome": "Cabeça da costela",
+    "desc": "Extremidade posterior, com duas faces articulares para os corpos de duas vértebras vizinhas."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Colo da costela",
+    "desc": "Parte estreita entre a cabeça e o tubérculo."
+   },
+   {
+    "tipo": "tuberosidade",
+    "nome": "Tubérculo da costela",
+    "desc": "Saliência posterior que se articula com o processo transverso da vértebra."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Ângulo da costela",
+    "desc": "Ponto onde a costela muda de direção e curva para a frente; o lugar mais frágil, onde mais fratura."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Corpo da costela",
+    "desc": "Parte longa e curva, com o sulco da costela na margem inferior interna para o feixe intercostal."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Costelas verdadeiras (I–VII)",
+    "desc": "Ligam-se diretamente ao esterno pela própria cartilagem costal."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Costelas falsas (VIII–X)",
+    "desc": "A cartilagem de cada uma se une à cartilagem da costela de cima, formando o arco costal."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Costelas flutuantes (XI–XII)",
+    "desc": "Terminam livres na musculatura da parede abdominal, sem chegar ao esterno."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Caixa torácica",
+    "desc": "Conjunto formado pelas 12 vértebras torácicas, 12 pares de costelas com suas cartilagens e o esterno; protege coração e pulmões e participa da respiração."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Espaços intercostais",
+    "desc": "Intervalos entre costelas vizinhas, ocupados pelos músculos intercostais e pelo feixe vasculonervoso intercostal (veia, artéria e nervo, de cima para baixo), na margem inferior de cada costela."
+   }
+  ],
+  "esterno": [
+   {
+    "tipo": "articular",
+    "nome": "Sínfise manubrioesternal",
+    "desc": "Articulação cartilagínea entre manúbrio e corpo do esterno; forma o ângulo do esterno, na altura da 2ª costela."
+   }
+  ],
+  "osso-temporal": [
+   {
+    "tipo": "processo",
+    "nome": "Arco zigomático",
+    "desc": "Ponte óssea da face lateral do crânio formada pelo processo zigomático do temporal e pelo processo temporal do zigomático; dá origem ao músculo masseter."
+   }
+  ],
+  "mandibula": [
+   {
+    "tipo": "parte",
+    "nome": "Ramo da mandíbula",
+    "desc": "Parte vertical, de cada lado, que sobe do ângulo até os processos coronoide e condilar; na face interna fica o forame da mandíbula."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Corpo da mandíbula",
+    "desc": "Parte horizontal em forma de U que sustenta os dentes inferiores (parte alveolar)."
+   }
+  ],
+  "osso-do-quadril": [
+   {
+    "tipo": "parte",
+    "nome": "Ílio",
+    "desc": "Parte superior e mais larga do osso do quadril; forma a asa do ílio e a parte de cima do acetábulo."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Asa do ílio",
+    "desc": "Lâmina larga e achatada do ílio, com a fossa ilíaca na face interna e a crista ilíaca na margem superior."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Ísquio",
+    "desc": "Parte posteroinferior do osso do quadril; forma o túber isquiático, onde nos apoiamos ao sentar."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Púbis",
+    "desc": "Parte anteroinferior; os dois púbis se unem na sínfise púbica e delimitam o forame obturado com o ísquio."
+   }
+  ],
+  "latissimo-do-dorso": [
+   {
+    "tipo": "parte",
+    "nome": "Aponeurose toracolombar",
+    "desc": "Lâmina tendínea larga na região lombar por onde o latíssimo do dorso se prende às vértebras, ao sacro e à crista ilíaca; envolve também os músculos profundos do dorso."
+   }
+  ],
+  "biceps-braquial": [
+   {
+    "tipo": "parte",
+    "nome": "Cabeça longa",
+    "desc": "Origem no tubérculo supraglenoidal da escápula; o tendão corre dentro da articulação do ombro e no sulco intertubercular."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Cabeça curta",
+    "desc": "Origem no ápice do processo coracoide, junto ao coracobraquial."
+   }
+  ],
+  "triceps-braquial": [
+   {
+    "tipo": "parte",
+    "nome": "Cabeça longa",
+    "desc": "Origem no tubérculo infraglenoidal da escápula; a única que cruza o ombro."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Cabeça lateral",
+    "desc": "Origem na face posterior do úmero, acima do sulco do nervo radial."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Cabeça medial",
+    "desc": "Origem na face posterior do úmero, abaixo do sulco do nervo radial; a mais profunda."
+   }
+  ],
+  "telencefalo": [
+   {
+    "tipo": "parte",
+    "nome": "Hemisférios cerebrais",
+    "desc": "Metades direita e esquerda do telencéfalo, unidas pelo corpo caloso."
+   },
+   {
+    "tipo": "sulco",
+    "nome": "Fissura longitudinal do cérebro",
+    "desc": "Fenda mediana profunda que separa os dois hemisférios; nela entra a foice do cérebro."
+   },
+   {
+    "tipo": "sulco",
+    "nome": "Sulco lateral",
+    "desc": "Separa o lobo temporal dos lobos frontal e parietal; no fundo dele fica a ínsula."
+   },
+   {
+    "tipo": "sulco",
+    "nome": "Sulco central",
+    "desc": "Separa o lobo frontal do parietal; à frente fica o giro pré-central (motor) e atrás o pós-central (sensitivo)."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Giros frontais",
+    "desc": "Giros frontais superior, médio e inferior; no inferior esquerdo fica a área de Broca (fala)."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Giros parietais",
+    "desc": "Lóbulos parietais superior e inferior, este com os giros supramarginal e angular."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Giros temporais",
+    "desc": "Giros temporais superior, médio e inferior; no superior ficam a área auditiva e, à esquerda, a área de Wernicke."
+   },
+   {
+    "tipo": "sulco",
+    "nome": "Sulco do corpo caloso",
+    "desc": "Na face medial do hemisfério, logo acima do corpo caloso."
+   },
+   {
+    "tipo": "sulco",
+    "nome": "Sulco do cíngulo",
+    "desc": "Na face medial, paralelo ao sulco do corpo caloso, delimitando o giro do cíngulo."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Giro do cíngulo",
+    "desc": "Giro em arco acima do corpo caloso; faz parte do sistema límbico (emoção e motivação)."
+   }
+  ],
+  "hipotalamo": [
+   {
+    "tipo": "parte",
+    "nome": "Quiasma óptico",
+    "desc": "Cruzamento das fibras nasais dos nervos ópticos, na frente do hipotálamo e acima da hipófise; lesão aqui causa hemianopsia bitemporal."
+   }
+  ],
+  "mesencefalo": [
+   {
+    "tipo": "parte",
+    "nome": "Pedúnculos cerebrais",
+    "desc": "Grandes colunas anteriores do mesencéfalo, por onde descem os tratos do córtex para o tronco e a medula."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Colículos superiores",
+    "desc": "Saliências do teto do mesencéfalo ligadas a reflexos visuais (movimentos dos olhos e da cabeça)."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Colículos inferiores",
+    "desc": "Saliências do teto do mesencéfalo que fazem parte da via auditiva."
+   },
+   {
+    "tipo": "forame",
+    "nome": "Aqueduto do mesencéfalo",
+    "desc": "Canal estreito que liga o III ao IV ventrículo; sua obstrução causa hidrocefalia."
+   }
+  ],
+  "ponte": [
+   {
+    "tipo": "parte",
+    "nome": "Pedúnculo cerebelar médio",
+    "desc": "Grande feixe que liga a ponte ao cerebelo, levando as informações do córtex cerebral."
+   },
+   {
+    "tipo": "seio",
+    "nome": "Quarto ventrículo",
+    "desc": "Cavidade entre ponte e bulbo, à frente, e cerebelo, atrás; recebe o líquor do aqueduto do mesencéfalo."
+   }
+  ],
+  "bulbo": [
+   {
+    "tipo": "parte",
+    "nome": "Pirâmides",
+    "desc": "Saliências na face anterior do bulbo formadas pelo trato corticospinal; na parte inferior a maioria das fibras cruza (decussação das pirâmides)."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Olivas",
+    "desc": "Saliências ovais laterais às pirâmides, onde ficam os núcleos olivares inferiores, ligados ao cerebelo."
+   }
+  ],
+  "cerebelo": [
+   {
+    "tipo": "parte",
+    "nome": "Hemisférios do cerebelo",
+    "desc": "Partes laterais, ligadas ao planejamento e à coordenação dos movimentos dos membros."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Verme do cerebelo",
+    "desc": "Parte mediana estreita, ligada ao equilíbrio e à postura do tronco."
+   }
+  ],
+  "arterias-do-encefalo": [
+   {
+    "tipo": "parte",
+    "nome": "Artéria comunicante anterior",
+    "desc": "Liga as duas cerebrais anteriores, fechando o círculo arterial do cérebro na frente."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Artéria comunicante posterior",
+    "desc": "Liga a carótida interna à cerebral posterior de cada lado, unindo os sistemas carotídeo e vertebrobasilar."
+   }
+  ],
+  "coracao": [
+   {
+    "tipo": "parte",
+    "nome": "Base do coração",
+    "desc": "Face posterior, voltada para trás e para a direita; formada principalmente pelo átrio esquerdo, onde chegam as veias pulmonares."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Ápice do coração",
+    "desc": "Ponta formada pelo ventrículo esquerdo, voltada para a esquerda e para a frente, no 5º espaço intercostal esquerdo (onde se palpa o ictus)."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Face esternocostal",
+    "desc": "Face anterior, atrás do esterno; formada principalmente pelo ventrículo direito."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Face diafragmática",
+    "desc": "Face inferior, apoiada no diafragma; formada pelos dois ventrículos, sobretudo o esquerdo."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Faces pulmonares",
+    "desc": "Faces laterais direita e esquerda, encostadas nos pulmões; a esquerda deixa a impressão cardíaca no pulmão esquerdo."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Aurícula direita",
+    "desc": "Pequena bolsa do átrio direito que se projeta para a frente, cobrindo a origem da aorta."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Aurícula esquerda",
+    "desc": "Bolsa do átrio esquerdo ao lado do tronco pulmonar; local comum de formação de coágulos na fibrilação atrial."
+   },
+   {
+    "tipo": "camada",
+    "nome": "Músculos pectíneos",
+    "desc": "Cristas musculares paralelas, como dentes de pente, na parede anterior do átrio direito e nas aurículas."
+   },
+   {
+    "tipo": "camada",
+    "nome": "Trabéculas cárneas",
+    "desc": "Feixes musculares irregulares na parede interna dos ventrículos."
+   },
+   {
+    "tipo": "camada",
+    "nome": "Músculos papilares",
+    "desc": "Projeções cônicas da parede ventricular que se contraem na sístole e puxam as cordas tendíneas, impedindo que as valvas AV virem para o átrio."
+   },
+   {
+    "tipo": "camada",
+    "nome": "Cordas tendíneas",
+    "desc": "Cordões fibrosos que ligam os músculos papilares às cúspides das valvas atrioventriculares."
+   }
+  ],
+  "valvas-cardiacas": [
+   {
+    "tipo": "ostio",
+    "nome": "Valva atrioventricular direita (tricúspide)",
+    "desc": "Entre átrio e ventrículo direitos; três cúspides (anterior, posterior e septal)."
+   },
+   {
+    "tipo": "ostio",
+    "nome": "Valva atrioventricular esquerda (mitral ou bicúspide)",
+    "desc": "Entre átrio e ventrículo esquerdos; duas cúspides (anterior e posterior)."
+   },
+   {
+    "tipo": "ostio",
+    "nome": "Valva do tronco pulmonar",
+    "desc": "Na saída do ventrículo direito; três válvulas semilunares."
+   },
+   {
+    "tipo": "ostio",
+    "nome": "Valva da aorta",
+    "desc": "Na saída do ventrículo esquerdo; três válvulas semilunares; atrás de duas delas nascem as artérias coronárias."
+   }
+  ],
+  "arterias-coronarias": [
+   {
+    "tipo": "parte",
+    "nome": "Artéria coronária direita",
+    "desc": "Nasce do seio aórtico direito, corre no sulco coronário direito e irriga átrio e ventrículo direitos e, em geral, o nó sinoatrial e o atrioventricular."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Artéria coronária esquerda",
+    "desc": "Nasce do seio aórtico esquerdo e logo se divide em ramo interventricular anterior (descendente anterior) e ramo circunflexo."
+   }
+  ],
+  "aorta": [
+   {
+    "tipo": "parte",
+    "nome": "Parte ascendente da aorta",
+    "desc": "Primeiro trecho, que sai do ventrículo esquerdo; dá origem às artérias coronárias direita e esquerda."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Arco da aorta",
+    "desc": "Curva sobre o brônquio principal esquerdo; dá, nesta ordem, o tronco braquiocefálico, a carótida comum esquerda e a subclávia esquerda."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Parte descendente da aorta",
+    "desc": "Continua o arco para baixo, à esquerda da coluna; divide-se em parte torácica e abdominal."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Parte torácica da aorta",
+    "desc": "Trecho do tórax, no mediastino posterior; dá artérias intercostais posteriores, brônquicas e esofágicas."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Parte abdominal da aorta",
+    "desc": "Do hiato aórtico do diafragma (T12) até L4, onde se divide nas artérias ilíacas comuns."
+   }
+  ],
+  "carotida-comum": [
+   {
+    "tipo": "parte",
+    "nome": "Artéria carótida comum direita",
+    "desc": "Ramo do tronco braquiocefálico."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Artéria carótida comum esquerda",
+    "desc": "Segundo ramo do arco da aorta."
+   }
+  ],
+  "arteria-subclavia": [
+   {
+    "tipo": "parte",
+    "nome": "Artéria subclávia direita",
+    "desc": "Ramo do tronco braquiocefálico."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Artéria subclávia esquerda",
+    "desc": "Terceiro ramo do arco da aorta."
+   }
+  ],
+  "tronco-pulmonar": [
+   {
+    "tipo": "parte",
+    "nome": "Artéria pulmonar direita",
+    "desc": "Ramo mais longo; passa sob o arco da aorta até o hilo do pulmão direito."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Artéria pulmonar esquerda",
+    "desc": "Ramo mais curto, até o hilo do pulmão esquerdo."
+   }
+  ],
+  "arterias-iliacas": [
+   {
+    "tipo": "parte",
+    "nome": "Artéria ilíaca comum",
+    "desc": "Ramo terminal da aorta (em L4); divide-se em ilíaca interna e externa na frente da articulação sacroilíaca."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Artéria ilíaca interna",
+    "desc": "Irriga as vísceras pélvicas, o períneo e a região glútea."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Artéria ilíaca externa",
+    "desc": "Passa sob o ligamento inguinal e passa a se chamar artéria femoral."
+   }
+  ],
+  "traqueia": [
+   {
+    "tipo": "camada",
+    "nome": "Músculo traqueal",
+    "desc": "Músculo liso na parede posterior (membranácea), unindo as pontas dos anéis em C; contrai na tosse."
+   },
+   {
+    "tipo": "camada",
+    "nome": "Ligamentos anulares",
+    "desc": "Faixas de tecido fibroelástico que unem um anel cartilagíneo ao seguinte e dão flexibilidade à traqueia."
+   }
+  ],
+  "bronquios": [
+   {
+    "tipo": "parte",
+    "nome": "Brônquios segmentares",
+    "desc": "Ramos dos brônquios lobares, um para cada segmento broncopulmonar (10 no pulmão direito e 8 a 10 no esquerdo)."
+   }
+  ],
+  "pulmao-direito": [
+   {
+    "tipo": "fossa",
+    "nome": "Face costal",
+    "desc": "Face lateral, ampla e convexa, voltada para as costelas."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Face mediastinal",
+    "desc": "Face medial, voltada para o mediastino; nela fica o hilo pulmonar."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Face diafragmática",
+    "desc": "Base côncava, apoiada na cúpula do diafragma."
+   }
+  ],
+  "pulmao-esquerdo": [
+   {
+    "tipo": "fossa",
+    "nome": "Face costal",
+    "desc": "Face lateral, ampla e convexa, voltada para as costelas."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Face mediastinal",
+    "desc": "Face medial, com o hilo e a impressão cardíaca, mais profunda que a do pulmão direito."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Face diafragmática",
+    "desc": "Base côncava, apoiada na cúpula do diafragma."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Impressão cardíaca",
+    "desc": "Depressão na face mediastinal onde o coração se apoia; continua na incisura cardíaca da margem anterior."
+   }
+  ],
+  "cavidade-oral": [
+   {
+    "tipo": "parte",
+    "nome": "Palato duro",
+    "desc": "Dois terços anteriores do teto da boca, com base óssea (processos palatinos das maxilas e lâminas horizontais dos palatinos)."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Palato mole",
+    "desc": "Terço posterior, muscular e móvel, terminando na úvula; eleva-se na deglutição e fecha a nasofaringe."
+   }
+  ],
+  "esofago": [
+   {
+    "tipo": "parte",
+    "nome": "Parte cervical",
+    "desc": "Do fim da faringe (C6) até a entrada do tórax, atrás da traqueia."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Parte torácica",
+    "desc": "No mediastino posterior, atrás do átrio esquerdo; a mais longa."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Parte abdominal",
+    "desc": "Curto trecho após o hiato esofágico do diafragma (T10), até a cárdia do estômago."
+   }
+  ],
+  "reto": [
+   {
+    "tipo": "parte",
+    "nome": "Canal anal",
+    "desc": "Últimos 3–4 cm do intestino, abaixo do músculo levantador do ânus, com os esfíncteres interno (liso) e externo (estriado)."
+   }
+  ],
+  "figado": [
+   {
+    "tipo": "fossa",
+    "nome": "Face diafragmática",
+    "desc": "Face lisa, convexa, voltada para cima e para a frente, contra o diafragma; o ligamento falciforme a divide em lobos direito e esquerdo."
+   },
+   {
+    "tipo": "fossa",
+    "nome": "Face visceral",
+    "desc": "Face inferior, em contato com estômago, duodeno, colo e rim direito; nela ficam a porta do fígado, a vesícula e os lobos quadrado e caudado."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Ligamento falciforme",
+    "desc": "Prega de peritônio que prende o fígado à parede anterior do abdome e ao diafragma."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Ligamento redondo do fígado",
+    "desc": "Cordão fibroso na margem livre do ligamento falciforme; é o resto da veia umbilical do feto."
+   }
+  ],
+  "pancreas": [
+   {
+    "tipo": "parte",
+    "nome": "Colo do pâncreas",
+    "desc": "Parte estreita entre cabeça e corpo, à frente da veia porta e dos vasos mesentéricos superiores."
+   }
+  ],
+  "lingua": [
+   {
+    "tipo": "parte",
+    "nome": "Corpo da língua",
+    "desc": "Dois terços anteriores, móveis, na cavidade oral; separado da raiz pelo sulco terminal em V."
+   }
+  ],
+  "faringe": [
+   {
+    "tipo": "ostio",
+    "nome": "Óstio faríngeo da tuba auditiva",
+    "desc": "Abertura na parede lateral da nasofaringe que comunica com a orelha média e iguala a pressão do tímpano."
+   }
+  ],
+  "vias-biliares": [
+   {
+    "tipo": "parte",
+    "nome": "Ducto hepático comum",
+    "desc": "União dos ductos hepáticos direito e esquerdo; junta-se ao ducto cístico para formar o colédoco."
+   }
+  ],
+  "penis": [
+   {
+    "tipo": "parte",
+    "nome": "Raiz do pênis",
+    "desc": "Parte fixa, no períneo: os dois ramos (ramos dos corpos cavernosos, presos aos ramos isquiopúbicos) e o bulbo do pênis."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Corpo do pênis",
+    "desc": "Parte livre e pendente, formada pelos dois corpos cavernosos e pelo corpo esponjoso."
+   },
+   {
+    "tipo": "parte",
+    "nome": "Prepúcio do pênis",
+    "desc": "Prega dupla de pele que cobre a glande."
+   }
+  ]
+ }
+}

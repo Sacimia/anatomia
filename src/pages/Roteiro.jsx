@@ -230,7 +230,10 @@ export default function Roteiro() {
                               {i.n}
                             </button>
                             {i.f && (
-                              <Link className="roteiro-ficha" to={`/estrutura/${i.f}`}>
+                              <Link
+                                className="roteiro-ficha"
+                                to={`/estrutura/${i.f}${i.a ? `?ac=${encodeURIComponent(i.a)}` : ""}`}
+                              >
                                 ficha
                               </Link>
                             )}

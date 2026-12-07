@@ -29,6 +29,7 @@ import { organizarArticular } from "./articular";
 import { organizarCardiovascular } from "./cardiovascular-completo";
 import { organizarRespiratorio, organizarDigestorio, organizarEndocrino } from "./orgaos";
 import ladosDoModelo from "../lados.json";
+import extrasRoteiro from "./roteiro.json";
 
 /** Peças reais do esqueleto que passam a ser mostradas pelo sistema articular. */
 const DO_ARTICULAR = new Set([
@@ -53,9 +54,19 @@ const POR_SISTEMA = {
   tegumentar: [...tegumentar, ...tegumentarExtra],
 };
 
-const brutas = Object.entries(POR_SISTEMA).flatMap(([sistema, lista]) =>
-  lista.map((e) => ({ ...e, sistema, tipo: e.tipo || "estrutura" })),
-);
+const brutas = [
+  ...Object.entries(POR_SISTEMA).flatMap(([sistema, lista]) =>
+    lista.map((e) => ({ ...e, sistema, tipo: e.tipo || "estrutura" })),
+  ),
+  // fichas novas do roteiro prático (o campo "partes" diz o que acende no 3D)
+  ...extrasRoteiro.fichas.map((e) => ({ ...e, tipo: e.tipo || "estrutura" })),
+];
+
+// acidentes e partes do roteiro prático que faltavam nas fichas existentes
+for (const e of brutas) {
+  const extras = extrasRoteiro.acidentes[e.id];
+  if (extras) e.acidentes = [...(e.acidentes || []), ...extras];
+}
 
 const porId = Object.fromEntries(brutas.map((e) => [e.id, e]));
 
@@ -74,7 +85,9 @@ function nosDe(id, visitados = new Set()) {
   if (!e) return [];
   // articulação: os ossos que a formam + as suas peças (cápsula, ligamentos...)
   const partes =
-    e.tipo === "articulacao" ? [...e.ossos, ...(FILHOS[id] || [])] : FILHOS[id] || [];
+    e.tipo === "articulacao"
+      ? [...e.ossos, ...(FILHOS[id] || [])]
+      : [...(FILHOS[id] || []), ...(e.partes || [])];
   const nos = [...new Set(partes.flatMap((p) => nosDe(p, visitados)))];
   // ossos sem malha (cóccix, ossículos) mostram o osso vizinho de referência
   if (!nos.length && e.referencia) return nosDe(e.referencia, new Set());

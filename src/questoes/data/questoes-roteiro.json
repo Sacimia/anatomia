@@ -213,7 +213,7 @@
    "Roteiro prático",
    "Tipos de ossos"
   ],
-  "ficha": null,
+  "ficha": "classificacao-dos-ossos",
   "id": 90006,
   "ex": [
    "Resposta: Osso longo (Classificação dos ossos pela forma). Faz parte de: Classificação dos ossos pela forma.",
@@ -245,7 +245,7 @@
    "Roteiro prático",
    "Tipos de ossos"
   ],
-  "ficha": null,
+  "ficha": "classificacao-dos-ossos",
   "id": 90007,
   "ex": [
    "Resposta: Osso curto (Classificação dos ossos pela forma). Faz parte de: Classificação dos ossos pela forma.",
@@ -277,7 +277,7 @@
    "Roteiro prático",
    "Tipos de ossos"
   ],
-  "ficha": null,
+  "ficha": "classificacao-dos-ossos",
   "id": 90008,
   "ex": [
    "Forma complexa que não se encaixa nas outras (ex.: vértebras, esfenoide).",
@@ -309,7 +309,7 @@
    "Roteiro prático",
    "Tipos de ossos"
   ],
-  "ficha": null,
+  "ficha": "classificacao-dos-ossos",
   "id": 90009,
   "ex": [
    "Resposta: Osso irregular (Classificação dos ossos pela forma). Faz parte de: Classificação dos ossos pela forma.",
@@ -341,7 +341,7 @@
    "Roteiro prático",
    "Tipos de ossos"
   ],
-  "ficha": null,
+  "ficha": "classificacao-dos-ossos",
   "id": 90010,
   "ex": [
    "Resposta: Osso plano (Classificação dos ossos pela forma). Faz parte de: Classificação dos ossos pela forma.",
@@ -373,7 +373,7 @@
    "Roteiro prático",
    "Tipos de ossos"
   ],
-  "ficha": null,
+  "ficha": "classificacao-dos-ossos",
   "id": 90011,
   "ex": [
    "Fino e achatado, com duas lâminas de osso compacto (díploe no meio) (ex.: parietal, esterno, escápula).",
@@ -405,7 +405,7 @@
    "Roteiro prático",
    "Tipos de ossos"
   ],
-  "ficha": null,
+  "ficha": "classificacao-dos-ossos",
   "id": 90012,
   "ex": [
    "Comprimento maior que a largura, com diáfise e duas epífises (ex.: fêmur, úmero, falanges).",
@@ -437,7 +437,7 @@
    "Roteiro prático",
    "Tipos de ossos"
   ],
-  "ficha": null,
+  "ficha": "classificacao-dos-ossos",
   "id": 90013,
   "ex": [
    "Desenvolve-se dentro de um tendão, protegendo-o do atrito (ex.: patela, pisiforme).",
@@ -469,7 +469,7 @@
    "Roteiro prático",
    "Estrutura do osso"
   ],
-  "ficha": null,
+  "ficha": "estrutura-do-osso",
   "id": 90014,
   "ex": [
    "Cicatriz óssea que fica quando a cartilagem epifisial se ossifica, no fim do crescimento.",
@@ -501,7 +501,7 @@
    "Roteiro prático",
    "Estrutura do osso"
   ],
-  "ficha": null,
+  "ficha": "estrutura-do-osso",
   "id": 90015,
   "ex": [
    "Placa de cartilagem hialina na metáfise responsável pelo crescimento em comprimento; fraturas nela podem encurtar o membro.",
@@ -533,7 +533,7 @@
    "Roteiro prático",
    "Estrutura do osso"
   ],
-  "ficha": null,
+  "ficha": "estrutura-do-osso",
   "id": 90016,
   "ex": [
    "Rede de trabéculas ósseas com medula vermelha nos espaços; predomina nas epífises e nos ossos curtos.",
@@ -565,7 +565,7 @@
    "Roteiro prático",
    "Estrutura do osso"
   ],
-  "ficha": null,
+  "ficha": "estrutura-do-osso",
   "id": 90017,
   "ex": [
    "Cicatriz óssea que fica quando a cartilagem epifisial se ossifica, no fim do crescimento.",
@@ -597,7 +597,7 @@
    "Roteiro prático",
    "Estrutura do osso"
   ],
-  "ficha": null,
+  "ficha": "estrutura-do-osso",
   "id": 90018,
   "ex": [
    "Rede de trabéculas ósseas com medula vermelha nos espaços; predomina nas epífises e nos ossos curtos.",
@@ -629,7 +629,7 @@
    "Roteiro prático",
    "Estrutura do osso"
   ],
-  "ficha": null,
+  "ficha": "estrutura-do-osso",
   "id": 90019,
   "ex": [
    "Placa de cartilagem hialina na metáfise responsável pelo crescimento em comprimento; fraturas nela podem encurtar o membro.",
@@ -661,7 +661,7 @@
    "Roteiro prático",
    "Estrutura do osso"
   ],
-  "ficha": null,
+  "ficha": "estrutura-do-osso",
   "id": 90020,
   "ex": [
    "Tecido ósseo denso, organizado em ósteons (sistemas de Havers); forma a parede da diáfise e a casca dos ossos.",
@@ -693,7 +693,7 @@
    "Roteiro prático",
    "Estrutura do osso"
   ],
-  "ficha": null,
+  "ficha": "estrutura-do-osso",
   "id": 90021,
   "ex": [
    "Resposta: Metáfise (Estrutura do osso). Faz parte de: Estrutura do osso.",
@@ -949,7 +949,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90029,
   "ex": [
    "Elevação linear, mais discreta que a crista (ex.: linha para o sóleo da tíbia).",
@@ -981,7 +981,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90030,
   "ex": [
    "Resposta: Colo (Acidentes ósseos (nomenclatura)). Faz parte de: Acidentes ósseos (nomenclatura).",
@@ -1013,7 +1013,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90031,
   "ex": [
    "Saliência muito grande e rugosa, só no fêmur (trocanter maior e menor).",
@@ -1045,7 +1045,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90032,
   "ex": [
    "Resposta: Fissura (Acidentes ósseos (nomenclatura)). Faz parte de: Acidentes ósseos (nomenclatura).",
@@ -1077,7 +1077,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90033,
   "ex": [
    "Massa principal do osso; nos ossos longos é a diáfise e nas vértebras a parte anterior que suporta peso.",
@@ -1109,7 +1109,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90034,
   "ex": [
    "Resposta: Fossa (Acidentes ósseos (nomenclatura)). Faz parte de: Acidentes ósseos (nomenclatura).",
@@ -1141,7 +1141,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90035,
   "ex": [
    "Projeção em geral, com forma ou direção características (ex.: processo transverso).",
@@ -1173,7 +1173,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90036,
   "ex": [
    "Superfície articular em forma de carretel ou roldana (ex.: tróclea do úmero).",
@@ -1205,7 +1205,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90037,
   "ex": [
    "Elevação alongada e saliente (ex.: crista ilíaca).",
@@ -1237,7 +1237,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90038,
   "ex": [
    "Depressão alongada que acomoda vaso, nervo ou tendão (ex.: sulco do nervo radial).",
@@ -1269,7 +1269,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90039,
   "ex": [
    "Depressão alongada que acomoda vaso, nervo ou tendão (ex.: sulco do nervo radial).",
@@ -1301,7 +1301,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90040,
   "ex": [
    "Extremidade articular grande e arredondada, apoiada num colo (ex.: cabeça do úmero).",
@@ -1333,7 +1333,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90041,
   "ex": [
    "Resposta: Face (Acidentes ósseos (nomenclatura)). Faz parte de: Acidentes ósseos (nomenclatura).",
@@ -1365,7 +1365,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90042,
   "ex": [
    "Entalhe na margem de um osso (ex.: incisura isquiática maior).",
@@ -1397,7 +1397,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90043,
   "ex": [
    "Resposta: Capítulo (Acidentes ósseos (nomenclatura)). Faz parte de: Acidentes ósseos (nomenclatura).",
@@ -1429,7 +1429,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90044,
   "ex": [
    "Superfície articular lisa, plana ou levemente curva.",
@@ -1461,7 +1461,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90045,
   "ex": [
    "Abaulamento do osso (ex.: protuberância occipital externa).",
@@ -1493,7 +1493,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90046,
   "ex": [
    "Resposta: Linha (Acidentes ósseos (nomenclatura)). Faz parte de: Acidentes ósseos (nomenclatura).",
@@ -1525,7 +1525,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90047,
   "ex": [
    "Massa principal do osso; nos ossos longos é a diáfise e nas vértebras a parte anterior que suporta peso.",
@@ -1557,7 +1557,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90048,
   "ex": [
    "Entalhe na margem de um osso (ex.: incisura isquiática maior).",
@@ -1589,7 +1589,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90049,
   "ex": [
    "Furo que atravessa o osso (ex.: forame magno, forame obturado).",
@@ -1621,7 +1621,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90050,
   "ex": [
    "Depressão alongada que acomoda vaso, nervo ou tendão (ex.: sulco do nervo radial).",
@@ -1653,7 +1653,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90051,
   "ex": [
    "Entalhe na margem de um osso (ex.: incisura isquiática maior).",
@@ -1685,7 +1685,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90052,
   "ex": [
    "Resposta: Tuberosidade (túber) (Acidentes ósseos (nomenclatura)). Faz parte de: Acidentes ósseos (nomenclatura).",
@@ -1717,7 +1717,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90053,
   "ex": [
    "Pequena cabeça articular arredondada (ex.: capítulo do úmero).",
@@ -1749,7 +1749,7 @@
    "Roteiro prático",
    "Acidentes ósseos (conceitos)"
   ],
-  "ficha": null,
+  "ficha": "acidentes-osseos",
   "id": 90054,
   "ex": [
    "Fenda estreita entre ossos ou partes de um osso, por onde passam vasos e nervos (ex.: fissura orbital superior).",
@@ -4885,7 +4885,7 @@
    "Roteiro prático",
    "Articulações fibrosas"
   ],
-  "ficha": null,
+  "ficha": "suturas-do-cranio",
   "id": 90152,
   "ex": [
    "Entre os parietais e o occipital, em forma de letra lambda (λ).",
@@ -4917,7 +4917,7 @@
    "Roteiro prático",
    "Articulações fibrosas"
   ],
-  "ficha": null,
+  "ficha": "suturas-do-cranio",
   "id": 90153,
   "ex": [
    "Entre os dois parietais, na linha mediana.",
@@ -4949,7 +4949,7 @@
    "Roteiro prático",
    "Articulações fibrosas"
   ],
-  "ficha": null,
+  "ficha": "suturas-do-cranio",
   "id": 90154,
   "ex": [
    "",
@@ -4981,7 +4981,7 @@
    "Roteiro prático",
    "Articulações fibrosas"
   ],
-  "ficha": null,
+  "ficha": "suturas-do-cranio",
   "id": 90155,
   "ex": [
    "Entre os dois parietais, na linha mediana.",
@@ -5013,7 +5013,7 @@
    "Roteiro prático",
    "Articulações fibrosas"
   ],
-  "ficha": null,
+  "ficha": "suturas-do-cranio",
   "id": 90156,
   "ex": [
    "Entre as duas maxilas, na linha mediana.",
@@ -5045,7 +5045,7 @@
    "Roteiro prático",
    "Articulações fibrosas"
   ],
-  "ficha": null,
+  "ficha": "suturas-do-cranio",
   "id": 90157,
   "ex": [
    "Resposta: Sutura sagital (Suturas do crânio). Faz parte de: Suturas do crânio.",
@@ -5077,7 +5077,7 @@
    "Roteiro prático",
    "Articulações fibrosas"
   ],
-  "ficha": null,
+  "ficha": "suturas-do-cranio",
   "id": 90158,
   "ex": [
    "Entre o frontal e os dois parietais.",
@@ -5109,7 +5109,7 @@
    "Roteiro prático",
    "Articulações fibrosas"
   ],
-  "ficha": null,
+  "ficha": "gonfose",
   "id": 90159,
   "ex": [
    "Margens denteadas que se encaixam como engrenagem (ex.: suturas coronal, sagital e lambdoidea).",
@@ -5141,7 +5141,7 @@
    "Roteiro prático",
    "Articulações fibrosas"
   ],
-  "ficha": null,
+  "ficha": "gonfose",
   "id": 90160,
   "ex": [
    "Resposta: Gonfose (articulações dentoalveolares).",
@@ -5237,7 +5237,7 @@
    "Roteiro prático",
    "Articulações cartilagíneas"
   ],
-  "ficha": null,
+  "ficha": "sincondroses",
   "id": 90163,
   "ex": [
    "",
@@ -5269,7 +5269,7 @@
    "Roteiro prático",
    "Articulações cartilagíneas"
   ],
-  "ficha": null,
+  "ficha": "sincondroses",
   "id": 90164,
   "ex": [
    "Centro gelatinoso, rico em água e proteoglicanos; perde água com a idade.",
@@ -5301,7 +5301,7 @@
    "Roteiro prático",
    "Articulações cartilagíneas"
   ],
-  "ficha": null,
+  "ficha": "sincondroses",
   "id": 90165,
   "ex": [
    "União mediana entre as faces sinfisiais dos dois púbis.",
@@ -5333,7 +5333,7 @@
    "Roteiro prático",
    "Articulações cartilagíneas"
   ],
-  "ficha": null,
+  "ficha": "sincondroses",
   "id": 90166,
   "ex": [
    "Resposta: Sincondrose esternocostal da 1ª costela. Faz parte de: Sincondroses.",
@@ -5685,7 +5685,7 @@
    "Roteiro prático",
    "Articulações sinoviais do membro superior"
   ],
-  "ficha": null,
+  "ficha": "articulacoes-da-mao",
   "id": 90177,
   "ex": [
    "Faixa triangular do processo coracoide ao acrômio; forma o arco coracoacromial.",
@@ -5717,7 +5717,7 @@
    "Roteiro prático",
    "Articulações sinoviais do membro superior"
   ],
-  "ficha": null,
+  "ficha": "articulacoes-da-mao",
   "id": 90178,
   "ex": [
    "Anel de fibrocartilagem na margem da cavidade glenoidal, que aprofunda a 'tigela' rasa do ombro.",
@@ -5749,7 +5749,7 @@
    "Roteiro prático",
    "Articulações sinoviais do membro superior"
   ],
-  "ficha": null,
+  "ficha": "articulacoes-da-mao",
   "id": 90179,
   "ex": [
    "",
@@ -5781,7 +5781,7 @@
    "Roteiro prático",
    "Articulações sinoviais do membro superior"
   ],
-  "ficha": null,
+  "ficha": "articulacoes-da-mao",
   "id": 90180,
   "ex": [
    "Entre os ossos do carpo; planas, com pequenos deslizamentos.",
@@ -5941,7 +5941,7 @@
    "Roteiro prático",
    "Articulações sinoviais do membro inferior"
   ],
-  "ficha": null,
+  "ficha": "articulacoes-do-pe",
   "id": 90185,
   "ex": [
    "Resposta: Articulações intertarsais (Articulações do pé). Faz parte de: Articulações do pé.",
@@ -5973,7 +5973,7 @@
    "Roteiro prático",
    "Articulações sinoviais do membro inferior"
   ],
-  "ficha": null,
+  "ficha": "articulacoes-do-pe",
   "id": 90186,
   "ex": [
    "Articulação entre as faces auriculares do sacro e do ílio, que transmite o peso do tronco à pelve.",
@@ -6005,7 +6005,7 @@
    "Roteiro prático",
    "Articulações sinoviais do membro inferior"
   ],
-  "ficha": null,
+  "ficha": "articulacoes-do-pe",
   "id": 90187,
   "ex": [
    "Resposta: Articulações metatarsofalângicas (Articulações do pé). Faz parte de: Articulações do pé.",
@@ -6037,7 +6037,7 @@
    "Roteiro prático",
    "Articulações sinoviais do membro inferior"
   ],
-  "ficha": null,
+  "ficha": "articulacoes-do-pe",
   "id": 90188,
   "ex": [
    "Entre cuneiformes e cuboide e as bases dos metatarsais; planas.",
@@ -6069,7 +6069,7 @@
    "Roteiro prático",
    "Músculo esquelético típico"
   ],
-  "ficha": null,
+  "ficha": "musculo-esqueletico-estrutura",
   "id": 90189,
   "ex": [
    "Parte carnosa, avermelhada, formada pelas fibras musculares que se contraem.",
@@ -6101,7 +6101,7 @@
    "Roteiro prático",
    "Músculo esquelético típico"
   ],
-  "ficha": null,
+  "ficha": "musculo-esqueletico-estrutura",
   "id": 90190,
   "ex": [
    "Resposta: Aponeurose (Músculo esquelético: partes). Faz parte de: Músculo esquelético: partes.",
@@ -6773,7 +6773,7 @@
    "Roteiro prático",
    "Membro inferior"
   ],
-  "ficha": null,
+  "ficha": "triceps-sural",
   "id": 90211,
   "ex": [
    "Conjunto do músculo ilíaco e do psoas maior, com inserção comum no trocanter menor do fêmur; o principal flexor do quadril.",
@@ -6933,7 +6933,7 @@
    "Roteiro prático",
    "Coração"
   ],
-  "ficha": null,
+  "ficha": "pericardio",
   "id": 90216,
   "ex": [
    "Recebe as veias cavas e o seio coronário; tem a fossa oval no septo.",
@@ -8821,7 +8821,7 @@
    "Roteiro prático",
    "Intestinos"
   ],
-  "ficha": null,
+  "ficha": "mesenterio",
   "id": 90275,
   "ex": [
    "Resposta: Mesentério.",
@@ -9045,7 +9045,7 @@
    "Roteiro prático",
    "Intestinos"
   ],
-  "ficha": null,
+  "ficha": "colo-apendices-omentais",
   "id": 90282,
   "ex": [
    "Alça em forma de S da fossa ilíaca esquerda até o reto (S3), com mesocolo sigmoide.",
@@ -9621,7 +9621,7 @@
    "Roteiro prático",
    "Nariz e seios"
   ],
-  "ficha": null,
+  "ficha": "cavidade-nasal",
   "id": 90300,
   "ex": [
    "Resposta: Vestíbulo do nariz. Faz parte de: Cavidade nasal.",
@@ -9653,7 +9653,7 @@
    "Roteiro prático",
    "Nariz e seios"
   ],
-  "ficha": null,
+  "ficha": "cavidade-nasal",
   "id": 90301,
   "ex": [
    "Lâmina do etmoide; abaixo dela fica o meato médio.",
@@ -9685,7 +9685,7 @@
    "Roteiro prático",
    "Nariz e seios"
   ],
-  "ficha": null,
+  "ficha": "cavidade-nasal",
   "id": 90302,
   "ex": [
    "Abaixo da concha superior; drenam as células etmoidais posteriores.",
@@ -9781,7 +9781,7 @@
    "Roteiro prático",
    "Nariz e seios"
   ],
-  "ficha": null,
+  "ficha": "cavidade-nasal",
   "id": 90305,
   "ex": [
    "Resposta: Concha nasal média. Faz parte de: Cavidade nasal.",
@@ -9813,7 +9813,7 @@
    "Roteiro prático",
    "Nariz e seios"
   ],
-  "ficha": null,
+  "ficha": "cavidade-nasal",
   "id": 90306,
   "ex": [
    "Resposta: Meato nasal médio. Faz parte de: Cavidade nasal.",
@@ -10133,7 +10133,7 @@
    "Roteiro prático",
    "Faringe e laringe"
   ],
-  "ficha": null,
+  "ficha": "cavidade-da-laringe",
   "id": 90316,
   "ex": [
    "",
@@ -10165,7 +10165,7 @@
    "Roteiro prático",
    "Faringe e laringe"
   ],
-  "ficha": null,
+  "ficha": "cavidade-da-laringe",
   "id": 90317,
   "ex": [
    "",
@@ -10197,7 +10197,7 @@
    "Roteiro prático",
    "Faringe e laringe"
   ],
-  "ficha": null,
+  "ficha": "cavidade-da-laringe",
   "id": 90318,
   "ex": [
    "Cartilagem elástica em forma de folha atrás da raiz da língua; dobra-se sobre a entrada da laringe ao engolir.",
@@ -10229,7 +10229,7 @@
    "Roteiro prático",
    "Faringe e laringe"
   ],
-  "ficha": null,
+  "ficha": "cavidade-da-laringe",
   "id": 90319,
   "ex": [
    "Parte superior, do ádito até as pregas vestibulares.",

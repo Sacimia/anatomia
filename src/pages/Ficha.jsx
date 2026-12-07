@@ -1,7 +1,7 @@
 // Ficha completa de uma estrutura, grupo ou articulação.
 
 import { useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import Cena from "../three/Cena";
 import SistemaModelo from "../three/SistemaModelo";
 import Carregando from "../components/Carregando";
@@ -212,6 +212,8 @@ const TEXTO_ANIMACAO = {
 
 export default function Ficha() {
   const { id } = useParams();
+  const [busca] = useSearchParams();
+  const acidentePedido = busca.get("ac"); // vindo do roteiro: destaca este acidente
   const e = ESTRUTURA_POR_ID[id];
   const { anotacoes, anotar, favoritas, alternarFavorita } = useAtlas();
 
@@ -479,6 +481,7 @@ export default function Ficha() {
                 acidentes={e.acidentes}
                 ativo={marcador}
                 aoEscolher={setMarcador}
+                destaque={acidentePedido}
               />
             </Secao>
           )}

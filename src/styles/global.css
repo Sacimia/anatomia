@@ -2803,3 +2803,9 @@ button.acidente-nome:hover {
     grid-row: 2;
   }
 }
+
+.acidentes li.destaque {
+  background: color-mix(in srgb, var(--acento) 14%, transparent);
+  outline: 2px solid var(--acento-claro);
+  border-radius: 4px;
+}
