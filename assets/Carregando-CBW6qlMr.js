@@ -1,0 +1,1 @@
+import{h as e}from"./SistemaModelo-BSelPpAq.js";import{r as t}from"./index-BMZmM8s2.js";var n=t();function r(){let{active:t,progress:r}=e();return t?(0,n.jsxs)(`div`,{className:`carregando`,children:[`Carregando modelos 3D… `,Math.round(r),`%`]}):null}export{r as t};
