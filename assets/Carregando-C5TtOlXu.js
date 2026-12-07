@@ -1,0 +1,1 @@
+import{h as e}from"./SistemaModelo-Dmo4wdsI.js";import{r as t}from"./index-CZGS8qjO.js";var n=t();function r(){let{active:t,progress:r}=e();return t?(0,n.jsxs)(`div`,{className:`carregando`,children:[`Carregando modelos 3D… `,Math.round(r),`%`]}):null}export{r as t};

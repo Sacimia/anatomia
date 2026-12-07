@@ -1,0 +1,1 @@
+import{r as e}from"./index-CZGS8qjO.js";var t=e();function n({opcoes:e,valor:n,onChange:r}){return(0,t.jsx)(`div`,{className:`chips`,role:`radiogroup`,children:e.map(([e,i])=>(0,t.jsx)(`button`,{role:`radio`,"aria-checked":n===e,className:`chip`+(n===e?` on`:``),onClick:()=>r(e),children:i},e))})}export{n as t};
