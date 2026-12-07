@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3ede1" />
+    <!-- Segurança: só carrega o que é do próprio site (bloqueia scripts injetados) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-pXhDnSW0kDgHBg2RKWrD7TYbcXtzAM/RRSsQwc5DXKM=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://commons.wikimedia.org https://upload.wikimedia.org; connect-src 'self'; worker-src 'self' blob:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="author" content="Sacimia" />
+    <meta name="copyright" content="© 2026 Sacimia. Todos os direitos reservados." />
+    <!-- Pedido para robôs de IA não usarem o conteúdo (respeitado só por quem segue a convenção) -->
+    <meta name="robots" content="noai, noimageai" />
+    <meta
+      name="description"
+      content="Atlas anatômico humano em 3D para estudo universitário: sistemas do corpo, cortes, fichas das estruturas, questões e animações."
+    />
+    <title>Atlas Anatômico Humano</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫀</text></svg>" />
+    <link rel="stylesheet" href="css/estilo.css" />
+    <!-- three.js fica na pasta js/vendor: o site funciona sem internet externa -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./js/vendor/three/three.module.js",
+          "three/addons/": "./js/vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="topo">
+      <a class="marca" href="#/">
+        <span class="marca-icone"><svg viewBox="0 0 40 40" aria-hidden="true">
+  <circle cx="20" cy="20" r="19" fill="var(--acento)"/>
+  <path d="M20 30c-6-4.2-10-7.8-10-12.2 0-3 2.3-5.3 5.1-5.3 2 0 3.7 1.1 4.9 2.8 1.2-1.7 2.9-2.8 4.9-2.8 2.8 0 5.1 2.3 5.1 5.3 0 4.4-4 8-10 12.2z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M12 20h4l2-3 3 6 2-3h5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></span>
+        <span>
+          <b>Atlas Anatômico</b>
+          <small>anatomia humana em 3D</small>
+        </span>
+      </a>
+      <button class="menu-botao" id="menu-botao" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu">
+        <a href="#/atlas">Atlas 3D</a>
+        <a href="#/estruturas">Estruturas</a>
+        <a href="#/sistemas">Sistemas</a>
+        <div class="submenu">
+          <button class="submenu-botao" aria-haspopup="true">Estudar ▾</button>
+          <div class="submenu-lista">
+            <a href="#/roteiro">Roteiro prático</a>
+            <a href="#/questoes">Questões</a>
+            <a href="#/simulado">Simulado</a>
+            <a href="#/flashcards">Flashcards</a>
+            <a href="#/quiz">Quiz 3D</a>
+            <a href="#/progresso">Meu progresso</a>
+          </div>
+        </div>
+        <div class="submenu">
+          <button class="submenu-botao" aria-haspopup="true">Animações ▾</button>
+          <div class="submenu-lista">
+            <a href="#/coracao">Coração em ação</a>
+            <a href="#/nefron">Néfron em ação</a>
+            <a href="#/respiracao">Respiração em ação</a>
+          </div>
+        </div>
+        <a href="#/creditos">Créditos</a>
+      </nav>
+      <button class="tema-botao" id="tema-botao" title="Modo claro/escuro" aria-label="Alternar tema">☾</button>
+    </header>
+
+    <main id="app" tabindex="-1">
+      <p class="carregando">Carregando…</p>
+    </main>
+
+    <footer class="rodape">
+      <p>
+        Feito por <b>Sacimia</b>, estudante de Engenharia Biomédica (UFU) ·
+        <a href="https://github.com/Sacimia" target="_blank" rel="noreferrer">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/sacimia" target="_blank" rel="noreferrer">LinkedIn</a>
+      </p>
+      <p class="rodape-licenca">
+        © 2026 Sacimia. Código, fichas, questões e ilustrações: todos os direitos reservados.
+        <a href="#/creditos">Licenças</a>.<br />
+        Modelos 3D: BodyParts3D © 2008 Life Science Integrated Database Center, licença CC BY-SA
+        2.1 JP. Material de estudo; não substitui livros-texto nem a orientação docente.
+      </p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
