@@ -3,6 +3,7 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { NavLink, Route, Routes, useLocation } from "react-router-dom";
 import Marca from "./components/Marca";
+import { alternarModoRoteiro, escutarCodigo, modoRoteiroLigado } from "./lib/modoRoteiro";
 
 // Cada página é carregada só quando aberta (o three.js não pesa na primeira visita)
 const Inicio = lazy(() => import("./pages/Inicio"));
@@ -19,6 +20,7 @@ const Coracao = lazy(() => import("./pages/Coracao"));
 const Prova = lazy(() => import("./pages/Prova"));
 const Nefron = lazy(() => import("./pages/Nefron"));
 const Respiracao = lazy(() => import("./pages/Respiracao"));
+const Roteiro = lazy(() => import("./pages/Roteiro"));
 
 const MENU = [
   ["/atlas", "Atlas 3D"],
@@ -27,6 +29,7 @@ const MENU = [
   ["/coracao", "Coração"],
   ["/nefron", "Néfron"],
   ["/respiracao", "Respiração"],
+  ["/roteiro", "Roteiro"],
   ["/questoes", "Questões"],
   ["/quiz", "Quiz 3D"],
   ["/prova", "Prova"],
@@ -85,6 +88,23 @@ export default function App() {
           : null,
     );
 
+  // código secreto ↑ ↑ ↓ ↓ ← → ← → B A: liga/desliga o modo roteiro
+  const [aviso, setAviso] = useState(null);
+  useEffect(
+    () =>
+      escutarCodigo(() => {
+        const ligado = alternarModoRoteiro();
+        setAviso(
+          ligado
+            ? "🎮 Modo roteiro ligado: Questões agora usa só o roteiro prático."
+            : "Modo roteiro desligado: de volta a todas as questões.",
+        );
+        // o banco de questões é montado ao carregar; recarrega para valer já
+        setTimeout(() => window.location.reload(), 1600);
+      }),
+    [],
+  );
+
   // volta ao topo ao trocar de página
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -124,6 +144,12 @@ export default function App() {
             {menuAberto ? "✕" : "☰"}
           </button>
 
+          {modoRoteiroLigado() && (
+            <NavLink to="/roteiro" className="selo-roteiro" title="Modo roteiro ligado">
+              📋 Roteiro
+            </NavLink>
+          )}
+
           <button
             className="botao-tema"
             onClick={alternar}
@@ -151,9 +177,16 @@ export default function App() {
           <Route path="/respiracao" element={<Respiracao />} />
           <Route path="/revisao" element={<Revisao />} />
           <Route path="/creditos" element={<Creditos />} />
+          <Route path="/roteiro" element={<Roteiro />} />
           <Route path="*" element={<div className="vazio">Página não encontrada.</div>} />
         </Routes>
       </Suspense>
+
+      {aviso && (
+        <div className="aviso-flutuante" role="status">
+          {aviso}
+        </div>
+      )}
 
       <footer className="rodape">
         Modelos 3D: BodyParts3D © 2008 Life Science Integrated Database Center, licença CC

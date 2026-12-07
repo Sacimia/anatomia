@@ -47,6 +47,9 @@ export default function Inicio() {
             <Link className="btn" to="/revisao">
               Revisar com cartões
             </Link>
+            <Link className="btn" to="/roteiro">
+              📋 Roteiro prático (prova)
+            </Link>
           </div>
 
           <div className="numeros">

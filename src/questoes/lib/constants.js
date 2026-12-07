@@ -7,19 +7,28 @@ import sistemas from "../data/sistemas.json";
 import regioes from "../data/regioes.json";
 import atlas from "../data/atlas.json";
 import sinonimos from "../data/sinonimos.json";
+import questoesRoteiro from "../data/questoes-roteiro.json";
+import { modoRoteiroLigado } from "../../lib/modoRoteiro";
 
 /** Origem de cada questão: banco original, novas curadas ou geradas das fichas do atlas. */
 export const ORIGENS = {
   banco: "Banco original",
   novas: "Novas questões",
   atlas: "Geradas das fichas do atlas",
+  roteiro: "Roteiro prático",
 };
 
-export const Q = [
-  ...questoesBanco.map((q) => ({ ...q, origem: "banco" })),
-  ...questoesNovas.map((q) => ({ ...q, origem: "novas" })),
-  ...questoesAtlas.map((q) => ({ ...q, origem: "atlas" })),
-];
+const doRoteiro = questoesRoteiro.map((q) => ({ ...q, origem: "roteiro" }));
+
+/** No modo roteiro (código secreto) só entram as questões do roteiro prático. */
+export const Q = modoRoteiroLigado()
+  ? doRoteiro
+  : [
+      ...questoesBanco.map((q) => ({ ...q, origem: "banco" })),
+      ...questoesNovas.map((q) => ({ ...q, origem: "novas" })),
+      ...questoesAtlas.map((q) => ({ ...q, origem: "atlas" })),
+      ...doRoteiro,
+    ];
 export const SYSTEMS = sistemas;
 export const REGIONS = regioes;
 export const ATLAS = atlas;

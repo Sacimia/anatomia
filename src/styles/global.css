@@ -2673,3 +2673,133 @@ button.acidente-nome:hover {
 .resp-geracao small {
   color: var(--mut, #777);
 }
+
+/* ================= roteiro prático ================= */
+
+.roteiro-barra {
+  display: grid;
+  grid-template-columns: minmax(150px, 220px) 1fr 52px;
+  gap: 10px;
+  align-items: center;
+  margin: 6px 0;
+}
+
+.link-botao {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--tinta);
+  text-align: left;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--linha);
+  text-underline-offset: 3px;
+}
+
+.roteiro-sistema {
+  margin-bottom: 12px;
+  padding: 12px 16px;
+}
+
+.roteiro-titulo {
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--tinta);
+  cursor: pointer;
+}
+
+.roteiro-grupo {
+  margin: 16px 0 6px;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--tinta-3);
+}
+
+.roteiro-itens {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 2 300px;
+  column-gap: 24px;
+}
+
+.roteiro-itens li {
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--linha);
+  break-inside: avoid;
+  font-size: 0.95rem;
+}
+
+.roteiro-item {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.roteiro-item input {
+  margin-top: 4px;
+  accent-color: var(--acento);
+}
+
+.roteiro-nome {
+  flex: 1;
+  text-decoration: none;
+}
+
+.roteiro-itens li.feito .roteiro-nome {
+  color: var(--tinta-3);
+  text-decoration: line-through;
+}
+
+.roteiro-ficha {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.roteiro-desc {
+  margin: 4px 0 4px 24px;
+  font-size: 0.88rem;
+  color: var(--tinta-2);
+}
+
+.selo-roteiro {
+  padding: 5px 10px;
+  border-radius: 99px;
+  background: var(--acento);
+  color: var(--papel) !important;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.aviso-flutuante {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  max-width: min(560px, 92vw);
+  background: var(--tinta);
+  color: var(--papel);
+  padding: 12px 18px;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.25);
+  z-index: 200;
+}
+
+@media (max-width: 700px) {
+  .roteiro-barra {
+    grid-template-columns: 1fr 60px;
+  }
+  .roteiro-barra .barra {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
