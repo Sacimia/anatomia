@@ -3144,3 +3144,40 @@ button.acidente-nome:hover {
   padding-left: 14px;
   font-size: 13.5px;
 }
+
+/* ================= orelha ================= */
+.orelha-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 18px;
+  align-items: start;
+}
+.orelha-svg {
+  padding: 6px;
+  overflow: hidden;
+}
+.orelha-svg svg,
+.esquema-orelha svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.esquema-orelha svg {
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+}
+.orelha-info {
+  position: sticky;
+  top: 84px;
+}
+.orelha-info h2 {
+  font-size: 1.5rem;
+}
+@media (max-width: 900px) {
+  .orelha-layout {
+    grid-template-columns: 1fr;
+  }
+  .orelha-info {
+    position: static;
+  }
+}

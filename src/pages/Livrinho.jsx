@@ -11,12 +11,24 @@ import { captura } from "../three/captura";
 import * as THREE from "three";
 import { nosDaFicha } from "../data/estruturas";
 import { SISTEMA_POR_ID } from "../data/sistemas";
-import { lerPdf } from "../lib/prova/extrair";
+import { lerPdf, prepararImagem } from "../lib/prova/extrair";
+import { lerTextoDaImagem } from "../lib/livrinho/ocr";
+import { criarPlanosDeCorte } from "../three/tampas";
 import { vistaDaFicha, ladoInicial } from "../lib/vistaDaFicha";
 import { entradasDoRoteiro, entradasDoTexto } from "../lib/livrinho/entradas";
 import { modoRoteiroLigado } from "../lib/modoRoteiro";
 import { CENTRO_DO_CORPO } from "../lib/modelos";
 import { temIlustracaoOssiculo, imagemOssiculos } from "../components/Ossiculos";
+import { temEsquemaDaOrelha, imagemDoEsquemaDaOrelha } from "../components/EsquemaOrelha";
+
+/** Vistas extras de cada estrutura, além da figura completa. */
+const VISTAS_EXTRAS = [
+  ["isolado", "Isolado", null],
+  ["transversal", "Corte transversal", "superior"],
+  ["sagital", "Corte sagital", "lateral-direita"],
+  ["coronal", "Corte coronal", "anterior"],
+];
+const ESCALA_DO_EIXO = { sagital: ["x", 0.34], coronal: ["z", 0.16], transversal: ["y", 0.84] };
 
 const NOME_DA_VISTA = {
   anterior: "vista anterior",
@@ -37,10 +49,45 @@ const proximoQuadro = () => new Promise((ok) => requestAnimationFrame(() => ok()
 const esperar = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
 /** A mesma composição de modelos da ficha (estrutura em destaque e contexto). */
-function FiguraDaFicha({ e, destaque }) {
+function FiguraDaFicha({ e, destaque, modo = "completo", planos = null }) {
   const chave = JSON.stringify(destaque);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const selecionada = useMemo(() => destaque, [chave]);
+  if (modo === "isolado") {
+    // só a estrutura, sem o resto do corpo
+    return e.sistema === "articular" ? (
+      <>
+        <SistemaModelo sistema="articular" selecionada={selecionada} isolar />
+        <SistemaModelo sistema="esqueletico" comArticular selecionada={selecionada} isolar />
+      </>
+    ) : (
+      <SistemaModelo sistema={e.sistema} selecionada={selecionada} isolar sexo={e.sexo || null} />
+    );
+  }
+  if (planos) {
+    // corte: peças opacas, com a face cortada preenchida (tampas)
+    return (
+      <>
+        <SistemaModelo
+          sistema={e.sistema}
+          selecionada={selecionada}
+          planoDeCorte={planos}
+          tampas
+          realceForte
+          sexo={e.sexo || null}
+        />
+        {e.sistema !== "esqueletico" && (
+          <SistemaModelo
+            sistema="esqueletico"
+            comArticular={e.sistema === "articular"}
+            planoDeCorte={planos}
+            tampas
+            selecionada={e.sistema === "articular" ? selecionada : null}
+          />
+        )}
+      </>
+    );
+  }
   return (
     <>
       <SistemaModelo sistema={e.sistema} selecionada={selecionada} raioX sexo={e.sexo || null} />
@@ -53,7 +100,13 @@ function FiguraDaFicha({ e, destaque }) {
           raioX
         />
       ) : (
-        e.sistema !== "esqueletico" && <SistemaModelo sistema="esqueletico" opacidade={0.14} />
+        e.sistema !== "esqueletico" &&
+        (e.referencia ? (
+          // peça sem malha própria (ex.: cóclea): acende o osso de referência
+          <SistemaModelo sistema="esqueletico" selecionada={selecionada} raioX />
+        ) : (
+          <SistemaModelo sistema="esqueletico" opacidade={0.14} />
+        ))
       )}
       {e.sistema === "genital-feminino" && (
         <SistemaModelo sistema="tegumentar" opacidade={0.1} sexo="feminino" />
@@ -113,6 +166,7 @@ export default function Livrinho() {
   const [origem, setOrigem] = useState("");
   const [comImagens, setComImagens] = useState(true);
   const [comClinica, setComClinica] = useState(true);
+  const [extras, setExtras] = useState({ isolado: true }); // vistas além da completa
   const [progresso, setProgresso] = useState({ feito: 0, total: 0, nome: "" });
   const [atual, setAtual] = useState(null); // { e, lado, foco }
   const [arquivoPronto, setArquivoPronto] = useState(null);
@@ -135,18 +189,35 @@ export default function Livrinho() {
     let semTexto = 0;
     let paginas = 0;
     try {
+      // na ordem em que os arquivos foram escolhidos (e as páginas, na ordem do PDF)
       for (const arq of arquivos) {
+        if (arq.type.startsWith("image/")) {
+          // foto, print ou slide: lê o texto da imagem (OCR)
+          setLendo({ nome: arq.name, pagina: 1, total: 1, ocr: 0 });
+          const img = await prepararImagem(arq);
+          texto += (await lerTextoDaImagem(img, (p) => setLendo({ nome: arq.name, pagina: 1, total: 1, ocr: p }))) + "\n";
+          paginas += 1;
+          continue;
+        }
         setLendo({ nome: arq.name, pagina: 0, total: 0 });
-        const { paginas: pgs } = await lerPdf(arq, (pagina, total) =>
+        const { paginas: pgs, imagens } = await lerPdf(arq, (pagina, total) =>
           setLendo({ nome: arq.name, pagina, total }),
         );
         paginas += pgs.length;
-        semTexto += pgs.filter((p) => p.texto.length < 80).length;
-        texto += pgs.map((p) => p.texto).join("\n") + "\n";
+        // páginas sem texto (slides em imagem, digitalização): OCR, mantendo a ordem
+        const ocr = {};
+        for (const [k, im] of imagens.entries()) {
+          setLendo({ nome: arq.name, pagina: im.n, total: pgs.length, ocr: 0, fila: `${k + 1}/${imagens.length}` });
+          ocr[im.n] = await lerTextoDaImagem(im.blob, (p) =>
+            setLendo({ nome: arq.name, pagina: im.n, total: pgs.length, ocr: p, fila: `${k + 1}/${imagens.length}` }),
+          );
+        }
+        semTexto += pgs.filter((p) => p.texto.length < 80 && !(ocr[p.n] || "").trim()).length;
+        texto += pgs.map((p) => (p.texto.length < 80 && ocr[p.n] ? ocr[p.n] : p.texto)).join("\n") + "\n";
       }
     } catch {
       setLendo(null);
-      setErro("Não foi possível ler esse arquivo. Confira se é um PDF.");
+      setErro("Não foi possível ler esse arquivo. Confira se é um PDF ou uma imagem (JPG, PNG).");
       return;
     }
     setLendo(null);
@@ -154,7 +225,7 @@ export default function Livrinho() {
     if (!entradas.length) {
       setErro(
         semTexto === paginas
-          ? "O PDF parece ser só imagem (slides ou digitalização): não há texto para ler. Tente o PDF original ou use o roteiro prático."
+          ? "Não consegui ler texto nesse arquivo. Se for foto, tente uma imagem mais nítida e bem iluminada."
           : "Não encontrei partes do corpo humano nesse arquivo.",
       );
       return;
@@ -163,7 +234,7 @@ export default function Livrinho() {
     const nomes = [...arquivos]
       .map((a) =>
         a.name
-          .replace(/\.pdf$/i, "")
+          .replace(/\.(pdf|png|jpe?g|webp|heic)$/i, "")
           .replace(/^[0-9a-f]{8}-/i, "")
           .replace(/_[0-9a-f]{16,}$/i, "")
           .replace(/[_]+/g, " ")
@@ -174,15 +245,15 @@ export default function Livrinho() {
   }
 
   /** Põe a estrutura (ou o acidente) na cena e espera estar enquadrada. */
-  function mostrar(ent) {
+  function mostrar(ent, { modo = "completo", planos = null, vistaForcada = null, raioFixo = null } = {}) {
     return new Promise((ok) => {
       let feito = false;
       const e = ent.e;
-      const vista = ent.vista || vistaDaFicha(e);
-      const fim = (achou) => {
+      const vista = vistaForcada || ent.vista || vistaDaFicha(e);
+      const fim = (achou, centro, caixa) => {
         if (feito) return;
         feito = true;
-        ok({ achou, vista });
+        ok({ achou, vista, centro, caixa });
       };
       let foco;
       let destaque;
@@ -198,10 +269,13 @@ export default function Livrinho() {
       setAtual({
         e,
         destaque,
+        modo,
+        planos,
         foco: {
           ...foco,
           vista,
           semTransicao: true,
+          raioFixo,
           tentativas: 100, // até 20 s: o modelo do sistema pode estar carregando
           aoEnquadrar: fim,
           t: Date.now(),
@@ -225,12 +299,16 @@ export default function Livrinho() {
       let imagem = null;
       let imagem2 = null;
       let vista = null;
+      const fotos = [];
       if (comImagens && ent.tipo === "ficha" && temIlustracaoOssiculo(ent.e.id)) {
         // ossículos: esquema desenhado (não existem no modelo) + o temporal no 3D
         imagem2 = await imagemOssiculos(ent.e.id);
+      } else if (comImagens && ent.tipo === "ficha" && temEsquemaDaOrelha(ent.e.id)) {
+        imagem2 = await imagemDoEsquemaDaOrelha(ent.e.id);
       }
       if (comImagens && temFigura(ent)) {
         const r = await mostrar(ent);
+        const temPecaPropria = ent.tipo === "ficha" && !ent.e.referencia; // peças só de referência não têm corte próprio
         if (r.achou) {
           // espera os modelos terminarem de carregar e a cena desenhar
           for (let k = 0; k < 100 && useProgress.getState().active; k++) await esperar(200);
@@ -251,9 +329,39 @@ export default function Livrinho() {
             imagem = fotografar(captura.gl.domElement, marca);
             vista = NOME_DA_VISTA[r.vista] || "vista " + r.vista.replace(/-/g, " ");
           }
+          // vistas extras: isolado e cortes pelo centro da estrutura
+          if (ent.tipo === "ficha" && temPecaPropria)
+            for (const [modo, rotulo, vistaDoCorte] of VISTAS_EXTRAS) {
+              if (!extras[modo] || cancelar.current) continue;
+              let planos = null;
+              if (vistaDoCorte) {
+                const [eixo, escala] = ESCALA_DO_EIXO[modo];
+                const posicao = Math.max(-1, Math.min(1, r.centro[eixo] / escala));
+                // fatia fina (1,5 cm) pelo centro da estrutura: aparece como um corte de atlas
+                planos = criarPlanosDeCorte({ eixo: modo, posicao, fatia: true, espessura: 0.015 });
+              }
+              const r2 = await mostrar(ent, {
+                modo: vistaDoCorte ? "completo" : "isolado",
+                planos,
+                vistaForcada: vistaDoCorte,
+                // corte transversal: enquadra a largura da peça (não o comprimento)
+                raioFixo:
+                  modo === "transversal" && r.caixa
+                    ? Math.max(0.06, (Math.max(r.caixa.max.x - r.caixa.min.x, r.caixa.max.z - r.caixa.min.z) / 2) * 1.7)
+                    : null,
+              });
+              if (!r2.achou || !captura.gl) continue;
+              for (let k = 0; k < 100 && useProgress.getState().active; k++) await esperar(200);
+              await esperar(150);
+              await proximoQuadro();
+              await proximoQuadro();
+              captura.gl.render(captura.scene, captura.camera);
+              const nomeVista = NOME_DA_VISTA[r2.vista] || "vista " + r2.vista.replace(/-/g, " ");
+              fotos.push({ imagem: fotografar(captura.gl.domElement), legenda: `${rotulo} (${nomeVista})` });
+            }
         }
       }
-      itens.push({ ...ent, ficha: ent.e, imagem, imagem2, vista });
+      itens.push({ ...ent, ficha: ent.e, imagem, imagem2, vista, fotos });
     }
     setAtual(null);
     if (cancelar.current) {
@@ -296,7 +404,8 @@ export default function Livrinho() {
       return n;
     });
 
-  const minutos = Math.max(1, Math.round((marcadas.size * (comImagens ? 1.2 : 0.05)) / 60));
+  const nExtras = Object.values(extras).filter(Boolean).length;
+  const minutos = Math.max(1, Math.round((marcadas.size * (comImagens ? 1.2 * (1 + nExtras) : 0.05)) / 60));
   const nAcidentes = achadas.filter((x) => x.tipo === "acidente").length;
   const acidentesMarcados = achadas.filter((x) => x.tipo === "acidente" && marcadas.has(x.chave)).length;
 
@@ -320,8 +429,11 @@ export default function Livrinho() {
             disabled={Boolean(lendo)}
           >
             <span className="livrinho-icone" aria-hidden="true">📄</span>
-            <b>Enviar PDF da matéria ou do roteiro</b>
-            <small className="mut">Pode escolher mais de um arquivo.</small>
+            <b>Enviar PDF ou imagens da matéria</b>
+            <small className="mut">
+              PDF, foto, print ou slide (JPG, PNG). Pode escolher vários: o livrinho segue a ordem
+              dos arquivos e das páginas.
+            </small>
           </button>
           {modoRoteiroLigado() && (
             <button
@@ -338,7 +450,7 @@ export default function Livrinho() {
           <input
             ref={entrada}
             type="file"
-            accept="application/pdf,.pdf"
+            accept="application/pdf,.pdf,image/*"
             multiple
             hidden
             onChange={(ev) => {
@@ -349,6 +461,8 @@ export default function Livrinho() {
           {lendo && (
             <p className="aviso" role="status" style={{ gridColumn: "1 / -1" }}>
               Lendo {lendo.nome}… {lendo.total ? `página ${lendo.pagina} de ${lendo.total}` : ""}
+              {lendo.ocr !== undefined &&
+                ` · lendo o texto da imagem${lendo.fila ? ` ${lendo.fila}` : ""} ${Math.round(lendo.ocr * 100)}% (na primeira vez baixa o leitor, alguns MB)`}
             </p>
           )}
           {erro && (
@@ -370,6 +484,21 @@ export default function Livrinho() {
               <input type="checkbox" checked={comImagens} onChange={(ev) => setComImagens(ev.target.checked)} />
               Imagens do modelo 3D
             </label>
+            {comImagens && (
+              <div className="linha peq livrinho-vistas">
+                <span className="mut">Além da figura completa:</span>
+                {VISTAS_EXTRAS.map(([id, nome]) => (
+                  <label key={id} className="linha" style={{ gap: 5 }}>
+                    <input
+                      type="checkbox"
+                      checked={!!extras[id]}
+                      onChange={(ev) => setExtras({ ...extras, [id]: ev.target.checked })}
+                    />
+                    {nome}
+                  </label>
+                ))}
+              </div>
+            )}
             <label className="linha peq" style={{ gap: 6 }}>
               <input type="checkbox" checked={comClinica} onChange={(ev) => setComClinica(ev.target.checked)} />
               Correlação clínica
@@ -489,7 +618,13 @@ export default function Livrinho() {
       {atual && (
         <div className="livrinho-palco" ref={cenaRef} style={{ width: LARGURA, height: ALTURA }} aria-hidden="true">
           <Cena foco={atual.foco} zoom={false} bussola={false} principal>
-            <FiguraDaFicha e={atual.e} destaque={atual.destaque} key={atual.e.sistema} />
+            <FiguraDaFicha
+              e={atual.e}
+              destaque={atual.destaque}
+              modo={atual.modo}
+              planos={atual.planos}
+              key={atual.e.sistema + atual.modo + (atual.planos ? "c" : "")}
+            />
           </Cena>
         </div>
       )}

@@ -229,7 +229,12 @@ export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
         doc.setFont("helvetica", "italic");
         doc.setFontSize(8);
         cor(tinta3);
-        doc.text(limpar("Esquema dos ossículos (não existem no modelo 3D)."), M + w / 2, y, { align: "center" });
+        doc.text(
+          limpar(e.id === "martelo" || e.id === "bigorna" || e.id === "estribo" ? "Esquema dos ossículos (não existem no modelo 3D)." : "Esquema da orelha em corte."),
+          M + w / 2,
+          y,
+          { align: "center" },
+        );
         if (it.imagem) doc.text(limpar("Localização: osso temporal no modelo 3D."), L - M - w / 2, y, { align: "center" });
         y += 6;
       } else if (it.imagem) {
@@ -249,6 +254,28 @@ export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
         y += 6;
       } else y += 2;
 
+      if (it.fotos?.length) {
+        // isolado e cortes: grade de duas colunas
+        const w = 84;
+        const h = w * 0.75;
+        for (let k = 0; k < it.fotos.length; k += 2) {
+          caber(h + 10);
+          for (let j = 0; j < 2 && k + j < it.fotos.length; j++) {
+            const f = it.fotos[k + j];
+            const x = j === 0 ? M : L - M - w;
+            doc.addImage(f.imagem, "JPEG", x, y, w, h, undefined, "FAST");
+            doc.setDrawColor(220, 210, 196);
+            doc.setLineWidth(0.3);
+            doc.rect(x, y, w, h);
+            doc.setFont("helvetica", "italic");
+            doc.setFontSize(7.8);
+            cor(tinta3);
+            doc.text(limpar(f.legenda), x + w / 2, y + h + 3.6, { align: "center" });
+          }
+          y += h + 8;
+        }
+        y += 1;
+      }
       paragrafo(e.resumo, { tam: 11, corT: tinta, entre: 5 });
       if (e.descricao) {
         tituloSecao("Descrição", c);

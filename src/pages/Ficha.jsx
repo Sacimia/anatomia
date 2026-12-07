@@ -1,7 +1,7 @@
 // Ficha completa de uma estrutura, grupo ou articulação.
 
 import { useMemo, useState } from "react";
-import { Link, useParams, useSearchParams } from "react-router-dom";
+import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import Cena from "../three/Cena";
 import SistemaModelo from "../three/SistemaModelo";
 import Carregando from "../components/Carregando";
@@ -9,6 +9,7 @@ import Amostra from "../components/Amostra";
 import ListaDeAcidentes from "../components/ListaDeAcidentes";
 import DicaPassar from "../components/DicaPassar";
 import Ossiculos, { temIlustracaoOssiculo } from "../components/Ossiculos";
+import EsquemaOrelha, { temEsquemaDaOrelha } from "../components/EsquemaOrelha";
 import Fixacoes from "../components/Fixacoes";
 import QUESTOES_POR_FICHA from "../data/questoes-por-ficha.json";
 import { ESTRUTURAS, ESTRUTURA_POR_ID, nosDaFicha } from "../data/estruturas";
@@ -63,6 +64,7 @@ const TEXTO_ANIMACAO = {
 export default function Ficha() {
   const { id } = useParams();
   const [busca] = useSearchParams();
+  const navegar = useNavigate();
   const acidentePedido = busca.get("ac"); // vindo do roteiro: destaca este acidente
   const [dica, setDica] = useState(null); // nome da peça sob o mouse ou o dedo
   const e = ESTRUTURA_POR_ID[id];
@@ -188,6 +190,9 @@ export default function Ficha() {
             <Carregando />
           </figure>
           {temIlustracaoOssiculo(e.id) && <Ossiculos id={e.id} />}
+          {temEsquemaDaOrelha(e.id) && (
+            <EsquemaOrelha id={e.id} aoEscolher={(f) => navegar(`/estrutura/${f}`)} />
+          )}
 
           <div className="linha" style={{ marginTop: 10 }}>
             {e.lados.length > 1 &&

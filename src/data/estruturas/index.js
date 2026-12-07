@@ -30,6 +30,7 @@ import { organizarCardiovascular } from "./cardiovascular-completo";
 import { organizarRespiratorio, organizarDigestorio, organizarEndocrino } from "./orgaos";
 import ladosDoModelo from "../lados.json";
 import extrasRoteiro from "./roteiro.json";
+import { fichasDaOrelha, ajustesDaOrelha } from "./orelha";
 
 /** Peças reais do esqueleto que passam a ser mostradas pelo sistema articular. */
 const DO_ARTICULAR = new Set([
@@ -60,7 +61,10 @@ const brutas = [
   ),
   // fichas novas do roteiro prático (o campo "partes" diz o que acende no 3D)
   ...extrasRoteiro.fichas.map((e) => ({ ...e, tipo: e.tipo || "estrutura" })),
+  // orelha externa, média e interna (esquema em components/EsquemaOrelha.jsx)
+  ...fichasDaOrelha.map((e) => ({ ...e, tipo: e.tipo || "estrutura" })),
 ];
+for (const e of brutas) if (ajustesDaOrelha[e.id]) Object.assign(e, ajustesDaOrelha[e.id]);
 
 // acidentes e partes do roteiro prático que faltavam nas fichas existentes
 for (const e of brutas) {

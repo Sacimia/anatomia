@@ -119,31 +119,78 @@ function montarIndice() {
   return indiceDeAcidentes;
 }
 
-const posicaoNoTexto = (texto, termo) => {
-  const i = texto.indexOf(" " + termo + " ");
-  return i < 0 ? Infinity : i;
+const AMBIGUOS = {
+  atlas: / atlas (?!(de|do|da|of|humano|anatomico|fotografico|netter|sobotta|colorido|interativo)\b)/,
 };
+
+/**
+ * Posição de um termo no material. Vale mais a linha que COMEÇA com o termo
+ * (item de lista, título, legenda de figura) do que uma citação no meio de um
+ * parágrafo de introdução, que bagunçaria a ordem.
+ */
+function criarLocalizador(texto) {
+  const plano = " " + normalizar(texto) + " ";
+  const linhas = [];
+  let pos = 0;
+  for (const bruta of texto.split(/\n/)) {
+    const n = normalizar(bruta);
+    if (n) {
+      // tira marcadores de lista no começo ("a", "1", "iv"...)
+      const semMarcador = n.replace(/^((\d+|[a-z]|[ivx]+) )+/, "");
+      linhas.push({ pos, n: semMarcador });
+      pos += n.length + 1;
+    }
+  }
+  const cache = new Map();
+  return (termo) => {
+    if (cache.has(termo)) return cache.get(termo);
+    const ambiguo = AMBIGUOS[termo];
+    if (ambiguo) {
+      // "atlas" de livro (Atlas de Anatomia, Netter...) não é a vértebra C1
+      const m = ambiguo.exec(plano);
+      const p = m ? m.index : Infinity;
+      cache.set(termo, p);
+      return p;
+    }
+    let melhor = Infinity;
+    for (const l of linhas)
+      if (l.n === termo || l.n.startsWith(termo + " ")) {
+        melhor = l.pos;
+        break;
+      }
+    if (melhor === Infinity) {
+      const i = plano.indexOf(" " + termo + " ");
+      if (i >= 0) {
+        // converte para a mesma escala das linhas (aproximada pela proporção do texto)
+        melhor = i;
+      }
+    }
+    cache.set(termo, melhor);
+    return melhor;
+  };
+}
 
 /**
  * Entradas encontradas no texto do material, na ordem em que aparecem:
  * as estruturas e, se pedido, os acidentes citados (forames, processos...).
  */
 export function entradasDoTexto(texto) {
-  const plano = " " + normalizar(texto) + " ";
+  const posicaoNoTexto = criarLocalizador(texto);
   const achadas = reconhecer(texto);
   const entradas = [];
   const posFicha = new Map();
   for (const [id, r] of achadas) {
     const e = ESTRUTURA_POR_ID[id];
     if (!e) continue;
-    const pos = Math.min(...[...r.termos.keys()].map((t) => posicaoNoTexto(plano, t)));
+    const pos = Math.min(...[...r.termos.keys()].map((t) => posicaoNoTexto(t)));
+    if (pos === Infinity) continue; // só citações ambíguas (ex.: "Atlas de Anatomia")
     posFicha.set(id, pos);
     entradas.push({ pos, ent: entradaDeFicha(e) });
   }
   // acidentes: o nome precisa aparecer e a estrutura dona também (ou o nome ser único)
   const vistos = new Set();
   for (const [n, donos] of montarIndice()) {
-    const pos = posicaoNoTexto(plano, n);
+    const pos = posicaoNoTexto(n);
     if (pos === Infinity) continue;
     const citados = donos.filter((d) => posFicha.has(d.e.id));
     let dono = null;
@@ -163,7 +210,7 @@ export function entradasDoTexto(texto) {
   }
   // forames do crânio sem acidente próprio (ex.: forame jugular)
   for (const n of Object.keys(FORAMES)) {
-    const pos = posicaoNoTexto(plano, n);
+    const pos = posicaoNoTexto(n);
     if (pos === Infinity) continue;
     if (entradas.some((x) => x.ent.tipo === "acidente" && normalizar(x.ent.nome) === n)) continue;
     const nome = n.charAt(0).toUpperCase() + n.slice(1);

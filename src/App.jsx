@@ -22,6 +22,7 @@ const Nefron = lazy(() => import("./pages/Nefron"));
 const Respiracao = lazy(() => import("./pages/Respiracao"));
 const Roteiro = lazy(() => import("./pages/Roteiro"));
 const Livrinho = lazy(() => import("./pages/Livrinho"));
+const Orelha = lazy(() => import("./pages/Orelha"));
 
 // menu enxuto: 3 links diretos e 2 grupos (Créditos fica no rodapé)
 const MENU = [
@@ -34,6 +35,7 @@ const MENU = [
       ["/coracao", "Coração", "Ciclo cardíaco"],
       ["/nefron", "Néfron", "Formação da urina"],
       ["/respiracao", "Respiração", "Ventilação e trocas"],
+      ["/orelha", "Orelha", "Audição e equilíbrio"],
     ],
   ],
   [
@@ -253,6 +255,7 @@ export default function App() {
             element={modoRoteiroLigado() ? <Roteiro /> : <Navigate to="/" replace />}
           />
           <Route path="/livrinho" element={<Livrinho />} />
+          <Route path="/orelha" element={<Orelha />} />
           <Route path="*" element={<div className="vazio">Página não encontrada.</div>} />
         </Routes>
       </Suspense>

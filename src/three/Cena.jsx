@@ -172,15 +172,14 @@ function ControleCamera({
         // oblíquas das fichas e a rotação feita pelo usuário são preservadas
         const esfera = caixa.getBoundingSphere(new THREE.Sphere());
         // nervos finos (raízes, ramos curtos) pedem um pouco de contexto em volta
-        esfera.radius = Math.max(
-          foco.raioMinimo || (soNervos ? 0.07 : 0.01),
-          esfera.radius * 1.08,
-        );
+        esfera.radius =
+          foco.raioFixo || // livrinho: corte transversal enquadra a fatia, não a peça inteira
+          Math.max(foco.raioMinimo || (soNervos ? 0.07 : 0.01), esfera.radius * 1.08);
         c.fitToSphere(esfera, !foco.semTransicao);
         ultimoEnquadramento.current = () => c.fitToSphere(esfera, true);
         // sem transição, aplica a câmera já (com frameloop "demand" não há quadro garantido)
         if (foco.semTransicao) c.update(0);
-        foco.aoEnquadrar?.(true);
+        foco.aoEnquadrar?.(true, esfera.center.clone(), caixa.clone());
       } else if (tentativas++ < (foco.tentativas || 40)) {
         id = setTimeout(tentar, 200);
       } else foco.aoEnquadrar?.(false);
