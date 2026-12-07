@@ -141,6 +141,11 @@ function ControleCamera({
     // tenta a cada 200 ms até a malha existir (o modelo pode estar carregando)
     let tentativas = 0;
     let id;
+    // livrinho: foco.vista põe a câmera na vista pedida, sem animação
+    if (foco.vista) {
+      const p = posicaoDaVista(foco.vista);
+      c.setLookAt(p[0], p[1], p[2], 0, 0, 0, false);
+    }
     const tentar = () => {
       const caixa = new THREE.Box3();
       let soNervos = true;
@@ -171,11 +176,14 @@ function ControleCamera({
           foco.raioMinimo || (soNervos ? 0.07 : 0.01),
           esfera.radius * 1.08,
         );
-        c.fitToSphere(esfera, true);
+        c.fitToSphere(esfera, !foco.semTransicao);
         ultimoEnquadramento.current = () => c.fitToSphere(esfera, true);
-      } else if (tentativas++ < 40) {
+        // sem transição, aplica a câmera já (com frameloop "demand" não há quadro garantido)
+        if (foco.semTransicao) c.update(0);
+        foco.aoEnquadrar?.(true);
+      } else if (tentativas++ < (foco.tentativas || 40)) {
         id = setTimeout(tentar, 200);
-      }
+      } else foco.aoEnquadrar?.(false);
     };
     id = setTimeout(tentar, 30);
     return () => clearTimeout(id);

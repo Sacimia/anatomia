@@ -177,7 +177,10 @@ export default function Roteiro() {
       <div className="cartao roteiro-ferramentas">
         <div>
           <b>PDF do roteiro</b>
-          <p className="mut peq">Lista para imprimir ou estudar no celular, com o que você já marcou.</p>
+          <p className="mut peq">
+            Lista para imprimir ou estudar no celular, com o que você já marcou. Quer as fichas
+            com imagens 3D? Use o <Link to="/livrinho">Livrinho em PDF</Link>.
+          </p>
           <div className="linha">
             <label className="linha peq" style={{ gap: 6 }}>
               <input

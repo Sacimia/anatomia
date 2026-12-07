@@ -1,0 +1,304 @@
+// Monta o "livrinho" em PDF: capa, sumário e uma seção por estrutura, com a
+// imagem do modelo 3D e as informações da ficha. Tudo gerado no navegador.
+
+import { SISTEMA_POR_ID } from "../../data/sistemas";
+import { ESTRUTURA_POR_ID } from "../../data/estruturas";
+import { TIPOS_DE_ACIDENTE } from "../../data/estruturas/esqueletico";
+
+const L = 210; // A4 em mm
+const A = 297;
+const M = 18;
+const LARG = L - 2 * M;
+
+// As fontes padrão do PDF só têm o alfabeto latino (Windows-1252): troca o resto.
+const TROCAS = {
+  α: "alfa", β: "beta", γ: "gama", δ: "delta", ε: "épsilon", θ: "teta", κ: "kappa",
+  λ: "lambda", μ: "µ", π: "pi", σ: "sigma", ω: "ômega", Δ: "Delta",
+  "→": "->", "←": "<-", "↑": "^", "↓": "v", "↔": "<->", "≈": "~", "≥": ">=", "≤": "<=",
+  "≠": "!=", "×": "x", "−": "-", "‑": "-", "′": "'", "″": '"', "·": "·", "✓": "v",
+};
+const CP1252_EXTRA = new Set("€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ");
+export function limpar(t) {
+  if (!t) return "";
+  let s = "";
+  for (const c of String(t).normalize("NFC")) {
+    const n = c.codePointAt(0);
+    if ((n >= 32 && n <= 126) || (n >= 160 && n <= 255) || c === "\n" || CP1252_EXTRA.has(c)) s += c;
+    else if (TROCAS[c]) s += TROCAS[c];
+    else if (n === 9) s += " ";
+  }
+  return s;
+}
+
+function rgb(hex) {
+  const h = (hex || "#8a3324").replace("#", "");
+  return [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16));
+}
+
+/**
+ * Cria o documento. `itens` = [{ ficha, imagem (dataURL JPEG ou null) }] já na
+ * ordem do livro. Opções: titulo, origem, clinica (bool).
+ */
+export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
+  const { jsPDF } = await import("jspdf");
+  const doc = new jsPDF({ unit: "mm", format: "a4", compress: true });
+  let y = M;
+  const cor = (c) => doc.setTextColor(...c);
+  const tinta = [38, 30, 26];
+  const tinta2 = [95, 82, 74];
+  const tinta3 = [140, 128, 118];
+  const novaPagina = () => {
+    doc.addPage();
+    y = M + 4;
+  };
+  const caber = (h) => {
+    if (y + h > A - M - 6) novaPagina();
+  };
+  const paragrafo = (texto, { tam = 10.2, corT = tinta, recuo = 0, entre = 4.6 } = {}) => {
+    if (!texto) return;
+    doc.setFont("helvetica", "normal");
+    doc.setFontSize(tam);
+    cor(corT);
+    const linhas = doc.splitTextToSize(limpar(texto), LARG - recuo);
+    for (const linha of linhas) {
+      caber(entre);
+      doc.text(linha, M + recuo, y);
+      y += entre;
+    }
+  };
+  const tituloSecao = (t, c) => {
+    caber(14);
+    y += 2.5;
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(8.8);
+    cor(c);
+    doc.text(limpar(t).toUpperCase(), M, y);
+    y += 5;
+  };
+
+  // ---------------- capa ----------------
+  doc.setFillColor(243, 237, 225);
+  doc.rect(0, 0, L, A, "F");
+  doc.setFillColor(138, 51, 36);
+  doc.rect(0, 0, 9, A, "F");
+  doc.setFont("helvetica", "normal");
+  doc.setFontSize(11);
+  cor([138, 51, 36]);
+  doc.text("ATLAS ANATÔMICO · LIVRINHO DE ESTUDO", 26, 62);
+  doc.setFont("times", "bold");
+  doc.setFontSize(32);
+  cor(tinta);
+  const tLinhas = doc.splitTextToSize(limpar(titulo || "Anatomia humana"), L - 50);
+  doc.text(tLinhas, 26, 80);
+  let yc = 80 + tLinhas.length * 12;
+  doc.setFont("helvetica", "normal");
+  doc.setFontSize(12);
+  cor(tinta2);
+  doc.text(`${itens.length} estruturas · ${itens.filter((i) => i.imagem).length} imagens do modelo 3D`, 26, yc);
+  yc += 7;
+  if (origem) {
+    const o = doc.splitTextToSize(limpar("Conteúdo de: " + origem), L - 50);
+    doc.text(o, 26, yc);
+    yc += o.length * 6;
+  }
+  doc.text(new Date().toLocaleDateString("pt-BR", { dateStyle: "long" }), 26, yc + 1);
+  // imagem da primeira estrutura com figura, como ilustração da capa
+  const capa =
+    itens.find((i) => i.imagem && !["articular", "esqueletico"].includes(i.ficha.sistema)) ||
+    itens.find((i) => i.imagem);
+  if (capa) doc.addImage(capa.imagem, "JPEG", 40, Math.max(135, yc + 14), 130, 97.5, undefined, "FAST");
+  doc.setFontSize(8.5);
+  cor(tinta3);
+  doc.text(
+    doc.splitTextToSize(
+      limpar(
+        "Textos: Atlas Anatômico (Sacimia). Imagens geradas a partir dos modelos BodyParts3D, © The Database Center for Life Science, licença CC BY-SA 2.1 Japão. Material de estudo; confira sempre com a bibliografia da disciplina.",
+      ),
+      L - 52,
+    ),
+    26,
+    A - 26,
+  );
+
+  // ---------------- sumário (páginas reservadas, preenchidas no fim) ----------------
+  const porSistema = [];
+  for (const it of itens) {
+    const s = it.ficha.sistema;
+    const g = porSistema[porSistema.length - 1];
+    if (g && g.sistema === s) g.itens.push(it);
+    else porSistema.push({ sistema: s, itens: [it] });
+  }
+  const linhasSumario = itens.length + porSistema.length * 2;
+  const POR_PAGINA = 52;
+  const paginasSumario = Math.max(1, Math.ceil(linhasSumario / POR_PAGINA));
+  const inicioSumario = 2;
+  for (let i = 0; i < paginasSumario; i++) doc.addPage();
+
+  // ---------------- uma seção por estrutura ----------------
+  for (const grupo of porSistema) {
+    const sis = SISTEMA_POR_ID[grupo.sistema];
+    const c = rgb(sis?.cor);
+    for (const it of grupo.itens) {
+      const e = it.ficha;
+      novaPagina();
+      it.pagina = doc.getNumberOfPages();
+      // faixa com a cor do sistema
+      doc.setFillColor(...c);
+      doc.rect(0, 0, L, 4, "F");
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(8.5);
+      cor(c);
+      doc.text(limpar(`${sis?.nome || ""}${e.regiao ? " · " + e.regiao : ""}`).toUpperCase(), M, y);
+      y += 8;
+      doc.setFont("times", "bold");
+      doc.setFontSize(22);
+      cor(tinta);
+      const nome = doc.splitTextToSize(limpar(e.nome), LARG);
+      doc.text(nome, M, y);
+      y += nome.length * 8;
+      if (e.latim) {
+        doc.setFont("times", "italic");
+        doc.setFontSize(13);
+        cor(tinta2);
+        doc.text(limpar(e.latim), M, y - 1);
+        y += 6;
+      }
+      if (it.imagem) {
+        const w = 132;
+        const h = w * 0.75;
+        doc.setDrawColor(220, 210, 196);
+        doc.setLineWidth(0.3);
+        doc.addImage(it.imagem, "JPEG", (L - w) / 2, y, w, h, undefined, "FAST");
+        doc.rect((L - w) / 2, y, w, h);
+        y += h + 4;
+        doc.setFont("helvetica", "italic");
+        doc.setFontSize(8);
+        cor(tinta3);
+        doc.text(limpar(`Fig. — ${e.nome} destacado no modelo 3D (${it.vista || "vista anterior"}).`), L / 2, y, {
+          align: "center",
+        });
+        y += 6;
+      } else y += 2;
+
+      paragrafo(e.resumo, { tam: 11, corT: tinta, entre: 5 });
+      if (e.descricao) {
+        tituloSecao("Descrição", c);
+        paragrafo(e.descricao);
+      }
+      if (e.origem) {
+        tituloSecao("Músculo", c);
+        for (const [rot, val] of [
+          ["Origem", e.origem],
+          ["Inserção", e.insercao],
+          ["Ação", e.acao],
+          ["Inervação", e.nervos],
+          ["Vascularização", e.vasos],
+        ])
+          if (val) paragrafo(`${rot}: ${val}`);
+      }
+      if (e.tipo === "articulacao") {
+        tituloSecao("Artrologia", c);
+        if (e.classificacao) paragrafo(`Classificação: ${e.classificacao}`);
+        if (e.ossos?.length)
+          paragrafo(`Ossos: ${e.ossos.map((o) => ESTRUTURA_POR_ID[o]?.nome || o).join(", ")}`);
+        if (e.movimentos) paragrafo(`Movimentos: ${e.movimentos}`);
+        if (e.musculos) paragrafo(`Músculos: ${e.musculos}`);
+        if (e.ligamentos?.length) paragrafo(`Ligamentos: ${e.ligamentos.join("; ")}`);
+      }
+      if (e.acidentes?.length) {
+        tituloSecao("Partes e acidentes", c);
+        const ordem = Object.keys(TIPOS_DE_ACIDENTE);
+        const lista = [...e.acidentes].sort(
+          (a, b) => ordem.indexOf(a.tipo) - ordem.indexOf(b.tipo),
+        );
+        for (const a of lista) {
+          doc.setFontSize(9.8);
+          const t = doc.splitTextToSize(limpar(`${a.nome}${a.desc ? " — " + a.desc : ""}`), LARG - 5);
+          caber(t.length * 4.3 + 1);
+          doc.setFont("helvetica", "bold");
+          cor(c);
+          doc.text("•", M, y);
+          doc.setFont("helvetica", "normal");
+          cor(tinta);
+          // nome em negrito, resto normal
+          const nomeA = limpar(a.nome);
+          const primeira = t[0];
+          if (primeira.startsWith(nomeA)) {
+            doc.setFont("helvetica", "bold");
+            doc.text(nomeA, M + 4, y);
+            const wNome = doc.getTextWidth(nomeA);
+            doc.setFont("helvetica", "normal");
+            doc.text(primeira.slice(nomeA.length), M + 4 + wNome, y);
+          } else doc.text(primeira, M + 4, y);
+          y += 4.3;
+          for (const linha of t.slice(1)) {
+            doc.text(linha, M + 4, y);
+            y += 4.3;
+          }
+          y += 0.8;
+        }
+      }
+      if (e.relacoes) {
+        tituloSecao("Relações", c);
+        paragrafo(e.relacoes);
+      }
+      if (!e.origem && e.vasos && e.vasos !== "—") {
+        tituloSecao("Vascularização", c);
+        paragrafo(e.vasos);
+      }
+      if (!e.origem && e.nervos && e.nervos !== "—") {
+        tituloSecao("Inervação", c);
+        paragrafo(e.nervos);
+      }
+      if (clinica && e.clinica) {
+        tituloSecao("Correlação clínica", c);
+        paragrafo(e.clinica, { corT: tinta2 });
+      }
+    }
+  }
+
+  // ---------------- preenche o sumário ----------------
+  let pag = inicioSumario;
+  doc.setPage(pag);
+  let ys = M + 6;
+  doc.setFont("times", "bold");
+  doc.setFontSize(22);
+  cor(tinta);
+  doc.text("Sumário", M, ys);
+  ys += 11;
+  const linhaSumario = (texto, pagina, { negrito = false, corT = tinta, recuo = 0 } = {}) => {
+    if (ys > A - M - 8) {
+      pag++;
+      doc.setPage(pag);
+      ys = M + 6;
+    }
+    doc.setFont("helvetica", negrito ? "bold" : "normal");
+    doc.setFontSize(negrito ? 10.5 : 10);
+    cor(corT);
+    const t = doc.splitTextToSize(limpar(texto), LARG - 20 - recuo)[0];
+    doc.text(t, M + recuo, ys);
+    if (pagina) {
+      doc.text(String(pagina), L - M, ys, { align: "right" });
+      doc.link(M, ys - 4, LARG, 5.5, { pageNumber: pagina });
+    }
+    ys += negrito ? 6.5 : 4.9;
+  };
+  for (const g of porSistema) {
+    const sis = SISTEMA_POR_ID[g.sistema];
+    ys += 1.5;
+    linhaSumario(sis?.nome || g.sistema, g.itens[0].pagina, { negrito: true, corT: rgb(sis?.cor) });
+    for (const it of g.itens) linhaSumario(it.ficha.nome, it.pagina, { recuo: 4 });
+  }
+
+  // numeração e rodapé
+  const total = doc.getNumberOfPages();
+  for (let p = 2; p <= total; p++) {
+    doc.setPage(p);
+    doc.setFont("helvetica", "normal");
+    doc.setFontSize(8);
+    cor(tinta3);
+    doc.text(limpar(titulo || "Atlas Anatômico"), M, A - 9);
+    doc.text(`${p} / ${total}`, L - M, A - 9, { align: "right" });
+  }
+  return doc;
+}

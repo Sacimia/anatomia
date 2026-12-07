@@ -21,6 +21,7 @@ const Prova = lazy(() => import("./pages/Prova"));
 const Nefron = lazy(() => import("./pages/Nefron"));
 const Respiracao = lazy(() => import("./pages/Respiracao"));
 const Roteiro = lazy(() => import("./pages/Roteiro"));
+const Livrinho = lazy(() => import("./pages/Livrinho"));
 
 // menu enxuto: 3 links diretos e 2 grupos (Créditos fica no rodapé)
 const MENU = [
@@ -42,6 +43,7 @@ const MENU = [
       ["/quiz", "Quiz 3D", "Inclui o simulado da prova prática"],
       ["/questoes", "Questões", "Banco de questões e simulados"],
       ["/revisao", "Revisão", "Cartões com repetição espaçada"],
+      ["/livrinho", "Livrinho em PDF", "Envie a matéria e receba um livrinho"],
       ["/prova", "Preparar a prova", "Plano de estudo"],
     ],
   ],
@@ -244,6 +246,7 @@ export default function App() {
           <Route path="/revisao" element={<Revisao />} />
           <Route path="/creditos" element={<Creditos />} />
           <Route path="/roteiro" element={<Roteiro />} />
+          <Route path="/livrinho" element={<Livrinho />} />
           <Route path="*" element={<div className="vazio">Página não encontrada.</div>} />
         </Routes>
       </Suspense>
