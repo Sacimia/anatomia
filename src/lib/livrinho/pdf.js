@@ -43,7 +43,58 @@ function rgb(hex) {
  * Cria o documento. `itens` = [{ ficha, imagem (dataURL JPEG ou null) }] já na
  * ordem do livro. Opções: titulo, origem, clinica (bool).
  */
-export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
+export async function criarLivrinho(
+  itens,
+  {
+    titulo,
+    origem,
+    clinica = true,
+    capitulos = true, // página de abertura de cada sistema
+    questoes = true, // "Teste-se" com questões do banco + gabarito no fim
+    indice = true, // índice remissivo em ordem alfabética
+    autoavaliacao = true, // lista para marcar o que já sabe identificar
+  } = {},
+) {
+  // questões do banco ligadas a cada ficha (só múltipla escolha, para caber no papel)
+  let questoesDaFicha = () => [];
+  if (questoes) {
+    const [{ Q }, { default: POR_FICHA }] = await Promise.all([
+      import("../../questoes/lib/constants"),
+      import("../../data/questoes-por-ficha.json"),
+    ]);
+    const porId = new Map(Q.map((q) => [q.id, q]));
+    const usadas = new Set(); // cada questão aparece uma vez só no livro
+    const sem = (t) =>
+      String(t || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase();
+    questoesDaFicha = (id, nome) => {
+      // a questão precisa falar da estrutura (no enunciado ou na resposta certa)
+      const chave = sem(nome)
+        .replace(/\(.*?\)/g, "")
+        .replace(/^(musculo|osso|nervo|arteria|veia|ligamento|articulacao) (do |da |de )?/, "")
+        .trim();
+      const ids = new Set([...(POR_FICHA[id] || []), ...Q.filter((q) => q.ficha === id).map((q) => q.id)]);
+      const lista = [...ids]
+        .map((i) => porId.get(i))
+        .filter(
+          (q) =>
+            q &&
+            !usadas.has(q.id) &&
+            q.k === "mc" &&
+            Array.isArray(q.o) &&
+            q.o.length >= 2 &&
+            q.o.length <= 5 &&
+            (q.ficha === id || sem(q.t + " " + q.o[q.c]).includes(chave)),
+        )
+        .slice(0, 3);
+      for (const q of lista) usadas.add(q.id);
+      return lista;
+    };
+  }
+  const gabarito = []; // { n, letra, resposta, comentario, pagina }
+  let numeroQuestao = 0;
   const { jsPDF } = await import("jspdf");
   const doc = new jsPDF({ unit: "mm", format: "a4", compress: true });
   let y = M;
@@ -132,7 +183,7 @@ export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
     if (g && g.sistema === s) g.itens.push(it);
     else porSistema.push({ sistema: s, itens: [it] });
   }
-  const linhasSumario = itens.length + porSistema.length * 2;
+  const linhasSumario = itens.length + porSistema.length * 2 + 6;
   const POR_PAGINA = 52;
   const paginasSumario = Math.max(1, Math.ceil(linhasSumario / POR_PAGINA));
   const inicioSumario = 2;
@@ -142,6 +193,47 @@ export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
   for (const grupo of porSistema) {
     const sis = SISTEMA_POR_ID[grupo.sistema];
     const c = rgb(sis?.cor);
+    if (capitulos && grupo.itens.length >= 3) {
+      // abertura do capítulo: nome do sistema, descrição e o que vem a seguir
+      novaPagina();
+      grupo.paginaCapitulo = doc.getNumberOfPages();
+      doc.setFillColor(...c);
+      doc.rect(0, 0, L, 58, "F");
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(10);
+      doc.setTextColor(255, 255, 255);
+      doc.text("CAPÍTULO", M, 26);
+      doc.setFont("times", "bold");
+      doc.setFontSize(30);
+      doc.text(limpar(`Sistema ${sis?.nome?.toLowerCase() || ""}`), M, 42);
+      y = 74;
+      paragrafo(sis?.descricao, { tam: 12, entre: 5.6 });
+      y += 4;
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(9);
+      cor(c);
+      const nFichas = grupo.itens.filter((x) => x.tipo !== "acidente").length;
+      const nAc = grupo.itens.length - nFichas;
+      doc.text(
+        limpar(`NESTE CAPÍTULO: ${nFichas} estruturas${nAc ? ` e ${nAc} acidentes` : ""}`),
+        M,
+        y,
+      );
+      y += 7;
+      // lista em duas colunas
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(9.5);
+      cor(tinta);
+      const nomes = grupo.itens.map((x) => (x.tipo === "acidente" ? "   - " : "") + x.nome);
+      const porColuna = Math.ceil(nomes.length / 2);
+      const y0 = y;
+      nomes.forEach((n, k) => {
+        const col = k < porColuna ? 0 : 1;
+        const yy = y0 + (k % porColuna) * 4.6;
+        if (yy > A - M - 8) return; // capítulo enorme: a lista para no fim da página
+        doc.text(doc.splitTextToSize(limpar(n), LARG / 2 - 4)[0], M + col * (LARG / 2), yy);
+      });
+    }
     for (const it of grupo.itens) {
       const e = it.ficha;
       if (it.tipo === "acidente") {
@@ -350,6 +442,135 @@ export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
         tituloSecao("Correlação clínica", c);
         paragrafo(e.clinica, { corT: tinta2 });
       }
+      // teste-se: questões do banco sobre esta estrutura (respostas no gabarito)
+      const qs = questoes ? questoesDaFicha(e.id, e.nome) : [];
+      if (qs.length) {
+        tituloSecao("Teste-se", c);
+        for (const q of qs) {
+          numeroQuestao++;
+          const letras = "abcde";
+          caber(12 + q.o.length * 4.6);
+          paragrafo(`${numeroQuestao}. ${q.t}`, { tam: 10 });
+          q.o.forEach((op, k) => paragrafo(`(${letras[k]}) ${op}`, { tam: 9.6, corT: tinta2, recuo: 5, entre: 4.4 }));
+          y += 1.5;
+          gabarito.push({
+            n: numeroQuestao,
+            letra: letras[q.c],
+            resposta: q.o[q.c],
+            comentario: (q.ex && q.ex[q.c]) || q.j || "",
+            pagina: doc.getNumberOfPages(),
+          });
+        }
+      }
+    }
+  }
+
+  // ---------------- gabarito ----------------
+  let paginaGabarito = null;
+  if (gabarito.length) {
+    novaPagina();
+    paginaGabarito = doc.getNumberOfPages();
+    doc.setFont("times", "bold");
+    doc.setFontSize(22);
+    cor(tinta);
+    doc.text("Gabarito do Teste-se", M, y + 2);
+    y += 12;
+    for (const g of gabarito) {
+      doc.setFontSize(9.6);
+      const linhas = doc.splitTextToSize(
+        limpar(`${g.n}. (${g.letra}) ${g.resposta}${g.comentario ? " — " + g.comentario.replace(/^Correta\.?\s*/i, "") : ""}`),
+        LARG,
+      );
+      caber(linhas.length * 4.3 + 1.5);
+      doc.setFont("helvetica", "normal");
+      cor(tinta);
+      doc.text(linhas, M, y);
+      y += linhas.length * 4.3 + 1.5;
+    }
+  }
+
+  // ---------------- índice remissivo ----------------
+  let paginaIndice = null;
+  if (indice) {
+    novaPagina();
+    paginaIndice = doc.getNumberOfPages();
+    doc.setFont("times", "bold");
+    doc.setFontSize(22);
+    cor(tinta);
+    doc.text("Índice remissivo", M, y + 2);
+    y += 12;
+    const ordem = [...itens].sort((a, b) =>
+      (a.tipo === "acidente" ? a.nome : a.ficha.nome).localeCompare(
+        b.tipo === "acidente" ? b.nome : b.ficha.nome,
+        "pt-BR",
+      ),
+    );
+    const largCol = LARG / 2 - 5;
+    let col = 0;
+    let topo = y;
+    let letraAtual = "";
+    for (const it of ordem) {
+      const nome = it.tipo === "acidente" ? `${it.nome} (${it.ficha.nome})` : it.ficha.nome;
+      const letra = nome.normalize("NFD")[0].toUpperCase();
+      const precisa = letra !== letraAtual ? 10 : 4.6;
+      if (y + precisa > A - M - 8) {
+        if (col === 0) {
+          col = 1;
+          y = topo;
+        } else {
+          novaPagina();
+          col = 0;
+          topo = y;
+        }
+      }
+      const x = M + col * (LARG / 2);
+      if (letra !== letraAtual) {
+        letraAtual = letra;
+        y += 2;
+        doc.setFont("helvetica", "bold");
+        doc.setFontSize(11);
+        cor([138, 51, 36]);
+        doc.text(letra, x, y);
+        y += 5;
+      }
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(9.2);
+      cor(it.tipo === "acidente" ? tinta2 : tinta);
+      doc.text(doc.splitTextToSize(limpar(nome), largCol - 10)[0], x, y);
+      doc.text(String(it.pagina), x + largCol, y, { align: "right" });
+      doc.link(x, y - 3.5, largCol, 4.5, { pageNumber: it.pagina });
+      y += 4.6;
+    }
+  }
+
+  // ---------------- autoavaliação ----------------
+  let paginaAuto = null;
+  if (autoavaliacao) {
+    novaPagina();
+    paginaAuto = doc.getNumberOfPages();
+    doc.setFont("times", "bold");
+    doc.setFontSize(22);
+    cor(tinta);
+    doc.text("Autoavaliação", M, y + 2);
+    y += 9;
+    paragrafo("Marque o que você já consegue identificar na peça ou no modelo, sem olhar o nome.", {
+      corT: tinta2,
+    });
+    y += 3;
+    for (const it of itens) {
+      caber(5.2);
+      doc.setDrawColor(150, 135, 122);
+      doc.setLineWidth(0.3);
+      const recuo = it.tipo === "acidente" ? 6 : 0;
+      doc.rect(M + recuo, y - 3.2, 3.4, 3.4);
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(9.6);
+      cor(it.tipo === "acidente" ? tinta2 : tinta);
+      doc.text(doc.splitTextToSize(limpar(it.tipo === "acidente" ? it.nome : it.ficha.nome), LARG - 30)[0], M + recuo + 6, y);
+      doc.setFontSize(8);
+      cor(tinta3);
+      doc.text(String(it.pagina), L - M, y, { align: "right" });
+      y += 5.2;
     }
   }
 
@@ -382,13 +603,21 @@ export async function criarLivrinho(itens, { titulo, origem, clinica = true }) {
   for (const g of porSistema) {
     const sis = SISTEMA_POR_ID[g.sistema];
     ys += 1.5;
-    linhaSumario(sis?.nome || g.sistema, g.itens[0].pagina, { negrito: true, corT: rgb(sis?.cor) });
+    linhaSumario(sis?.nome || g.sistema, g.paginaCapitulo || g.itens[0].pagina, {
+      negrito: true,
+      corT: rgb(sis?.cor),
+    });
     for (const it of g.itens)
       linhaSumario(it.tipo === "acidente" ? "- " + it.nome : it.ficha.nome, it.pagina, {
         recuo: it.tipo === "acidente" ? 9 : 4,
         corT: it.tipo === "acidente" ? tinta2 : tinta,
       });
   }
+
+  ys += 3;
+  if (paginaGabarito) linhaSumario("Gabarito do Teste-se", paginaGabarito, { negrito: true });
+  if (paginaIndice) linhaSumario("Índice remissivo", paginaIndice, { negrito: true });
+  if (paginaAuto) linhaSumario("Autoavaliação", paginaAuto, { negrito: true });
 
   // numeração e rodapé
   const total = doc.getNumberOfPages();

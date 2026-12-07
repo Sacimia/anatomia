@@ -51,7 +51,14 @@ function contar(lista, revisao, agora) {
 
 export default function Revisao() {
   const revisao = useAtlas((s) => s.revisao);
+  // "todos" ou uma lista de sistemas (pode misturar vários)
   const [sistema, setSistema] = useState("todos");
+  const alternarSistema = (id) =>
+    setSistema((atual) => {
+      const lista = atual === "todos" ? [] : atual;
+      const novo = lista.includes(id) ? lista.filter((x) => x !== id) : [...lista, id];
+      return novo.length ? novo : "todos";
+    });
   const [novosPorSessao, setNovosPorSessao] = useState(10);
   const [sessao, setSessao] = useState(null); // { fila: [id], feitos, acertos }
   const [agora] = useState(() => Date.now());
@@ -68,7 +75,7 @@ export default function Revisao() {
           ) &&
           e.sistema !== "tegumentar" &&
           (!modoRoteiroLigado() || estaNoRoteiro(e)) &&
-          (sistema === "todos" || e.sistema === sistema),
+          (sistema === "todos" || sistema.includes(e.sistema)),
       ),
     [sistema],
   );
@@ -117,8 +124,9 @@ export default function Revisao() {
             {SISTEMAS_COM_CARTOES.map((s) => (
               <button
                 key={s.id}
-                className={"chip" + (sistema === s.id ? " on" : "")}
-                onClick={() => setSistema(s.id)}
+                className={"chip" + (sistema !== "todos" && sistema.includes(s.id) ? " on" : "")}
+                aria-pressed={sistema !== "todos" && sistema.includes(s.id)}
+                onClick={() => alternarSistema(s.id)}
               >
                 <span className="amostra" style={{ background: s.cor }} />
                 {s.nome}

@@ -167,6 +167,8 @@ export default function Livrinho() {
   const [comImagens, setComImagens] = useState(true);
   const [comClinica, setComClinica] = useState(true);
   const [extras, setExtras] = useState({ isolado: true }); // vistas além da completa
+  // partes do livro (todas ligadas por padrão)
+  const [partes, setPartes] = useState({ capitulos: true, questoes: true, indice: true, autoavaliacao: true });
   const [progresso, setProgresso] = useState({ feito: 0, total: 0, nome: "" });
   const [atual, setAtual] = useState(null); // { e, lado, foco }
   const [arquivoPronto, setArquivoPronto] = useState(null);
@@ -371,7 +373,7 @@ export default function Livrinho() {
     setProgresso({ feito: lista.length, total: lista.length, nome: "Montando o PDF…" });
     await esperar(50);
     const { criarLivrinho } = await import("../lib/livrinho/pdf");
-    const doc = await criarLivrinho(itens, { titulo, origem, clinica: comClinica });
+    const doc = await criarLivrinho(itens, { titulo, origem, clinica: comClinica, ...partes });
     const blob = doc.output("blob");
     const nomeArq =
       "livrinho-" +
@@ -499,10 +501,28 @@ export default function Livrinho() {
                 ))}
               </div>
             )}
-            <label className="linha peq" style={{ gap: 6 }}>
-              <input type="checkbox" checked={comClinica} onChange={(ev) => setComClinica(ev.target.checked)} />
-              Correlação clínica
-            </label>
+            <div className="linha peq livrinho-vistas">
+              <span className="mut">No livro:</span>
+              <label className="linha" style={{ gap: 5 }}>
+                <input type="checkbox" checked={comClinica} onChange={(ev) => setComClinica(ev.target.checked)} />
+                Correlação clínica
+              </label>
+              {[
+                ["capitulos", "Abertura dos capítulos"],
+                ["questoes", "Teste-se (questões + gabarito)"],
+                ["indice", "Índice remissivo"],
+                ["autoavaliacao", "Autoavaliação"],
+              ].map(([id, nome]) => (
+                <label key={id} className="linha" style={{ gap: 5 }}>
+                  <input
+                    type="checkbox"
+                    checked={partes[id]}
+                    onChange={(ev) => setPartes({ ...partes, [id]: ev.target.checked })}
+                  />
+                  {nome}
+                </label>
+              ))}
+            </div>
             {nAcidentes > 0 && (
               <label className="linha peq" style={{ gap: 6 }}>
                 <input

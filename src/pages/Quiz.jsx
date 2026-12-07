@@ -104,17 +104,22 @@ function fichasDaProva() {
 }
 
 /** A ficha entra no "sistema" escolhido (um sistema, todos, ou a prova). */
+/** O sistema escolhido pode ser "todos", "prova" ou uma lista (vários sistemas misturados). */
+const listaDe = (sistema) => (Array.isArray(sistema) ? sistema : [sistema]);
+const comProva = (sistema) => listaDe(sistema).includes("prova");
+
 function noSistema(e, sistema, prova) {
   // modo roteiro (código secreto): só o que está no roteiro prático
   if (MODO_ROTEIRO && !estaNoRoteiro(e)) return false;
   if (sistema === "todos") return true;
-  if (sistema === "prova") return prova.has(e.id) || (e.grupo && prova.has(e.grupo));
-  return e.sistema === sistema;
+  const lista = listaDe(sistema);
+  if (lista.includes(e.sistema)) return true;
+  return Boolean(prova && lista.includes("prova") && (prova.has(e.id) || (e.grupo && prova.has(e.grupo))));
 }
 
 function pecasDoSistema(sistema) {
   const sexo = useAtlas.getState().sexo;
-  const prova = sistema === "prova" ? fichasDaProva() : null;
+  const prova = comProva(sistema) ? fichasDaProva() : null;
   return PECAS.filter(
     (e) =>
       noSistema(e, sistema, prova) &&
@@ -125,7 +130,7 @@ function pecasDoSistema(sistema) {
 /** Acidentes com ponto no modelo: [{ ficha, acidente }]. */
 function acidentesDoSistema(sistema) {
   const saida = [];
-  const prova = sistema === "prova" ? fichasDaProva() : null;
+  const prova = comProva(sistema) ? fichasDaProva() : null;
   for (const e of ESTRUTURAS) {
     if (!noSistema(e, sistema, prova)) continue;
     if (!e.nos?.length || !MARCADORES[e.id]) continue;
@@ -140,8 +145,9 @@ function acidentesDoSistema(sistema) {
 
 /** Fixações musculares com ponto no osso: [{ musculo, f }]. */
 function fixacoesDoSistema(sistema) {
-  if (!["todos", "esqueletico", "muscular", "prova"].includes(sistema)) return [];
-  const prova = sistema === "prova" ? fichasDaProva() : null;
+  if (!listaDe(sistema).some((x) => ["todos", "esqueletico", "muscular", "prova"].includes(x)))
+    return [];
+  const prova = comProva(sistema) ? fichasDaProva() : null;
   const saida = [];
   for (const [id, lista] of Object.entries(FIXACOES_3D)) {
     const musculo = ESTRUTURA_POR_ID[id];
@@ -346,8 +352,8 @@ export default function Quiz() {
   /* ================= tela de configuração ================= */
   if (!rodada) {
     const modoAtual = MODOS.find((m) => m[0] === config.modo);
-    const fixDisponivel = ["todos", "esqueletico", "muscular", "prova"].includes(
-      config.sistema,
+    const fixDisponivel = listaDe(config.sistema).some((x) =>
+      ["todos", "esqueletico", "muscular", "prova"].includes(x),
     );
     return (
       <main className="pagina">
@@ -443,18 +449,37 @@ export default function Quiz() {
               ].map((s) => (
                 <button
                   key={s.id}
-                  className={"chip" + (config.sistema === s.id ? " on" : "")}
-                  onClick={() =>
+                  className={
+                    "chip" +
+                    (config.sistema === s.id ||
+                    (Array.isArray(config.sistema) && config.sistema.includes(s.id))
+                      ? " on"
+                      : "")
+                  }
+                  aria-pressed={
+                    config.sistema === s.id ||
+                    (Array.isArray(config.sistema) && config.sistema.includes(s.id))
+                  }
+                  onClick={() => {
+                    // "Todos" é único; os outros podem ser marcados juntos
+                    let novo;
+                    if (s.id === "todos") novo = "todos";
+                    else {
+                      const atual = config.sistema === "todos" ? [] : listaDe(config.sistema);
+                      novo = atual.includes(s.id)
+                        ? atual.filter((x) => x !== s.id)
+                        : [...atual, s.id];
+                      if (!novo.length) novo = "todos";
+                    }
+                    const fix = listaDe(novo).some((x) =>
+                      ["todos", "esqueletico", "muscular", "prova"].includes(x),
+                    );
                     setConfig({
                       ...config,
-                      sistema: s.id,
-                      modo:
-                        config.modo === "fixacoes" &&
-                        !["todos", "esqueletico", "muscular", "prova"].includes(s.id)
-                          ? "escrever"
-                          : config.modo,
-                    })
-                  }
+                      sistema: novo,
+                      modo: config.modo === "fixacoes" && !fix ? "escrever" : config.modo,
+                    });
+                  }}
                 >
                   <span className="amostra" style={{ background: s.cor }} />
                   {s.nome}
@@ -462,7 +487,8 @@ export default function Quiz() {
               ))}
             </div>
             <p className="peq mut" style={{ marginTop: 6 }}>
-              {maximo} questões possíveis com esta combinação.
+              Toque em vários sistemas para misturar. {maximo} questões possíveis com esta
+              combinação.
             </p>
 
             <h3 style={{ marginTop: 18 }}>Número de questões</h3>
@@ -495,6 +521,7 @@ export default function Quiz() {
               [
                 { id: "todos", nome: "Todos os sistemas" },
                 { id: "prova", nome: "Minha prova" },
+                { id: "varios", nome: "Vários sistemas" },
                 ...SISTEMAS_DO_QUIZ,
               ]
                 .filter((s) => historico[s.id])
@@ -549,7 +576,13 @@ export default function Quiz() {
       config={config}
       rodada={rodada}
       setRodada={setRodada}
-      aoTerminar={(pontos, total) => registrarQuiz(config.sistema, pontos, total)}
+      aoTerminar={(pontos, total) =>
+        registrarQuiz(
+          listaDe(config.sistema).length === 1 ? listaDe(config.sistema)[0] : "varios",
+          pontos,
+          total,
+        )
+      }
       aoRecomecar={() => comecar()}
       aoRefazerErros={(perguntas) => comecar(perguntas)}
       aoSair={() => setRodada(null)}

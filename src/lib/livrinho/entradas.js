@@ -179,9 +179,19 @@ export function entradasDoTexto(texto) {
   const achadas = reconhecer(texto);
   const entradas = [];
   const posFicha = new Map();
-  for (const [id, r] of achadas) {
+  // fichas com o mesmo nome (ex.: "Coração" e o grupo "Coração e pericárdio"): fica uma só
+  const porNome = new Map();
+  for (const id of achadas.keys()) {
     const e = ESTRUTURA_POR_ID[id];
     if (!e) continue;
+    const n = normalizar(e.nome);
+    const atual = porNome.get(n);
+    if (!atual || (e.temModelo && !ESTRUTURA_POR_ID[atual].temModelo)) porNome.set(n, id);
+  }
+  const escolhidas = new Set(porNome.values());
+  for (const [id, r] of achadas) {
+    const e = ESTRUTURA_POR_ID[id];
+    if (!e || !escolhidas.has(id)) continue;
     const pos = Math.min(...[...r.termos.keys()].map((t) => posicaoNoTexto(t)));
     if (pos === Infinity) continue; // só citações ambíguas (ex.: "Atlas de Anatomia")
     posFicha.set(id, pos);
