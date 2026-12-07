@@ -1,0 +1,25 @@
+Atlas Anatômico Humano
+Copyright (c) 2026 Sacimia. Todos os direitos reservados.
+
+1. Conteúdo próprio (todos os direitos reservados)
+   O código-fonte (HTML, CSS e JavaScript em js/ e css/, exceto js/vendor/),
+   as fichas e textos, o banco de questões, o roteiro organizado, as
+   ilustrações e o design do site pertencem ao autor.
+   É permitido visitar e usar o site para estudo pessoal.
+   Sem autorização por escrito do autor, NÃO é permitido copiar,
+   redistribuir, republicar, vender, modificar ou criar obras derivadas
+   deste conteúdo, nem usá-lo para treinar modelos de inteligência
+   artificial.
+
+2. Modelos 3D (licença aberta, não alterável pelo autor)
+   Os modelos em modelos/ derivam do BodyParts3D, © The Database Center
+   for Life Science, licenciados sob Creative Commons Atribuição-Compartilha
+   Igual 2.1 Japão (CC BY-SA 2.1 JP):
+   https://creativecommons.org/licenses/by-sa/2.1/jp/
+   Esses arquivos continuam sob a CC BY-SA, que permite reutilização com
+   atribuição e mesma licença.
+
+3. Bibliotecas de terceiros
+   js/vendor/three: three.js, © 2010-2026 autores do three.js, licença MIT.
+
+Contato para autorização: perfil Sacimia no GitHub (https://github.com/Sacimia).
