@@ -16,6 +16,7 @@ import MARCADORES_ARTICULARES from "../data/marcadores-articulares.json";
 import MARCADORES_ORGAOS from "../data/marcadores-orgaos.json";
 import MARCADORES_FEMININO from "../data/marcadores-feminino.json";
 import M_INTERIOR from "../data/marcadores-interior.json";
+import M_ROTEIRO from "../data/marcadores-roteiro.json";
 import FIXACOES_3D from "../data/fixacoes3d.json";
 import { nomeDoLado } from "../lib/texto";
 import { RotulosContext } from "./rotulos";
@@ -34,6 +35,10 @@ const MARCADORES = {
 };
 // o interior dos órgãos acrescenta acidentes a fichas que já têm marcadores
 for (const [ficha, novos] of Object.entries(M_INTERIOR)) {
+  MARCADORES[ficha] = { ...MARCADORES[ficha], ...novos };
+}
+// acidentes do roteiro prático (scripts/marcadores_roteiro.py)
+for (const [ficha, novos] of Object.entries(M_ROTEIRO)) {
   MARCADORES[ficha] = { ...MARCADORES[ficha], ...novos };
 }
 

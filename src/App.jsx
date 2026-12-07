@@ -1,6 +1,6 @@
 // Estrutura geral: cabeçalho, rotas e rodapé.
 
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { NavLink, Route, Routes, useLocation } from "react-router-dom";
 import Marca from "./components/Marca";
 import { alternarModoRoteiro, escutarCodigo, modoRoteiroLigado } from "./lib/modoRoteiro";
@@ -22,20 +22,76 @@ const Nefron = lazy(() => import("./pages/Nefron"));
 const Respiracao = lazy(() => import("./pages/Respiracao"));
 const Roteiro = lazy(() => import("./pages/Roteiro"));
 
+// menu enxuto: 3 links diretos e 2 grupos (Créditos fica no rodapé)
 const MENU = [
   ["/atlas", "Atlas 3D"],
   ["/estruturas", "Estruturas"],
   ["/sistemas", "Sistemas"],
-  ["/coracao", "Coração"],
-  ["/nefron", "Néfron"],
-  ["/respiracao", "Respiração"],
-  ["/roteiro", "Roteiro"],
-  ["/questoes", "Questões"],
-  ["/quiz", "Quiz 3D"],
-  ["/prova", "Prova"],
-  ["/revisao", "Revisão"],
-  ["/creditos", "Créditos"],
+  [
+    "Animações",
+    [
+      ["/coracao", "Coração", "Ciclo cardíaco"],
+      ["/nefron", "Néfron", "Formação da urina"],
+      ["/respiracao", "Respiração", "Ventilação e trocas"],
+    ],
+  ],
+  [
+    "Estudar",
+    [
+      ["/roteiro", "Roteiro prático", "Itens da prova do laboratório"],
+      ["/quiz", "Quiz 3D", "Inclui o simulado da prova prática"],
+      ["/questoes", "Questões", "Banco de questões e simulados"],
+      ["/revisao", "Revisão", "Cartões com repetição espaçada"],
+      ["/prova", "Preparar a prova", "Plano de estudo"],
+    ],
+  ],
 ];
+
+/** Grupo do menu: abre ao clicar (no celular aparece já aberto, com título). */
+function GrupoDoMenu({ nome, itens, pathname, aoNavegar }) {
+  const [aberto, setAberto] = useState(false);
+  const ativo = itens.some(([rota]) => pathname.startsWith(rota));
+  const caixa = useRef(null);
+  useEffect(() => {
+    if (!aberto) return;
+    const fora = (e) => !caixa.current?.contains(e.target) && setAberto(false);
+    const esc = (e) => e.key === "Escape" && setAberto(false);
+    document.addEventListener("pointerdown", fora);
+    document.addEventListener("keydown", esc);
+    return () => {
+      document.removeEventListener("pointerdown", fora);
+      document.removeEventListener("keydown", esc);
+    };
+  }, [aberto]);
+  return (
+    <div className={"menu-grupo" + (aberto ? " aberto" : "")} ref={caixa}>
+      <button
+        type="button"
+        className={"menu-grupo-botao" + (ativo ? " active" : "")}
+        aria-expanded={aberto}
+        onClick={() => setAberto((v) => !v)}
+      >
+        {nome} <span aria-hidden="true">▾</span>
+      </button>
+      <div className="menu-sub">
+        <span className="menu-sub-titulo">{nome}</span>
+        {itens.map(([rota, rotulo, desc]) => (
+          <NavLink
+            key={rota}
+            to={rota}
+            onClick={() => {
+              setAberto(false);
+              aoNavegar();
+            }}
+          >
+            <b>{rotulo}</b>
+            <small>{desc}</small>
+          </NavLink>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 /** Tema claro/escuro: segue o sistema até o usuário escolher. */
 function useTema() {
@@ -127,11 +183,21 @@ export default function App() {
             className={"menu" + (menuAberto ? " aberto" : "")}
             aria-label="Principal"
           >
-            {MENU.map(([rota, nome]) => (
-              <NavLink key={rota} to={rota} onClick={() => setMenuAberto(false)}>
-                {nome}
-              </NavLink>
-            ))}
+            {MENU.map(([rota, nome]) =>
+              Array.isArray(nome) ? (
+                <GrupoDoMenu
+                  key={rota}
+                  nome={rota}
+                  itens={nome}
+                  pathname={pathname}
+                  aoNavegar={() => setMenuAberto(false)}
+                />
+              ) : (
+                <NavLink key={rota} to={rota} onClick={() => setMenuAberto(false)}>
+                  {nome}
+                </NavLink>
+              ),
+            )}
           </nav>
 
           <button
@@ -189,7 +255,7 @@ export default function App() {
       )}
 
       <footer className="rodape">
-        Modelos 3D: BodyParts3D © 2008 Life Science Integrated Database Center, licença CC
+        <NavLink to="/creditos">Créditos e referências</NavLink> · Modelos 3D: BodyParts3D © 2008 Life Science Integrated Database Center, licença CC
         BY-SA 2.1 JP. Material de estudo; não substitui livros-texto nem a orientação
         docente.
       </footer>

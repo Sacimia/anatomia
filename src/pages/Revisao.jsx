@@ -14,6 +14,8 @@ import { SISTEMAS } from "../data/sistemas";
 import { ESTRUTURAS, ESTRUTURA_POR_ID } from "../data/estruturas";
 import { nomeDoLado } from "../lib/texto";
 import { useAtlas } from "../store/useAtlas";
+import { modoRoteiroLigado } from "../lib/modoRoteiro";
+import { estaNoRoteiro } from "../lib/roteiroFichas";
 
 const AVALIACOES = [
   { nota: 1, nome: "Errei", dica: "volta em 10 min", classe: "erro" },
@@ -65,6 +67,7 @@ export default function Revisao() {
             e.sexo !== useAtlas.getState().sexo
           ) &&
           e.sistema !== "tegumentar" &&
+          (!modoRoteiroLigado() || estaNoRoteiro(e)) &&
           (sistema === "todos" || e.sistema === sistema),
       ),
     [sistema],
@@ -96,6 +99,10 @@ export default function Revisao() {
           diga como foi. Cartões difíceis voltam logo, os fáceis espaçam cada vez mais.
         </p>
       </div>
+
+        {modoRoteiroLigado() && (
+          <p className="aviso">🎮 <b>Modo roteiro:</b> só cartões de estruturas do roteiro prático.</p>
+        )}
 
       <div className="grade g2">
         <div className="cartao">

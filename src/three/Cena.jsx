@@ -269,6 +269,8 @@ export default function Cena({
   const deslocamento = CENTRO_DO_CORPO.map((v) => -v);
   const inicial = useMemo(() => ({ vista: vistaInicial }), [vistaInicial]);
   const acoesRef = useRef(null);
+  const toqueRef = useRef(null); // "toque e segure" no celular
+  const apagarRef = useRef(null);
   const bussolaRef = useRef({});
   const [orientacao, setOrientacao] = useState(null);
   const mudarOrientacao = useCallback(
@@ -402,9 +404,43 @@ export default function Cena({
           }}
           onPointerMove={(e) => {
             e.stopPropagation();
+            const tipo = e.nativeEvent?.pointerType;
+            if (tipo === "touch") {
+              // dedo andou: é um giro do modelo, não um "toque e segure"
+              const t = toqueRef.current;
+              if (t && Math.hypot(e.clientX - t.x, e.clientY - t.y) > 10) {
+                clearTimeout(t.timer);
+                toqueRef.current = null;
+              }
+              return;
+            }
             aoPassar?.({ dados: e.object.userData, x: e.clientX, y: e.clientY });
           }}
-          onPointerOut={() => aoPassar?.(null)}
+          onPointerDown={(e) => {
+            if (e.nativeEvent?.pointerType !== "touch" || !aoPassar) return;
+            // celular: tocar e segurar sobre uma peça mostra o nome dela
+            clearTimeout(toqueRef.current?.timer);
+            const dados = e.object.userData;
+            const x = e.clientX;
+            const y = e.clientY;
+            toqueRef.current = {
+              x,
+              y,
+              timer: setTimeout(() => {
+                aoPassar({ dados, x, y, toque: true });
+                navigator.vibrate?.(15);
+                clearTimeout(apagarRef.current);
+                apagarRef.current = setTimeout(() => aoPassar(null), 2500);
+              }, 420),
+            };
+          }}
+          onPointerUp={() => {
+            clearTimeout(toqueRef.current?.timer);
+            toqueRef.current = null;
+          }}
+          onPointerOut={(e) => {
+            if (e.nativeEvent?.pointerType !== "touch") aoPassar?.(null);
+          }}
           onDoubleClick={(e) => {
             // duplo clique: a rotação passa a ser em torno do ponto clicado
             e.stopPropagation();

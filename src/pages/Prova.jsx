@@ -27,6 +27,8 @@ import {
   questoesNoPlano,
 } from "../lib/prova/plano";
 import { normalizar } from "../lib/respostas";
+import { modoRoteiroLigado } from "../lib/modoRoteiro";
+import { planoDoRoteiro } from "../lib/roteiroFichas";
 
 const MAX_CHAMADAS_TEXTO = 40;
 const MAX_IMAGENS = 80;
@@ -292,6 +294,29 @@ export default function Prova() {
           cair, completa com o que costuma vir junto e monta o treino com o banco de
           questões e o Quiz 3D.
         </p>
+      </div>
+
+      <div className="cartao" style={{ marginBottom: 16 }}>
+        <div className="linha">
+          <div style={{ flex: 1, minWidth: 220 }}>
+            <b>📋 Prova prática de Anatomia Humana Básica</b>
+            <p className="mut peq" style={{ margin: "4px 0 0" }}>
+              Monte o plano direto com o roteiro do laboratório, sem enviar arquivos. Depois
+              treine pelo banco de questões ou pelo Quiz 3D, opção “Minha prova”.
+            </p>
+          </div>
+          <button
+            className="btn pri"
+            onClick={() => {
+              const novo = planoDoRoteiro();
+              setPlano(novo);
+              salvarProva({ analise, plano: novo });
+              setAviso("Plano montado com o roteiro prático.");
+            }}
+          >
+            Usar o roteiro como plano
+          </button>
+        </div>
       </div>
 
       <div className="grade g2">

@@ -38,19 +38,16 @@ export default function Inicio() {
             <Link className="btn pri" to="/atlas">
               Abrir o atlas 3D
             </Link>
-            <Link className="btn" to="/atlas?sistema=tegumentar&corpo=feminino">
-              ♀ Corpo feminino
-            </Link>
-            <Link className="btn" to="/estruturas">
-              Índice de estruturas
-            </Link>
-            <Link className="btn" to="/revisao">
-              Revisar com cartões
-            </Link>
             <Link className="btn" to="/roteiro">
-              📋 Roteiro prático (prova)
+              📋 Estudar para a prova
             </Link>
           </div>
+          <p className="capa-atalhos">
+            <Link to="/estruturas">Índice de estruturas</Link>
+            <Link to="/quiz">Simulado prático</Link>
+            <Link to="/revisao">Cartões de revisão</Link>
+            <Link to="/atlas?sistema=tegumentar&corpo=feminino">Corpo feminino</Link>
+          </p>
 
           <div className="numeros">
             <div>

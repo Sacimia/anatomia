@@ -927,77 +927,90 @@
    {
     "tipo": "processo",
     "nome": "Arco zigomático",
-    "desc": "Ponte óssea da face lateral do crânio formada pelo processo zigomático do temporal e pelo processo temporal do zigomático; dá origem ao músculo masseter."
+    "desc": "Ponte óssea da face lateral do crânio formada pelo processo zigomático do temporal e pelo processo temporal do zigomático; dá origem ao músculo masseter.",
+    "marcador": "arco-zigomatico"
    }
   ],
   "mandibula": [
    {
     "tipo": "parte",
     "nome": "Ramo da mandíbula",
-    "desc": "Parte vertical, de cada lado, que sobe do ângulo até os processos coronoide e condilar; na face interna fica o forame da mandíbula."
+    "desc": "Parte vertical, de cada lado, que sobe do ângulo até os processos coronoide e condilar; na face interna fica o forame da mandíbula.",
+    "marcador": "ramo-da-mandibula"
    },
    {
     "tipo": "parte",
     "nome": "Corpo da mandíbula",
-    "desc": "Parte horizontal em forma de U que sustenta os dentes inferiores (parte alveolar)."
+    "desc": "Parte horizontal em forma de U que sustenta os dentes inferiores (parte alveolar).",
+    "marcador": "corpo-da-mandibula"
    }
   ],
   "osso-do-quadril": [
    {
     "tipo": "parte",
     "nome": "Ílio",
-    "desc": "Parte superior e mais larga do osso do quadril; forma a asa do ílio e a parte de cima do acetábulo."
+    "desc": "Parte superior e mais larga do osso do quadril; forma a asa do ílio e a parte de cima do acetábulo.",
+    "marcador": "ilio"
    },
    {
     "tipo": "parte",
     "nome": "Asa do ílio",
-    "desc": "Lâmina larga e achatada do ílio, com a fossa ilíaca na face interna e a crista ilíaca na margem superior."
+    "desc": "Lâmina larga e achatada do ílio, com a fossa ilíaca na face interna e a crista ilíaca na margem superior.",
+    "marcador": "asa-do-ilio"
    },
    {
     "tipo": "parte",
     "nome": "Ísquio",
-    "desc": "Parte posteroinferior do osso do quadril; forma o túber isquiático, onde nos apoiamos ao sentar."
+    "desc": "Parte posteroinferior do osso do quadril; forma o túber isquiático, onde nos apoiamos ao sentar.",
+    "marcador": "isquio"
    },
    {
     "tipo": "parte",
     "nome": "Púbis",
-    "desc": "Parte anteroinferior; os dois púbis se unem na sínfise púbica e delimitam o forame obturado com o ísquio."
+    "desc": "Parte anteroinferior; os dois púbis se unem na sínfise púbica e delimitam o forame obturado com o ísquio.",
+    "marcador": "pubis"
    }
   ],
   "latissimo-do-dorso": [
    {
     "tipo": "parte",
     "nome": "Aponeurose toracolombar",
-    "desc": "Lâmina tendínea larga na região lombar por onde o latíssimo do dorso se prende às vértebras, ao sacro e à crista ilíaca; envolve também os músculos profundos do dorso."
+    "desc": "Lâmina tendínea larga na região lombar por onde o latíssimo do dorso se prende às vértebras, ao sacro e à crista ilíaca; envolve também os músculos profundos do dorso.",
+    "marcador": "aponeurose-toracolombar"
    }
   ],
   "biceps-braquial": [
    {
     "tipo": "parte",
     "nome": "Cabeça longa",
-    "desc": "Origem no tubérculo supraglenoidal da escápula; o tendão corre dentro da articulação do ombro e no sulco intertubercular."
+    "desc": "Origem no tubérculo supraglenoidal da escápula; o tendão corre dentro da articulação do ombro e no sulco intertubercular.",
+    "marcador": "cabeca-longa-biceps"
    },
    {
     "tipo": "parte",
     "nome": "Cabeça curta",
-    "desc": "Origem no ápice do processo coracoide, junto ao coracobraquial."
+    "desc": "Origem no ápice do processo coracoide, junto ao coracobraquial.",
+    "marcador": "cabeca-curta-biceps"
    }
   ],
   "triceps-braquial": [
    {
     "tipo": "parte",
     "nome": "Cabeça longa",
-    "desc": "Origem no tubérculo infraglenoidal da escápula; a única que cruza o ombro."
+    "desc": "Origem no tubérculo infraglenoidal da escápula; a única que cruza o ombro.",
+    "marcador": "cabeca-longa-triceps"
    },
    {
     "tipo": "parte",
     "nome": "Cabeça lateral",
-    "desc": "Origem na face posterior do úmero, acima do sulco do nervo radial."
+    "desc": "Origem na face posterior do úmero, acima do sulco do nervo radial.",
+    "marcador": "cabeca-lateral-triceps"
    },
    {
     "tipo": "parte",
     "nome": "Cabeça medial",
-    "desc": "Origem na face posterior do úmero, abaixo do sulco do nervo radial; a mais profunda."
+    "desc": "Origem na face posterior do úmero, abaixo do sulco do nervo radial; a mais profunda.",
+    "marcador": "cabeca-medial-triceps"
    }
   ],
   "telencefalo": [
@@ -1056,65 +1069,76 @@
    {
     "tipo": "parte",
     "nome": "Quiasma óptico",
-    "desc": "Cruzamento das fibras nasais dos nervos ópticos, na frente do hipotálamo e acima da hipófise; lesão aqui causa hemianopsia bitemporal."
+    "desc": "Cruzamento das fibras nasais dos nervos ópticos, na frente do hipotálamo e acima da hipófise; lesão aqui causa hemianopsia bitemporal.",
+    "marcador": "quiasma-optico"
    }
   ],
   "mesencefalo": [
    {
     "tipo": "parte",
     "nome": "Pedúnculos cerebrais",
-    "desc": "Grandes colunas anteriores do mesencéfalo, por onde descem os tratos do córtex para o tronco e a medula."
+    "desc": "Grandes colunas anteriores do mesencéfalo, por onde descem os tratos do córtex para o tronco e a medula.",
+    "marcador": "pedunculos-cerebrais"
    },
    {
     "tipo": "parte",
     "nome": "Colículos superiores",
-    "desc": "Saliências do teto do mesencéfalo ligadas a reflexos visuais (movimentos dos olhos e da cabeça)."
+    "desc": "Saliências do teto do mesencéfalo ligadas a reflexos visuais (movimentos dos olhos e da cabeça).",
+    "marcador": "coliculos-superiores"
    },
    {
     "tipo": "parte",
     "nome": "Colículos inferiores",
-    "desc": "Saliências do teto do mesencéfalo que fazem parte da via auditiva."
+    "desc": "Saliências do teto do mesencéfalo que fazem parte da via auditiva.",
+    "marcador": "coliculos-inferiores"
    },
    {
     "tipo": "forame",
     "nome": "Aqueduto do mesencéfalo",
-    "desc": "Canal estreito que liga o III ao IV ventrículo; sua obstrução causa hidrocefalia."
+    "desc": "Canal estreito que liga o III ao IV ventrículo; sua obstrução causa hidrocefalia.",
+    "marcador": "aqueduto-do-mesencefalo"
    }
   ],
   "ponte": [
    {
     "tipo": "parte",
     "nome": "Pedúnculo cerebelar médio",
-    "desc": "Grande feixe que liga a ponte ao cerebelo, levando as informações do córtex cerebral."
+    "desc": "Grande feixe que liga a ponte ao cerebelo, levando as informações do córtex cerebral.",
+    "marcador": "pedunculo-cerebelar-medio"
    },
    {
     "tipo": "seio",
     "nome": "Quarto ventrículo",
-    "desc": "Cavidade entre ponte e bulbo, à frente, e cerebelo, atrás; recebe o líquor do aqueduto do mesencéfalo."
+    "desc": "Cavidade entre ponte e bulbo, à frente, e cerebelo, atrás; recebe o líquor do aqueduto do mesencéfalo.",
+    "marcador": "quarto-ventriculo"
    }
   ],
   "bulbo": [
    {
     "tipo": "parte",
     "nome": "Pirâmides",
-    "desc": "Saliências na face anterior do bulbo formadas pelo trato corticospinal; na parte inferior a maioria das fibras cruza (decussação das pirâmides)."
+    "desc": "Saliências na face anterior do bulbo formadas pelo trato corticospinal; na parte inferior a maioria das fibras cruza (decussação das pirâmides).",
+    "marcador": "piramides-bulbo"
    },
    {
     "tipo": "parte",
     "nome": "Olivas",
-    "desc": "Saliências ovais laterais às pirâmides, onde ficam os núcleos olivares inferiores, ligados ao cerebelo."
+    "desc": "Saliências ovais laterais às pirâmides, onde ficam os núcleos olivares inferiores, ligados ao cerebelo.",
+    "marcador": "olivas"
    }
   ],
   "cerebelo": [
    {
     "tipo": "parte",
     "nome": "Hemisférios do cerebelo",
-    "desc": "Partes laterais, ligadas ao planejamento e à coordenação dos movimentos dos membros."
+    "desc": "Partes laterais, ligadas ao planejamento e à coordenação dos movimentos dos membros.",
+    "marcador": "hemisferios-do-cerebelo"
    },
    {
     "tipo": "parte",
     "nome": "Verme do cerebelo",
-    "desc": "Parte mediana estreita, ligada ao equilíbrio e à postura do tronco."
+    "desc": "Parte mediana estreita, ligada ao equilíbrio e à postura do tronco.",
+    "marcador": "verme-do-cerebelo"
    }
   ],
   "arterias-do-encefalo": [
@@ -1133,37 +1157,44 @@
    {
     "tipo": "parte",
     "nome": "Base do coração",
-    "desc": "Face posterior, voltada para trás e para a direita; formada principalmente pelo átrio esquerdo, onde chegam as veias pulmonares."
+    "desc": "Face posterior, voltada para trás e para a direita; formada principalmente pelo átrio esquerdo, onde chegam as veias pulmonares.",
+    "marcador": "base-do-coracao"
    },
    {
     "tipo": "parte",
     "nome": "Ápice do coração",
-    "desc": "Ponta formada pelo ventrículo esquerdo, voltada para a esquerda e para a frente, no 5º espaço intercostal esquerdo (onde se palpa o ictus)."
+    "desc": "Ponta formada pelo ventrículo esquerdo, voltada para a esquerda e para a frente, no 5º espaço intercostal esquerdo (onde se palpa o ictus).",
+    "marcador": "apice-do-coracao"
    },
    {
     "tipo": "fossa",
     "nome": "Face esternocostal",
-    "desc": "Face anterior, atrás do esterno; formada principalmente pelo ventrículo direito."
+    "desc": "Face anterior, atrás do esterno; formada principalmente pelo ventrículo direito.",
+    "marcador": "face-esternocostal"
    },
    {
     "tipo": "fossa",
     "nome": "Face diafragmática",
-    "desc": "Face inferior, apoiada no diafragma; formada pelos dois ventrículos, sobretudo o esquerdo."
+    "desc": "Face inferior, apoiada no diafragma; formada pelos dois ventrículos, sobretudo o esquerdo.",
+    "marcador": "face-diafragmatica-coracao"
    },
    {
     "tipo": "fossa",
     "nome": "Faces pulmonares",
-    "desc": "Faces laterais direita e esquerda, encostadas nos pulmões; a esquerda deixa a impressão cardíaca no pulmão esquerdo."
+    "desc": "Faces laterais direita e esquerda, encostadas nos pulmões; a esquerda deixa a impressão cardíaca no pulmão esquerdo.",
+    "marcador": "faces-pulmonares"
    },
    {
     "tipo": "parte",
     "nome": "Aurícula direita",
-    "desc": "Pequena bolsa do átrio direito que se projeta para a frente, cobrindo a origem da aorta."
+    "desc": "Pequena bolsa do átrio direito que se projeta para a frente, cobrindo a origem da aorta.",
+    "marcador": "auricula-direita"
    },
    {
     "tipo": "parte",
     "nome": "Aurícula esquerda",
-    "desc": "Bolsa do átrio esquerdo ao lado do tronco pulmonar; local comum de formação de coágulos na fibrilação atrial."
+    "desc": "Bolsa do átrio esquerdo ao lado do tronco pulmonar; local comum de formação de coágulos na fibrilação atrial.",
+    "marcador": "auricula-esquerda"
    },
    {
     "tipo": "camada",
@@ -1190,133 +1221,156 @@
    {
     "tipo": "ostio",
     "nome": "Valva atrioventricular direita (tricúspide)",
-    "desc": "Entre átrio e ventrículo direitos; três cúspides (anterior, posterior e septal)."
+    "desc": "Entre átrio e ventrículo direitos; três cúspides (anterior, posterior e septal).",
+    "marcador": "valva-tricuspide"
    },
    {
     "tipo": "ostio",
     "nome": "Valva atrioventricular esquerda (mitral ou bicúspide)",
-    "desc": "Entre átrio e ventrículo esquerdos; duas cúspides (anterior e posterior)."
+    "desc": "Entre átrio e ventrículo esquerdos; duas cúspides (anterior e posterior).",
+    "marcador": "valva-mitral"
    },
    {
     "tipo": "ostio",
     "nome": "Valva do tronco pulmonar",
-    "desc": "Na saída do ventrículo direito; três válvulas semilunares."
+    "desc": "Na saída do ventrículo direito; três válvulas semilunares.",
+    "marcador": "valva-do-tronco-pulmonar"
    },
    {
     "tipo": "ostio",
     "nome": "Valva da aorta",
-    "desc": "Na saída do ventrículo esquerdo; três válvulas semilunares; atrás de duas delas nascem as artérias coronárias."
+    "desc": "Na saída do ventrículo esquerdo; três válvulas semilunares; atrás de duas delas nascem as artérias coronárias.",
+    "marcador": "valva-da-aorta"
    }
   ],
   "arterias-coronarias": [
    {
     "tipo": "parte",
     "nome": "Artéria coronária direita",
-    "desc": "Nasce do seio aórtico direito, corre no sulco coronário direito e irriga átrio e ventrículo direitos e, em geral, o nó sinoatrial e o atrioventricular."
+    "desc": "Nasce do seio aórtico direito, corre no sulco coronário direito e irriga átrio e ventrículo direitos e, em geral, o nó sinoatrial e o atrioventricular.",
+    "marcador": "coronaria-direita"
    },
    {
     "tipo": "parte",
     "nome": "Artéria coronária esquerda",
-    "desc": "Nasce do seio aórtico esquerdo e logo se divide em ramo interventricular anterior (descendente anterior) e ramo circunflexo."
+    "desc": "Nasce do seio aórtico esquerdo e logo se divide em ramo interventricular anterior (descendente anterior) e ramo circunflexo.",
+    "marcador": "coronaria-esquerda"
    }
   ],
   "aorta": [
    {
     "tipo": "parte",
     "nome": "Parte ascendente da aorta",
-    "desc": "Primeiro trecho, que sai do ventrículo esquerdo; dá origem às artérias coronárias direita e esquerda."
+    "desc": "Primeiro trecho, que sai do ventrículo esquerdo; dá origem às artérias coronárias direita e esquerda.",
+    "marcador": "parte-ascendente-aorta"
    },
    {
     "tipo": "parte",
     "nome": "Arco da aorta",
-    "desc": "Curva sobre o brônquio principal esquerdo; dá, nesta ordem, o tronco braquiocefálico, a carótida comum esquerda e a subclávia esquerda."
+    "desc": "Curva sobre o brônquio principal esquerdo; dá, nesta ordem, o tronco braquiocefálico, a carótida comum esquerda e a subclávia esquerda.",
+    "marcador": "arco-da-aorta"
    },
    {
     "tipo": "parte",
     "nome": "Parte descendente da aorta",
-    "desc": "Continua o arco para baixo, à esquerda da coluna; divide-se em parte torácica e abdominal."
+    "desc": "Continua o arco para baixo, à esquerda da coluna; divide-se em parte torácica e abdominal.",
+    "marcador": "parte-descendente-aorta"
    },
    {
     "tipo": "parte",
     "nome": "Parte torácica da aorta",
-    "desc": "Trecho do tórax, no mediastino posterior; dá artérias intercostais posteriores, brônquicas e esofágicas."
+    "desc": "Trecho do tórax, no mediastino posterior; dá artérias intercostais posteriores, brônquicas e esofágicas.",
+    "marcador": "parte-toracica-aorta"
    },
    {
     "tipo": "parte",
     "nome": "Parte abdominal da aorta",
-    "desc": "Do hiato aórtico do diafragma (T12) até L4, onde se divide nas artérias ilíacas comuns."
+    "desc": "Do hiato aórtico do diafragma (T12) até L4, onde se divide nas artérias ilíacas comuns.",
+    "marcador": "parte-abdominal-aorta"
    }
   ],
   "carotida-comum": [
    {
     "tipo": "parte",
     "nome": "Artéria carótida comum direita",
-    "desc": "Ramo do tronco braquiocefálico."
+    "desc": "Ramo do tronco braquiocefálico.",
+    "marcador": "carotida-comum-direita"
    },
    {
     "tipo": "parte",
     "nome": "Artéria carótida comum esquerda",
-    "desc": "Segundo ramo do arco da aorta."
+    "desc": "Segundo ramo do arco da aorta.",
+    "marcador": "carotida-comum-esquerda"
    }
   ],
   "arteria-subclavia": [
    {
     "tipo": "parte",
     "nome": "Artéria subclávia direita",
-    "desc": "Ramo do tronco braquiocefálico."
+    "desc": "Ramo do tronco braquiocefálico.",
+    "marcador": "subclavia-direita"
    },
    {
     "tipo": "parte",
     "nome": "Artéria subclávia esquerda",
-    "desc": "Terceiro ramo do arco da aorta."
+    "desc": "Terceiro ramo do arco da aorta.",
+    "marcador": "subclavia-esquerda"
    }
   ],
   "tronco-pulmonar": [
    {
     "tipo": "parte",
     "nome": "Artéria pulmonar direita",
-    "desc": "Ramo mais longo; passa sob o arco da aorta até o hilo do pulmão direito."
+    "desc": "Ramo mais longo; passa sob o arco da aorta até o hilo do pulmão direito.",
+    "marcador": "arteria-pulmonar-direita"
    },
    {
     "tipo": "parte",
     "nome": "Artéria pulmonar esquerda",
-    "desc": "Ramo mais curto, até o hilo do pulmão esquerdo."
+    "desc": "Ramo mais curto, até o hilo do pulmão esquerdo.",
+    "marcador": "arteria-pulmonar-esquerda"
    }
   ],
   "arterias-iliacas": [
    {
     "tipo": "parte",
     "nome": "Artéria ilíaca comum",
-    "desc": "Ramo terminal da aorta (em L4); divide-se em ilíaca interna e externa na frente da articulação sacroilíaca."
+    "desc": "Ramo terminal da aorta (em L4); divide-se em ilíaca interna e externa na frente da articulação sacroilíaca.",
+    "marcador": "iliaca-comum"
    },
    {
     "tipo": "parte",
     "nome": "Artéria ilíaca interna",
-    "desc": "Irriga as vísceras pélvicas, o períneo e a região glútea."
+    "desc": "Irriga as vísceras pélvicas, o períneo e a região glútea.",
+    "marcador": "iliaca-interna"
    },
    {
     "tipo": "parte",
     "nome": "Artéria ilíaca externa",
-    "desc": "Passa sob o ligamento inguinal e passa a se chamar artéria femoral."
+    "desc": "Passa sob o ligamento inguinal e passa a se chamar artéria femoral.",
+    "marcador": "iliaca-externa"
    }
   ],
   "traqueia": [
    {
     "tipo": "camada",
     "nome": "Músculo traqueal",
-    "desc": "Músculo liso na parede posterior (membranácea), unindo as pontas dos anéis em C; contrai na tosse."
+    "desc": "Músculo liso na parede posterior (membranácea), unindo as pontas dos anéis em C; contrai na tosse.",
+    "marcador": "musculo-traqueal"
    },
    {
     "tipo": "camada",
     "nome": "Ligamentos anulares",
-    "desc": "Faixas de tecido fibroelástico que unem um anel cartilagíneo ao seguinte e dão flexibilidade à traqueia."
+    "desc": "Faixas de tecido fibroelástico que unem um anel cartilagíneo ao seguinte e dão flexibilidade à traqueia.",
+    "marcador": "ligamentos-anulares"
    }
   ],
   "bronquios": [
    {
     "tipo": "parte",
     "nome": "Brônquios segmentares",
-    "desc": "Ramos dos brônquios lobares, um para cada segmento broncopulmonar (10 no pulmão direito e 8 a 10 no esquerdo)."
+    "desc": "Ramos dos brônquios lobares, um para cada segmento broncopulmonar (10 no pulmão direito e 8 a 10 no esquerdo).",
+    "marcador": "bronquios-segmentares"
    }
   ],
   "pulmao-direito": [
@@ -1374,74 +1428,86 @@
    {
     "tipo": "parte",
     "nome": "Parte cervical",
-    "desc": "Do fim da faringe (C6) até a entrada do tórax, atrás da traqueia."
+    "desc": "Do fim da faringe (C6) até a entrada do tórax, atrás da traqueia.",
+    "marcador": "esofago-parte-cervical"
    },
    {
     "tipo": "parte",
     "nome": "Parte torácica",
-    "desc": "No mediastino posterior, atrás do átrio esquerdo; a mais longa."
+    "desc": "No mediastino posterior, atrás do átrio esquerdo; a mais longa.",
+    "marcador": "esofago-parte-toracica"
    },
    {
     "tipo": "parte",
     "nome": "Parte abdominal",
-    "desc": "Curto trecho após o hiato esofágico do diafragma (T10), até a cárdia do estômago."
+    "desc": "Curto trecho após o hiato esofágico do diafragma (T10), até a cárdia do estômago.",
+    "marcador": "esofago-parte-abdominal"
    }
   ],
   "reto": [
    {
     "tipo": "parte",
     "nome": "Canal anal",
-    "desc": "Últimos 3–4 cm do intestino, abaixo do músculo levantador do ânus, com os esfíncteres interno (liso) e externo (estriado)."
+    "desc": "Últimos 3–4 cm do intestino, abaixo do músculo levantador do ânus, com os esfíncteres interno (liso) e externo (estriado).",
+    "marcador": "canal-anal"
    }
   ],
   "figado": [
    {
     "tipo": "fossa",
     "nome": "Face diafragmática",
-    "desc": "Face lisa, convexa, voltada para cima e para a frente, contra o diafragma; o ligamento falciforme a divide em lobos direito e esquerdo."
+    "desc": "Face lisa, convexa, voltada para cima e para a frente, contra o diafragma; o ligamento falciforme a divide em lobos direito e esquerdo.",
+    "marcador": "face-diafragmatica-figado"
    },
    {
     "tipo": "fossa",
     "nome": "Face visceral",
-    "desc": "Face inferior, em contato com estômago, duodeno, colo e rim direito; nela ficam a porta do fígado, a vesícula e os lobos quadrado e caudado."
+    "desc": "Face inferior, em contato com estômago, duodeno, colo e rim direito; nela ficam a porta do fígado, a vesícula e os lobos quadrado e caudado.",
+    "marcador": "face-visceral-figado"
    },
    {
     "tipo": "parte",
     "nome": "Ligamento falciforme",
-    "desc": "Prega de peritônio que prende o fígado à parede anterior do abdome e ao diafragma."
+    "desc": "Prega de peritônio que prende o fígado à parede anterior do abdome e ao diafragma.",
+    "marcador": "ligamento-falciforme"
    },
    {
     "tipo": "parte",
     "nome": "Ligamento redondo do fígado",
-    "desc": "Cordão fibroso na margem livre do ligamento falciforme; é o resto da veia umbilical do feto."
+    "desc": "Cordão fibroso na margem livre do ligamento falciforme; é o resto da veia umbilical do feto.",
+    "marcador": "ligamento-redondo-figado"
    }
   ],
   "pancreas": [
    {
     "tipo": "parte",
     "nome": "Colo do pâncreas",
-    "desc": "Parte estreita entre cabeça e corpo, à frente da veia porta e dos vasos mesentéricos superiores."
+    "desc": "Parte estreita entre cabeça e corpo, à frente da veia porta e dos vasos mesentéricos superiores.",
+    "marcador": "colo-do-pancreas"
    }
   ],
   "lingua": [
    {
     "tipo": "parte",
     "nome": "Corpo da língua",
-    "desc": "Dois terços anteriores, móveis, na cavidade oral; separado da raiz pelo sulco terminal em V."
+    "desc": "Dois terços anteriores, móveis, na cavidade oral; separado da raiz pelo sulco terminal em V.",
+    "marcador": "corpo-da-lingua"
    }
   ],
   "faringe": [
    {
     "tipo": "ostio",
     "nome": "Óstio faríngeo da tuba auditiva",
-    "desc": "Abertura na parede lateral da nasofaringe que comunica com a orelha média e iguala a pressão do tímpano."
+    "desc": "Abertura na parede lateral da nasofaringe que comunica com a orelha média e iguala a pressão do tímpano.",
+    "marcador": "ostio-tuba-auditiva"
    }
   ],
   "vias-biliares": [
    {
     "tipo": "parte",
     "nome": "Ducto hepático comum",
-    "desc": "União dos ductos hepáticos direito e esquerdo; junta-se ao ducto cístico para formar o colédoco."
+    "desc": "União dos ductos hepáticos direito e esquerdo; junta-se ao ducto cístico para formar o colédoco.",
+    "marcador": "ducto-hepatico-comum"
    }
   ],
   "penis": [

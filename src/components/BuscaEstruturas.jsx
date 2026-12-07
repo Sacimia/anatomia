@@ -5,7 +5,7 @@ import { ESTRUTURAS } from "../data/estruturas";
 import { buscarEstruturas } from "../lib/texto";
 import Amostra from "./Amostra";
 
-export default function BuscaEstruturas({ aoEscolher, placeholder }) {
+export default function BuscaEstruturas({ aoEscolher, placeholder, autoFoco, aoFechar }) {
   const [texto, setTexto] = useState("");
   const [ativo, setAtivo] = useState(0);
   const [aberto, setAberto] = useState(false);
@@ -22,6 +22,7 @@ export default function BuscaEstruturas({ aoEscolher, placeholder }) {
   }
 
   function aoTeclar(e) {
+    if (e.key === "Escape" && aoFechar && (!texto || !aberto)) return aoFechar();
     if (!resultados.length) return;
     if (e.key === "ArrowDown") {
       e.preventDefault();
@@ -49,6 +50,7 @@ export default function BuscaEstruturas({ aoEscolher, placeholder }) {
           setAberto(true);
         }}
         onFocus={() => setAberto(true)}
+        autoFocus={autoFoco}
         onKeyDown={aoTeclar}
       />
       {aberto && texto.trim() && (

@@ -29,6 +29,8 @@ import { ESTRUTURAS, ESTRUTURA_POR_ID } from "../data/estruturas";
 import { nomeDoLado } from "../lib/texto";
 import { conferir, dica, variantes } from "../lib/respostas";
 import { useAtlas } from "../store/useAtlas";
+import { modoRoteiroLigado } from "../lib/modoRoteiro";
+import { estaNoRoteiro, ACIDENTES_DO_ROTEIRO, FICHAS_DO_ROTEIRO } from "../lib/roteiroFichas";
 import M_OSSOS from "../data/marcadores.json";
 import M_NERVOS from "../data/marcadores-nervos.json";
 import M_ARTIC from "../data/marcadores-articulares.json";
@@ -98,6 +100,8 @@ function embaralhar(lista) {
 
 const sorteio = (lista) => lista[Math.floor(Math.random() * lista.length)];
 
+const MODO_ROTEIRO = modoRoteiroLigado();
+
 /** Sistemas em que a peça mostrada depende do sexo do modelo (uretra, pele). */
 const SO_UM_SEXO = new Set(["urinario", "tegumentar"]);
 
@@ -110,6 +114,8 @@ function fichasDaProva() {
 
 /** A ficha entra no "sistema" escolhido (um sistema, todos, ou a prova). */
 function noSistema(e, sistema, prova) {
+  // modo roteiro (código secreto): só o que está no roteiro prático
+  if (MODO_ROTEIRO && !estaNoRoteiro(e)) return false;
   if (sistema === "todos") return true;
   if (sistema === "prova") return prova.has(e.id) || (e.grupo && prova.has(e.grupo));
   return e.sistema === sistema;
@@ -133,6 +139,7 @@ function acidentesDoSistema(sistema) {
     if (!noSistema(e, sistema, prova)) continue;
     if (!e.nos?.length || !MARCADORES[e.id]) continue;
     for (const ac of e.acidentes || []) {
+      if (MODO_ROTEIRO && !ACIDENTES_DO_ROTEIRO.has(`${e.id}|${ac.nome}`)) continue;
       if (ac.marcador && MARCADORES[e.id][ac.marcador])
         saida.push({ ficha: e, acidente: ac });
     }
@@ -148,6 +155,7 @@ function fixacoesDoSistema(sistema) {
   for (const [id, lista] of Object.entries(FIXACOES_3D)) {
     const musculo = ESTRUTURA_POR_ID[id];
     if (!musculo) continue;
+    if (MODO_ROTEIRO && !FICHAS_DO_ROTEIRO.has(id)) continue;
     for (const f of lista)
       if (ESTRUTURA_POR_ID[f.osso] && (!prova || prova.has(id) || prova.has(f.osso)))
         saida.push({ musculo, f });
@@ -232,6 +240,60 @@ function montarPerguntas(sistema, modo, quantidade) {
     });
 }
 
+/**
+ * Simulado de prova prática: estações com estruturas e acidentes do roteiro,
+ * misturados como na prova do laboratório (sempre só o roteiro).
+ */
+function montarProvaPratica(quantidade) {
+  const sexo = useAtlas.getState().sexo;
+  const pecas = PECAS.filter(
+    (e) =>
+      estaNoRoteiro(e) && (!e.sexo || e.sexo === sexo || !SO_UM_SEXO.has(e.sistema)),
+  );
+  const acidentes = [];
+  for (const e of ESTRUTURAS) {
+    if (!e.nos?.length || !MARCADORES[e.id]) continue;
+    for (const ac of e.acidentes || [])
+      if (
+        ac.marcador &&
+        MARCADORES[e.id][ac.marcador] &&
+        ACIDENTES_DO_ROTEIRO.has(`${e.id}|${ac.nome}`)
+      )
+        acidentes.push({ ficha: e, acidente: ac });
+  }
+  const nAc = Math.min(acidentes.length, Math.round(quantidade * 0.4));
+  const estacoes = [
+    ...embaralhar(pecas)
+      .slice(0, quantidade - nAc)
+      .map((alvo) => ({
+        tipo: "escrever",
+        sistema: alvo.sistema,
+        alvo: alvo.id,
+        lado: alvo.lados.length ? sorteio(alvo.lados) : "",
+        resposta: alvo.nome,
+        aceitas: variantes(alvo.nome, alvo.latim),
+      })),
+    ...embaralhar(acidentes)
+      .slice(0, nAc)
+      .map(({ ficha, acidente }) => {
+        const porLado = MARCADORES[ficha.id][acidente.marcador];
+        const lado = sorteio(Object.keys(porLado));
+        return {
+          tipo: "acidentes",
+          sistema: ficha.sistema,
+          alvo: ficha.id,
+          lado: lado === "" ? "" : ficha.lados.includes(lado) ? lado : "",
+          ladoDoPonto: lado,
+          ponto: porLado[lado],
+          resposta: acidente.nome,
+          explicacao: acidente.desc,
+          aceitas: variantes(acidente.nome),
+        };
+      }),
+  ];
+  return embaralhar(estacoes);
+}
+
 export default function Quiz() {
   const [params] = useSearchParams();
   const [temProva] = useState(() => fichasDaProva().size > 0);
@@ -263,8 +325,22 @@ export default function Quiz() {
     }
   }, [local.key]);
 
+  const [pratica, setPratica] = useState({ estacoes: 30, segundos: 60 });
+
+  function comecarPratica() {
+    window.scrollTo(0, 0);
+    setConfig({
+      ...config,
+      sistema: "todos",
+      semCorrecao: true,
+      tempo: { ...config.tempo, modo: "questao", segundos: pratica.segundos },
+    });
+    setRodada({ perguntas: montarProvaPratica(pratica.estacoes), i: 0, respostas: [] });
+  }
+
   function comecar(perguntas) {
     window.scrollTo(0, 0);
+    if (!perguntas && config.semCorrecao) setConfig({ ...config, semCorrecao: false });
     setRodada({
       perguntas:
         perguntas ||
@@ -289,6 +365,47 @@ export default function Quiz() {
             Questões abertas direto no modelo: você escreve o nome, sem alternativas para
             chutar. Acentos, maiúsculas e pequenos erros de digitação são tolerados.
           </p>
+        </div>
+
+        {modoRoteiroLigado() && (
+          <p className="aviso">🎮 <b>Modo roteiro:</b> só estruturas e acidentes do roteiro prático.</p>
+        )}
+
+        <div className="cartao pratica-cartao">
+          <div style={{ flex: "1 1 260px" }}>
+            <h3 style={{ marginTop: 0 }}>🧪 Simulado da prova prática</h3>
+            <p className="mut peq" style={{ margin: 0 }}>
+              Como no laboratório: cada estação mostra uma peça ou um acidente do roteiro,
+              com tempo contado. Sem correção durante a prova; o gabarito vem no fim.
+            </p>
+          </div>
+          <label className="peq">
+            Estações
+            <select
+              value={pratica.estacoes}
+              onChange={(e) => setPratica({ ...pratica, estacoes: +e.target.value })}
+            >
+              {[10, 20, 30, 40, 50].map((n) => (
+                <option key={n}>{n}</option>
+              ))}
+            </select>
+          </label>
+          <label className="peq">
+            Tempo por estação
+            <select
+              value={pratica.segundos}
+              onChange={(e) => setPratica({ ...pratica, segundos: +e.target.value })}
+            >
+              {[30, 45, 60, 90, 120].map((n) => (
+                <option key={n} value={n}>
+                  {n} s
+                </option>
+              ))}
+            </select>
+          </label>
+          <button className="btn pri" onClick={comecarPratica}>
+            Começar simulado
+          </button>
         </div>
 
         <div className="grade g2">
@@ -533,7 +650,13 @@ function Rodada({
 
   function responder(r) {
     const respostas = [...rodada.respostas, r];
-    setRodada({ ...rodada, respostas });
+    if (config.semCorrecao) {
+      // simulado prático: sem mostrar a correção, vai direto para a próxima estação
+      setTexto("");
+      setUsouDica(false);
+      setRodada({ ...rodada, respostas, i: rodada.i + 1 });
+      setTimeout(() => campo.current?.focus({ preventScroll: true }), 50);
+    } else setRodada({ ...rodada, respostas });
     if (respostas.length === rodada.perguntas.length) {
       aoTerminar(
         respostas.reduce((s, x) => s + valor(x), 0),
@@ -615,6 +738,30 @@ function Rodada({
             </div>
           </div>
           <div className="cartao">
+            {config.semCorrecao && (
+              <>
+                <h3>Gabarito das estações</h3>
+                <ol className="quiz-revisar gabarito">
+                  {rodada.perguntas.map((q, k) => {
+                    const r = rodada.respostas[k];
+                    return (
+                      <li key={k} className={r?.certo ? "certo" : "errado"}>
+                        {r?.certo ? "✓" : "✗"}{" "}
+                        <Link to={`/estrutura/${q.alvo}`}>{q.resposta}</Link>
+                        {q.tipo === "acidentes" && (
+                          <span className="mut"> · em {ESTRUTURA_POR_ID[q.alvo].nome}</span>
+                        )}
+                        {!r?.certo && (
+                          <div className="peq mut">
+                            {r?.escolha ? `Você escreveu: “${r.escolha}”` : "Sem resposta (tempo esgotado)"}
+                          </div>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ol>
+              </>
+            )}
             <h3>Para revisar</h3>
             {erradas.length ? (
               <ul className="quiz-revisar">
@@ -665,12 +812,14 @@ function Rodada({
           ← Sair
         </button>
         <b>
-          Questão {rodada.i + 1} de {rodada.perguntas.length}
+          {config.semCorrecao ? "Estação" : "Questão"} {rodada.i + 1} de {rodada.perguntas.length}
         </b>
         <span className="esp" />
         <Relogio restante={restanteTotal} total={segundosTotal} />
         <Relogio restante={respondida ? null : restanteQuestao} total={segundosQuestao} />
-        <span className="peq mut">{String(acertos).replace(".", ",")} pontos</span>
+        {!config.semCorrecao && (
+          <span className="peq mut">{String(acertos).replace(".", ",")} pontos</span>
+        )}
       </div>
       <div className="barra" style={{ marginBottom: 16 }}>
         <i style={{ width: `${(rodada.i / rodada.perguntas.length) * 100}%` }} />

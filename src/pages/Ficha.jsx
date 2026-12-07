@@ -7,6 +7,7 @@ import SistemaModelo from "../three/SistemaModelo";
 import Carregando from "../components/Carregando";
 import Amostra from "../components/Amostra";
 import ListaDeAcidentes from "../components/ListaDeAcidentes";
+import DicaPassar from "../components/DicaPassar";
 import Fixacoes from "../components/Fixacoes";
 import QUESTOES_POR_FICHA from "../data/questoes-por-ficha.json";
 import { ESTRUTURAS, ESTRUTURA_POR_ID, nosDaFicha } from "../data/estruturas";
@@ -214,6 +215,7 @@ export default function Ficha() {
   const { id } = useParams();
   const [busca] = useSearchParams();
   const acidentePedido = busca.get("ac"); // vindo do roteiro: destaca este acidente
+  const [dica, setDica] = useState(null); // nome da peça sob o mouse ou o dedo
   const e = ESTRUTURA_POR_ID[id];
   const { anotacoes, anotar, favoritas, alternarFavorita } = useAtlas();
 
@@ -303,7 +305,7 @@ export default function Ficha() {
         {/* ---------- figura ---------- */}
         <div>
           <figure className="ficha-figura" style={{ margin: 0 }}>
-            <Cena foco={foco} key={e.id} vistaInicial={vistaDaFicha(e)}>
+            <Cena foco={foco} key={e.id} vistaInicial={vistaDaFicha(e)} aoPassar={setDica}>
               <SistemaModelo
                 sistema={e.sistema}
                 selecionada={selecionada}
@@ -333,6 +335,7 @@ export default function Ficha() {
                 <SistemaModelo sistema="tegumentar" opacidade={0.1} sexo="feminino" />
               )}
             </Cena>
+            <DicaPassar dica={dica} />
             <Carregando />
           </figure>
 

@@ -2,11 +2,12 @@
 // Lista todos os itens por sistema, guarda o que já foi estudado e leva às
 // fichas e às questões do roteiro.
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import ROTEIRO from "../data/roteiro.json";
 import QUESTOES from "../questoes/data/questoes-roteiro.json";
 import { modoRoteiroLigado } from "../lib/modoRoteiro";
+import { exportarProgresso, importarProgresso } from "../lib/backup";
 
 const CHAVE = "atlas-roteiro-feitos";
 
@@ -58,6 +59,32 @@ export default function Roteiro() {
   const [soFaltam, setSoFaltam] = useState(false);
   const [abertos, setAbertos] = useState(() => new Set());
   const [descAberta, setDescAberta] = useState(null);
+  const [comDescricao, setComDescricao] = useState(false);
+  const [gerando, setGerando] = useState(false);
+  const [recado, setRecado] = useState("");
+  const entrada = useRef(null);
+
+  async function baixarPdf() {
+    setGerando(true);
+    try {
+      const { gerarPdfRoteiro } = await import("../lib/pdfRoteiro");
+      await gerarPdfRoteiro({ feitos, comDescricao, chave });
+    } catch {
+      setRecado("Não foi possível gerar o PDF. Tente de novo.");
+    }
+    setGerando(false);
+  }
+
+  async function importar(arquivo) {
+    if (!arquivo) return;
+    try {
+      const n = await importarProgresso(arquivo);
+      setRecado(`Progresso importado (${n} itens salvos). Recarregando…`);
+      setTimeout(() => window.location.reload(), 1200);
+    } catch (erro) {
+      setRecado(erro.message);
+    }
+  }
 
   function marcar(k, ligado) {
     setFeitos((antes) => {
@@ -147,6 +174,58 @@ export default function Roteiro() {
         ))}
       </div>
 
+      <div className="cartao roteiro-ferramentas">
+        <div>
+          <b>PDF do roteiro</b>
+          <p className="mut peq">Lista para imprimir ou estudar no celular, com o que você já marcou.</p>
+          <div className="linha">
+            <label className="linha peq" style={{ gap: 6 }}>
+              <input
+                type="checkbox"
+                checked={comDescricao}
+                onChange={(e) => setComDescricao(e.target.checked)}
+              />
+              Com as descrições
+            </label>
+            <button className="btn sm pri" onClick={baixarPdf} disabled={gerando}>
+              {gerando ? "Gerando…" : "Baixar PDF"}
+            </button>
+          </div>
+        </div>
+        <div>
+          <b>Meu progresso</b>
+          <p className="mut peq">
+            Leve suas marcações, questões e revisões para outro aparelho ou guarde uma cópia.
+          </p>
+          <div className="linha">
+            <button
+              className="btn sm"
+              onClick={() => {
+                const n = exportarProgresso();
+                setRecado(`Arquivo de progresso baixado (${n} itens).`);
+              }}
+            >
+              Exportar
+            </button>
+            <button className="btn sm" onClick={() => entrada.current?.click()}>
+              Importar
+            </button>
+            <input
+              ref={entrada}
+              type="file"
+              accept="application/json,.json"
+              hidden
+              onChange={(e) => importar(e.target.files[0])}
+            />
+          </div>
+        </div>
+        {recado && (
+          <p className="peq" role="status" style={{ gridColumn: "1 / -1", margin: 0 }}>
+            {recado}
+          </p>
+        )}
+      </div>
+
       <div className="filtros" style={{ gridTemplateColumns: "minmax(0,2fr) auto" }}>
         <input
           type="search"
@@ -199,7 +278,7 @@ export default function Roteiro() {
               </button>
               <span className="esp" />
               {ids.length > 0 && (
-                <Link className="btn peq" to={linkTreino(ids, "Roteiro · " + s.titulo)}>
+                <Link className="btn sm" to={linkTreino(ids, "Roteiro · " + s.titulo)}>
                   Treinar este sistema
                 </Link>
               )}

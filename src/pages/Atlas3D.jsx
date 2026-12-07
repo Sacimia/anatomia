@@ -110,6 +110,8 @@ export default function Atlas3D() {
       p.esq || p.dir ? { esq: false, dir: false } : { esq: true, dir: true },
     );
   const [telaCheia, setTelaCheia] = useState(false);
+  // a busca fica escondida atrás do ícone 🔍 até ser pedida (tecla "/" também abre)
+  const [buscaAberta, setBuscaAberta] = useState(false);
   // vista detectada pela câmera (atualizada enquanto o usuário gira)
   const [orientacao, setOrientacao] = useState(null);
   const raiz = useRef(null);
@@ -193,6 +195,10 @@ export default function Atlas3D() {
       if (e.key === "m") alternarAmbos();
       if (e.key === "[") alternarPainel("esq");
       if (e.key === "]") alternarPainel("dir");
+      if (e.key === "/") {
+        e.preventDefault();
+        setBuscaAberta(true);
+      }
     };
     document.addEventListener("keydown", aoTeclar);
     return () => document.removeEventListener("keydown", aoTeclar);
@@ -714,49 +720,55 @@ export default function Atlas3D() {
         <div className="controles-tela">
           <button
             type="button"
-            className="btn sm btn-recolher"
+            className={"btn-icone" + (buscaAberta ? " on" : "")}
+            onClick={() => setBuscaAberta((v) => !v)}
+            aria-pressed={buscaAberta}
+            aria-label={buscaAberta ? "Fechar a busca" : "Buscar estrutura"}
+            title={buscaAberta ? "Fechar a busca (Esc)" : "Buscar estrutura ( / )"}
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="2.2" />
+              <path d="M15.5 15.5 21 21" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            className="btn-icone btn-recolher"
             onClick={alternarAmbos}
             aria-pressed={semEsq && semDir}
+            aria-label={semEsq && semDir ? "Mostrar os painéis" : "Recolher os painéis"}
             title={
               semEsq && semDir ? "Mostrar os painéis (M)" : "Recolher os painéis (M)"
             }
           >
-            {semEsq && semDir ? "⇥ Mostrar painéis" : "⇤ Recolher painéis"}
+            {semEsq && semDir ? "⇥" : "⇤"}
           </button>
           {document.fullscreenEnabled && (
             <button
               type="button"
-              className="btn sm"
+              className={"btn-icone" + (telaCheia ? " on" : "")}
               onClick={alternarTelaCheia}
               aria-pressed={telaCheia}
+              aria-label={telaCheia ? "Sair da tela cheia" : "Tela cheia"}
               title={telaCheia ? "Sair da tela cheia (Esc)" : "Tela cheia"}
             >
-              {telaCheia ? "Sair da tela cheia" : "⛶ Tela cheia"}
+              ⛶
             </button>
           )}
         </div>
 
-        <div className="busca3d">
-          <BuscaEstruturas aoEscolher={(e) => irParaEstrutura(e.id)} />
-        </div>
-
-        <div className="corpo3d" role="group" aria-label="Corpo do modelo">
-          {[
-            ["feminino", "♀", "Feminino"],
-            ["masculino", "♂", "Masculino"],
-          ].map(([id, simbolo, nome]) => (
-            <button
-              key={id}
-              type="button"
-              className={s.sexo === id ? "on" : ""}
-              aria-pressed={s.sexo === id}
-              onClick={() => s.definirSexo(id)}
-              title={"Corpo " + nome.toLowerCase()}
-            >
-              <span aria-hidden="true">{simbolo}</span> {nome}
-            </button>
-          ))}
-        </div>
+        {buscaAberta && (
+          <div className="busca3d">
+            <BuscaEstruturas
+              autoFoco
+              aoFechar={() => setBuscaAberta(false)}
+              aoEscolher={(e) => {
+                irParaEstrutura(e.id);
+                setBuscaAberta(false);
+              }}
+            />
+          </div>
+        )}
 
         <Cena
           principal
@@ -864,7 +876,6 @@ export default function Atlas3D() {
           {orientacao
             ? `${maiuscula(NOME_DO_EIXO[orientacao.esquerda])} à esquerda da tela · ${NOME_DO_EIXO[orientacao.direita]} à direita · ${NOME_DO_EIXO[orientacao.cima]} para cima`
             : "Posição anatômica"}
-          {" · duplo clique numa peça para girar em torno dela"}
         </div>
       </section>
 
