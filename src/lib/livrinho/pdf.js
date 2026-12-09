@@ -53,6 +53,7 @@ export async function criarLivrinho(
     questoes = true, // "Teste-se" com questões do banco + gabarito no fim
     indice = true, // índice remissivo em ordem alfabética
     autoavaliacao = true, // lista para marcar o que já sabe identificar
+    simulado = false, // imagens numeradas sem nome + folha de respostas + gabarito
   } = {},
 ) {
   // questões do banco ligadas a cada ficha (só múltipla escolha, para caber no papel)
@@ -489,6 +490,111 @@ export async function criarLivrinho(
     }
   }
 
+  // ---------------- simulado em papel ----------------
+  let paginaSimulado = null;
+  const comFigura = itens.filter((it) => it.imagemProva || it.imagem);
+  if (simulado && comFigura.length) {
+    novaPagina();
+    paginaSimulado = doc.getNumberOfPages();
+    doc.setFont("times", "bold");
+    doc.setFontSize(22);
+    cor(tinta);
+    doc.text("Simulado: identifique as estruturas", M, y + 2);
+    y += 9;
+    paragrafo(
+      "Como na prova prática: escreva o nome da estrutura destacada em laranja ou do ponto marcado com “?”. Respostas na folha ao final; gabarito na página seguinte a ela.",
+      { corT: tinta2 },
+    );
+    y += 2;
+    // 6 figuras por página (2 colunas x 3 linhas)
+    const w = 84;
+    const h = 63;
+    let k = 0;
+    for (const it of comFigura) {
+      const col = k % 2;
+      if (col === 0) caber(h + 12);
+      const x = col === 0 ? M : L - M - w;
+      doc.addImage(it.imagemProva || it.imagem, "JPEG", x, y, w, h, undefined, "FAST");
+      doc.setDrawColor(200, 188, 172);
+      doc.setLineWidth(0.3);
+      doc.rect(x, y, w, h);
+      // número da estação
+      const num = String(it.estacao || k + 1);
+      doc.setFillColor(138, 51, 36);
+      doc.circle(x + 6, y + 6, 4.2, "F");
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(9.5);
+      doc.setTextColor(255, 255, 255);
+      doc.text(num, x + 6, y + 7.3, { align: "center" });
+      if (it.tipo === "acidente" && !it.ponto) {
+        // acidente sem ponto no modelo: diz de qual peça é a parte pedida
+        doc.setFont("helvetica", "italic");
+        doc.setFontSize(7.5);
+        cor(tinta2);
+        doc.text(limpar(`Parte de: ${it.ficha.nome}`), x + w - 2, y + h - 2, { align: "right" });
+      }
+      if (col === 1 || k === comFigura.length - 1) y += h + 6;
+      k++;
+    }
+    // folha de respostas
+    novaPagina();
+    doc.setFont("times", "bold");
+    doc.setFontSize(20);
+    cor(tinta);
+    doc.text("Folha de respostas", M, y + 2);
+    y += 6;
+    doc.setFont("helvetica", "normal");
+    doc.setFontSize(9);
+    cor(tinta2);
+    doc.text(limpar("Nome: _______________________________   Acertos: _____ / " + comFigura.length), M, y + 4);
+    y += 12;
+    const porCol = Math.ceil(comFigura.length / 2);
+    const passo = Math.min(7.2, (A - M - 14 - y) / porCol);
+    const y0 = y;
+    comFigura.forEach((it, i) => {
+      const col = i < porCol ? 0 : 1;
+      const yy = y0 + (i % porCol) * passo;
+      const x = M + col * (LARG / 2 + 2);
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(9.5);
+      cor(tinta);
+      doc.text(`${it.estacao || i + 1}.`, x, yy);
+      doc.setDrawColor(190, 178, 162);
+      doc.line(x + 8, yy + 0.8, x + LARG / 2 - 6, yy + 0.8);
+    });
+    // gabarito do simulado
+    novaPagina();
+    doc.setFont("times", "bold");
+    doc.setFontSize(20);
+    cor(tinta);
+    doc.text("Gabarito do simulado", M, y + 2);
+    y += 12;
+    let provaAtual = null;
+    comFigura.forEach((it, i) => {
+      if (it.prova && it.prova !== provaAtual) {
+        provaAtual = it.prova;
+        caber(10);
+        y += 2;
+        doc.setFont("helvetica", "bold");
+        doc.setFontSize(10);
+        cor([138, 51, 36]);
+        doc.text(limpar(it.prova), M, y);
+        y += 5.5;
+      }
+      caber(5);
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(9.8);
+      cor(tinta);
+      const nome = it.resposta || (it.tipo === "acidente" ? it.nome : it.ficha.nome);
+      doc.text(limpar(`${it.estacao || i + 1}. ${nome}`), M + 2, y);
+      doc.setFontSize(8);
+      cor(tinta3);
+      doc.text(`p. ${it.pagina}`, L - M, y, { align: "right" });
+      doc.link(M, y - 3.5, LARG, 4.6, { pageNumber: it.pagina });
+      y += 4.9;
+    });
+  }
+
   // ---------------- índice remissivo ----------------
   let paginaIndice = null;
   if (indice) {
@@ -616,6 +722,7 @@ export async function criarLivrinho(
 
   ys += 3;
   if (paginaGabarito) linhaSumario("Gabarito do Teste-se", paginaGabarito, { negrito: true });
+  if (paginaSimulado) linhaSumario("Simulado em papel (e gabarito)", paginaSimulado, { negrito: true });
   if (paginaIndice) linhaSumario("Índice remissivo", paginaIndice, { negrito: true });
   if (paginaAuto) linhaSumario("Autoavaliação", paginaAuto, { negrito: true });
 

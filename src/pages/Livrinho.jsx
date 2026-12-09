@@ -15,7 +15,7 @@ import { lerPdf, prepararImagem } from "../lib/prova/extrair";
 import { lerTextoDaImagem } from "../lib/livrinho/ocr";
 import { criarPlanosDeCorte } from "../three/tampas";
 import { vistaDaFicha, ladoInicial } from "../lib/vistaDaFicha";
-import { entradasDoRoteiro, entradasDoTexto } from "../lib/livrinho/entradas";
+import { entradasDoRoteiro, entradasDoTexto, entradasDasProvas } from "../lib/livrinho/entradas";
 import { modoRoteiroLigado } from "../lib/modoRoteiro";
 import { CENTRO_DO_CORPO } from "../lib/modelos";
 import { temIlustracaoOssiculo, imagemOssiculos } from "../components/Ossiculos";
@@ -168,7 +168,13 @@ export default function Livrinho() {
   const [comClinica, setComClinica] = useState(true);
   const [extras, setExtras] = useState({ isolado: true }); // vistas além da completa
   // partes do livro (todas ligadas por padrão)
-  const [partes, setPartes] = useState({ capitulos: true, questoes: true, indice: true, autoavaliacao: true });
+  const [partes, setPartes] = useState({
+    capitulos: true,
+    questoes: true,
+    indice: true,
+    autoavaliacao: true,
+    simulado: false,
+  });
   const [progresso, setProgresso] = useState({ feito: 0, total: 0, nome: "" });
   const [atual, setAtual] = useState(null); // { e, lado, foco }
   const [arquivoPronto, setArquivoPronto] = useState(null);
@@ -300,6 +306,7 @@ export default function Livrinho() {
       setProgresso({ feito: i, total: lista.length, nome: ent.nome });
       let imagem = null;
       let imagem2 = null;
+      let imagemProva = null;
       let vista = null;
       const fotos = [];
       if (comImagens && ent.tipo === "ficha" && temIlustracaoOssiculo(ent.e.id)) {
@@ -329,6 +336,8 @@ export default function Livrinho() {
                 marca = { x: ((v.x + 1) / 2) * tela.width, y: ((1 - v.y) / 2) * tela.height, nome: ent.nome };
             }
             imagem = fotografar(captura.gl.domElement, marca);
+            // simulado em papel: mesma figura, mas o ponto leva só "?"
+            imagemProva = marca ? fotografar(captura.gl.domElement, { ...marca, nome: "?" }) : imagem;
             vista = NOME_DA_VISTA[r.vista] || "vista " + r.vista.replace(/-/g, " ");
           }
           // vistas extras: isolado e cortes pelo centro da estrutura
@@ -363,7 +372,7 @@ export default function Livrinho() {
             }
         }
       }
-      itens.push({ ...ent, ficha: ent.e, imagem, imagem2, vista, fotos });
+      itens.push({ ...ent, ficha: ent.e, imagem, imagem2, imagemProva, vista, fotos });
     }
     setAtual(null);
     if (cancelar.current) {
@@ -440,6 +449,19 @@ export default function Livrinho() {
           {modoRoteiroLigado() && (
             <button
               className="cartao livrinho-opcao"
+              onClick={() => {
+                escolher(entradasDasProvas(), "Provas práticas de anatomia 2026", "Gabaritos das provas N1, Prova 2 e N3 (60 estações)");
+                setPartes((p) => ({ ...p, capitulos: false, simulado: true }));
+              }}
+            >
+              <span className="livrinho-icone" aria-hidden="true">🏆</span>
+              <b>Provas anteriores (60 estações)</b>
+              <small className="mut">Na ordem do gabarito, com simulado em papel para imprimir.</small>
+            </button>
+          )}
+          {modoRoteiroLigado() && (
+            <button
+              className="cartao livrinho-opcao"
               onClick={() =>
                 escolher(entradasDoRoteiro(), "Roteiro prático de anatomia", "Roteiro de estudo prático (Anatomia Humana Básica)")
               }
@@ -512,6 +534,7 @@ export default function Livrinho() {
                 ["questoes", "Teste-se (questões + gabarito)"],
                 ["indice", "Índice remissivo"],
                 ["autoavaliacao", "Autoavaliação"],
+                ["simulado", "Simulado em papel (imagens numeradas + folha de respostas + gabarito)"],
               ].map(([id, nome]) => (
                 <label key={id} className="linha" style={{ gap: 5 }}>
                   <input

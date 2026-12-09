@@ -3,6 +3,7 @@
 
 import { ESTRUTURAS, ESTRUTURA_POR_ID, nosDaFicha } from "../../data/estruturas";
 import ROTEIRO from "../../data/roteiro.json";
+import { PROVAS_ANTIGAS } from "../../data/provasAntigas";
 import { MARCADORES } from "../marcadores";
 import { normalizar } from "../respostas";
 import { reconhecer } from "../prova/catalogo";
@@ -64,6 +65,8 @@ export function entradaDeAcidente(e, nomeDoAcidente, nomeMostrado = nomeDoAciden
   let ponto = null;
   if (especial) {
     foco = { ids: especial.ossos.flatMap((o) => nosDaFicha(o)), lado: "" };
+    // a figura mostra os ossos (ex.: forame jugular citado num nervo): a dona vira o osso
+    e = ESTRUTURA_POR_ID[especial.ossos[0]] || e;
   } else if (e.nos?.length) {
     let lado = ladoInicial(e);
     const porLado = ac?.marcador && MARCADORES[e.id]?.[ac.marcador];
@@ -237,4 +240,20 @@ export function entradasDoTexto(texto) {
   }
   entradas.sort((a, b) => a.pos - b.pos);
   return entradas.map((x) => x.ent);
+}
+
+/** As 60 estações das provas anteriores, na ordem do gabarito (uma entrada por estação). */
+export function entradasDasProvas() {
+  const saida = [];
+  let n = 0;
+  for (const prova of PROVAS_ANTIGAS)
+    for (const st of prova.estacoes) {
+      n++;
+      const e = ESTRUTURA_POR_ID[st.ficha];
+      if (!e) continue;
+      const nomeAc = st.acidente || st.semPonto;
+      const ent = nomeAc ? entradaDeAcidente(e, nomeAc, st.resposta) : entradaDeFicha(e);
+      saida.push({ ...ent, chave: `prova${n}|${ent.chave}`, estacao: n, prova: prova.nome, resposta: st.resposta });
+    }
+  return saida;
 }
