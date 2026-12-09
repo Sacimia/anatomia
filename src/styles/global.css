@@ -3181,3 +3181,8 @@ button.acidente-nome:hover {
     position: static;
   }
 }
+
+.provas-antigas {
+  border-left-color: #c9a227;
+  background: linear-gradient(90deg, rgba(201, 162, 39, 0.12), transparent 60%), var(--cartao);
+}

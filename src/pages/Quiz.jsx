@@ -30,6 +30,7 @@ import { nomeDoLado } from "../lib/texto";
 import { conferir, dica, variantes } from "../lib/respostas";
 import { useAtlas } from "../store/useAtlas";
 import { MARCADORES } from "../lib/marcadores";
+import { PROVAS_ANTIGAS } from "../data/provasAntigas";
 import { modoRoteiroLigado } from "../lib/modoRoteiro";
 import { estaNoRoteiro, ACIDENTES_DO_ROTEIRO, FICHAS_DO_ROTEIRO } from "../lib/roteiroFichas";
 import FIXACOES_3D from "../data/fixacoes3d.json";
@@ -293,6 +294,51 @@ function montarProvaPratica(quantidade) {
   return embaralhar(estacoes);
 }
 
+/** As 60 estações das provas anteriores, na ordem das provas (botão especial). */
+function montarProvasAntigas() {
+  const saida = [];
+  for (const prova of PROVAS_ANTIGAS)
+    prova.estacoes.forEach((st, k) => {
+      const ficha = ESTRUTURA_POR_ID[st.ficha];
+      if (!ficha) return;
+      const base = {
+        sistema: ficha.sistema,
+        alvo: ficha.id,
+        resposta: st.resposta,
+        aceitas: variantes(st.resposta, null, st.aceitas || []),
+        rotulo: `${prova.nome} · ${k + 1}`,
+        sexo: st.sexo || ficha.sexo || null,
+      };
+      const ac = st.acidente && (ficha.acidentes || []).find((a) => a.nome === st.acidente);
+      const porLado = ac?.marcador && MARCADORES[ficha.id]?.[ac.marcador];
+      if (porLado) {
+        const lados = Object.keys(porLado);
+        const lado = st.lado && lados.includes(st.lado) ? st.lado : lados[0];
+        saida.push({
+          ...base,
+          tipo: "acidentes",
+          lado: lado === "" ? "" : ficha.lados.includes(lado) ? lado : "",
+          ladoDoPonto: lado,
+          ponto: porLado[lado],
+          explicacao: ac.desc,
+        });
+      } else {
+        // sem ponto no modelo: destaca a peça e diz qual parte dela é pedida
+        const desc = st.semPonto && (ficha.acidentes || []).find((a) => a.nome === st.semPonto)?.desc;
+        saida.push({
+          ...base,
+          tipo: "escrever",
+          lado: st.lado || (ficha.lados.length ? ficha.lados[0] : ""),
+          enunciado: st.semPonto
+            ? `Qual parte de “${ficha.nome}” é esta? ${desc ? "Pista: " + desc : ""}`
+            : null,
+          explicacao: desc || ficha.resumo,
+        });
+      }
+    });
+  return saida;
+}
+
 export default function Quiz() {
   const [params] = useSearchParams();
   const [temProva] = useState(() => fichasDaProva().size > 0);
@@ -337,6 +383,16 @@ export default function Quiz() {
     setRodada({ perguntas: montarProvaPratica(pratica.estacoes), i: 0, respostas: [] });
   }
 
+  function comecarProvasAntigas() {
+    window.scrollTo(0, 0);
+    setConfig({
+      ...config,
+      semCorrecao: true,
+      tempo: { ...config.tempo, modo: "questao", segundos: pratica.segundos },
+    });
+    setRodada({ perguntas: montarProvasAntigas(), i: 0, respostas: [] });
+  }
+
   function comecar(perguntas) {
     window.scrollTo(0, 0);
     if (!perguntas && config.semCorrecao) setConfig({ ...config, semCorrecao: false });
@@ -368,6 +424,21 @@ export default function Quiz() {
 
         {modoRoteiroLigado() && (
           <p className="aviso">🎮 <b>Modo roteiro:</b> só estruturas e acidentes do roteiro prático.</p>
+        )}
+
+        {MODO_ROTEIRO && (
+          <div className="cartao pratica-cartao provas-antigas">
+            <div style={{ flex: "1 1 260px" }}>
+              <h3 style={{ marginTop: 0 }}>🏆 Provas anteriores · 60 estações</h3>
+              <p className="mut peq" style={{ margin: 0 }}>
+                As três provas práticas de 2026 juntas (N1 locomotor, Prova 2 vísceras e vasos, N3
+                nervoso e genitourinário), na ordem do gabarito. Usa o tempo por estação ao lado.
+              </p>
+            </div>
+            <button className="btn pri" onClick={comecarProvasAntigas}>
+              Fazer as 60 questões
+            </button>
+          </div>
         )}
 
         <div className="cartao pratica-cartao">
@@ -774,6 +845,7 @@ function Rodada({
                     return (
                       <li key={k} className={r?.certo ? "certo" : "errado"}>
                         {r?.certo ? "✓" : "✗"}{" "}
+                        {q.rotulo && <small className="mut">{q.rotulo} · </small>}
                         <Link to={`/estrutura/${q.alvo}`}>{q.resposta}</Link>
                         {q.tipo === "acidentes" && (
                           <span className="mut"> · em {ESTRUTURA_POR_ID[q.alvo].nome}</span>
@@ -826,7 +898,7 @@ function Rodada({
   const mostrarAlvo = p.tipo !== "localizar" || respondida;
   const acertos = rodada.respostas.reduce((s, r) => s + valor(r), 0);
 
-  let pergunta = "Qual é a estrutura destacada?";
+  let pergunta = p.enunciado || "Qual é a estrutura destacada?";
   if (p.tipo === "acidentes")
     pergunta = `Qual acidente ou parte está marcado com “?” em: ${alvo.nome}?`;
   if (p.tipo === "fixacoes")
@@ -857,6 +929,7 @@ function Rodada({
           <Cena foco={foco} aoSelecionar={aoClicarNoModelo}>
             <SistemaModelo
               sistema={p.sistema}
+              sexo={p.sexo || null}
               selecionada={mostrarAlvo ? selecionada : null}
               destaques={
                 errouClique
