@@ -1,0 +1,1 @@
+import{r as e}from"./sistemas-Nn4uAYHL.js";import{r as t}from"./index-DhgtYw4C.js";var n=t();function r({sistema:t}){return(0,n.jsx)(`span`,{className:`amostra`,style:{background:e[t]?.cor}})}export{r as t};
